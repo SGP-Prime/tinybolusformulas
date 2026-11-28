@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.90** (updated 2026-11-28) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.91** (updated 2026-11-28) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -131,8 +131,8 @@ Generated from `assets/formulary.json` **v0.0.90** (updated 2026-11-28) by `tool
 
 ### Face mask
 
-- Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
-- Rendell-Baker L, Soucek DH. New pediatric face masks and anaesthetic equipment. Br Med J 1962;1(5293):1690.
+- Children's Health Queensland, State-wide Emergency Care of Children Working Group. Paediatric Emergency Airway Management (CHQ-NSS-51065), p.2 'Paediatric Airway Equipment Size Guide' (face mask column; 'a guide only. Please refer to manufacturer's instructions'). Children's Health Queensland; May 2026.
+- Children's Health Queensland. Bag Valve Mask (BVM) Ventilation, clinical skill sheet CHQ-NSS-51018, version 2.0, p.1 'Face-mask selection' ('A correctly fitted mask should sit on the bridge of the nose, cover the entire mouth and finish on the cleft of the chin'). Children's Health Queensland; October 2024.
 
 ### Reservoir bag
 

@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.93** (updated 2026-11-29) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.94** (updated 2026-11-29) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -257,8 +257,8 @@ Generated from `assets/formulary.json` **v0.0.93** (updated 2026-11-29) by `tool
 
 ### Atracurium
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
-- Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
+- Hospira, Inc. Atracurium besylate injection, USP · US prescribing information (DailyMed SPL, setid de1c2dcd-295b-47ce-b7a1-a8be59939a54, version 12, effective 23 November 2023; label revised 07/2021). Dosage and Administration, Pediatric Patients: 'An atracurium besylate dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anesthesia' and 'No atracurium dosage adjustments are required for pediatric patients two years of age or older' (adults: 'An atracurium besylate dose of 0.4 to 0.5 mg/kg (1.7 to 2.2 times the ED95), given as an intravenous bolus injection, is the recommended initial dose for most patients'); Precautions, Pediatric Use: 'Safety and effectiveness in pediatric patients below the age of 1 month have not been established.' dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de1c2dcd-295b-47ce-b7a1-a8be59939a54 (accessed 29 November 2026).
+- Sandoz Canada Inc. Atracurium Besylate Injection · Product Monograph (Health Canada Drug Product Database; date of revision 25 March 2013, control no. 161881; DIN 02236759, licence cancelled 29 March 2021 — an archived monograph, its paediatric text identical to the current US label). Dosage and Administration, Children: 'A dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anaesthesia' and 'No dosage adjustments are required for pediatric patients 2 years of age or older' (adults: 0.4 to 0.5 mg/kg); Precautions, Children: 'Safety and effectiveness in children below the age of 1 month have not been established.' pdf.hres.ca/dpd_pm/00020057.PDF (accessed 29 November 2026).
 
 ## PONV
 
@@ -430,6 +430,8 @@ Generated from `assets/formulary.json` **v0.0.93** (updated 2026-11-29) by `tool
 
 ### Phenylephrine
 
+- Perth Children's Hospital (Child and Adolescent Health Service, Western Australia). Medication Management Manual, Monograph: Phenylephrine (Parenteral), p.2, under 'Hypotension (4 weeks to 18 years)', intravenous injection: '5 – 20 microg/kg/dose every 10 – 15 minutes as needed. Maximum initial dose 500 microg/dose' (Tet spells: 'Dose as for hypotension'; the monograph's own sources are Clinical Pharmacology, AMH, UpToDate/Lexicomp, MIMS, RCH Melbourne and the AIDH). Approved by the PCHN Medication Safety Committee October 2025, endorsed by the CAHS Drug and Therapeutics Committee November 2025, first issued November 2025, next review October 2028. pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Phenyleprine.pdf (accessed 29 November 2026).
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis' from 1 month; neonates and infants 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 µg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 29 November 2026).
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 - Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
 

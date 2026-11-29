@@ -1,7 +1,7 @@
 {
-  "$schema_comment": "TinyBolus formulary. Edit values here to correct doses/ranges; the app picks up changes on next launch (via remote fetch). Item types: 'linear' (factor * weight), 'linear_range' (low..high * weight), 'linear_max' (factor * weight, capped at max), 'fixed' (string value, no calc), 'computed' (dispatches to a named calculator in lib/calculators/). All weights in kg. Units: mg, µg (microgram), mL, mL/h, J, cm. SCHEMA V2 (v0.0.69): every item carries 'id' (stable slug — IMMUTABLE, never renamed, never reused; survives section moves and display renames; the app keys user visibility prefs on it), 'drug' (display line one) and optional 'qualifier' (display line two, NEVER contains the route — the 'route' field is the only route surface). 'name' is the frozen v1 legacy display string old binaries read; for new rows author name as \"Drug (qualifier)\" per existing convention — on-device validate() rejects structural contradictions (missing/duplicate/malformed ids, mixed id-less payloads, wrong drug prefix, fabricated qualifiers, route tokens inside qualifier), and the app repo's test suite additionally enforces EXACT drug/qualifier derivation from name+route for this bundled file. Deleting a row moves its id into $retired_ids forever. 'group' (optional, v0.0.82): short sub-heading label; rows sharing a group must be adjacent, and the app prints the label once above the first visible row of the group. Presentational only. 'syringe_class' (optional, v0.0.83): ISO 26825 syringe-label colour class of the DRUG (never the indication) — one of induction, benzodiazepine, benzodiazepine_antagonist, opioid, opioid_antagonist, neuromuscular_blocker, nmb_antagonist, anticholinergic, vasopressor, hypotensive, local_anaesthetic, antiemetic; omitted when the standard has no class for the drug. Presentational only: the app draws a small dot in the class colour beside the drug name (antagonist classes striped). 'formula_note' (optional, v0.0.87): formula-layer note — derivations, concentrations/preparations, administration speed, intervals, repeats, escalation arithmetic, follow-on regimens, monitoring — rendered under the formula line ONLY while 'Show formulas' is on; 'note' keeps only what makes the number safe (a condition changing the number, a safety qualifier, the concentration behind a volume/rate value). Both ≤90 characters. 'note_by_age' (optional, v0.0.87): age brackets (max_months / max_years, first match wins, terminal max_years 999) carrying only 'note' and/or 'formula_note'; the matched bracket's non-null fields replace the item-level ones for that patient (empty string clears), so an age-clause note prints only the clause for the age at hand. v0.0.88: the former Respiratory section lives on as the 'Respiratory' group inside Emergency Drugs (item ids unchanged; the section id 'respiratory' is gone — the app pins the pre-v2 'respiratory:' keys of the moved rows to their ids, and folds a hidden 'respiratory' section preference into per-row hides). v0.0.89: 'note_by_weight' — the weight-scoped twin of note_by_age (brackets by 'max_kg', first bracket whose max_kg ≥ the patient's weight wins, terminal max_kg 999). The defibrillation row keeps its ceiling clause at item level and CLEARS it in the ≤30 kg bracket, so a v0.0.89+ binary prints it only where 4 J/kg passes 120 J while an older binary, which ignores the field, still prints it for everyone. The Emergency Drugs group 'Status epilepticus' is labelled 'Seizures' (item ids unchanged). v0.0.90: inside 'note' and 'formula_note' the ONLY clause separator is ' · ' (the app breaks a line that would wrap at those separators, so a separator is a layout promise, not punctuation); no dashes or semicolons between clauses.",
-  "version": "0.0.91",
-  "updated": "2026-11-28",
+  "$schema_comment": "TinyBolus formulary. Edit values here to correct doses/ranges; the app picks up changes on next launch (via remote fetch). Item types: 'linear' (factor * weight), 'linear_range' (low..high * weight), 'linear_max' (factor * weight, capped at max), 'fixed' (string value, no calc), 'computed' (dispatches to a named calculator in lib/calculators/). All weights in kg. Units: mg, µg (microgram), mL, mL/h, J, cm. SCHEMA V2 (v0.0.69): every item carries 'id' (stable slug — IMMUTABLE, never renamed, never reused; survives section moves and display renames; the app keys user visibility prefs on it), 'drug' (display line one) and optional 'qualifier' (display line two, NEVER contains the route — the 'route' field is the only route surface). 'name' is the frozen v1 legacy display string old binaries read; for new rows author name as \"Drug (qualifier)\" per existing convention — on-device validate() rejects structural contradictions (missing/duplicate/malformed ids, mixed id-less payloads, wrong drug prefix, fabricated qualifiers, route tokens inside qualifier), and the app repo's test suite additionally enforces EXACT drug/qualifier derivation from name+route for this bundled file. Deleting a row moves its id into $retired_ids forever. 'group' (optional, v0.0.82): short sub-heading label; rows sharing a group must be adjacent, and the app prints the label once above the first visible row of the group. Presentational only. 'syringe_class' (optional, v0.0.83): ISO 26825 syringe-label colour class of the DRUG (never the indication) — one of induction, benzodiazepine, benzodiazepine_antagonist, opioid, opioid_antagonist, neuromuscular_blocker, nmb_antagonist, anticholinergic, vasopressor, hypotensive, local_anaesthetic, antiemetic; omitted when the standard has no class for the drug. Presentational only: the app draws a small dot in the class colour beside the drug name (antagonist classes striped). 'formula_note' (optional, v0.0.87): formula-layer note — derivations, concentrations/preparations, administration speed, intervals, repeats, escalation arithmetic, follow-on regimens, monitoring — rendered under the formula line ONLY while 'Show formulas' is on; 'note' keeps only what makes the number safe (a condition changing the number, a safety qualifier, the concentration behind a volume/rate value; v0.0.92: also the shock timing of an arrest antiarrhythmic — administration speeds, the four push-hazard ones included, live in formula_note since v0.0.92). Both ≤90 characters. 'note_by_age' (optional, v0.0.87): age brackets (max_months / max_years, first match wins, terminal max_years 999) carrying only 'note' and/or 'formula_note'; the matched bracket's non-null fields replace the item-level ones for that patient (empty string clears), so an age-clause note prints only the clause for the age at hand. v0.0.88: the former Respiratory section lives on as the 'Respiratory' group inside Emergency Drugs (item ids unchanged; the section id 'respiratory' is gone — the app pins the pre-v2 'respiratory:' keys of the moved rows to their ids, and folds a hidden 'respiratory' section preference into per-row hides). v0.0.89: 'note_by_weight' — the weight-scoped twin of note_by_age (brackets by 'max_kg', first bracket whose max_kg ≥ the patient's weight wins, terminal max_kg 999). (v0.0.89–v0.0.91 the defibrillation row used it to print its 'max 120–200 J' clause only above 30 kg; since v0.0.92 that ceiling is a data cap — 'max': 200 on a linear_max row — and the bracket scopes the formula-layer explanation instead.) The Emergency Drugs group 'Status epilepticus' is labelled 'Seizures' (item ids unchanged). v0.0.90: inside 'note' and 'formula_note' the ONLY clause separator is ' · ' (the app breaks a line that would wrap at those separators, so a separator is a layout promise, not punctuation); no dashes or semicolons between clauses.",
+  "version": "0.0.92",
+  "updated": "2026-11-29",
   "source": "TinyBolus_Formularium_v1.md",
   "remote_config": {
     "enabled": true,
@@ -63,7 +63,6 @@
     "bosenberg_ropi_2001": "Bosenberg AT, Thomas J, Lopez T, et al. Plasma concentrations of ropivacaine following a single-shot caudal block of 1, 2 or 3 mg/kg in children. Acta Anaesthesiol Scand 2001;45(10):1276–1280.",
     "asra_last_checklist_2020": "American Society of Regional Anesthesia and Pain Medicine. Checklist for treatment of local anesthetic systemic toxicity. ASRA Pain Medicine; 2020 revision.",
     "duracher_ett_2008": "Duracher C, Schmautz E, Martinon C, et al. Evaluation of cuffed tracheal tube size predicted using the Khine formula in children. Paediatr Anaesth 2008;18(2):113–118.",
-    "phipps_ett_depth_2005": "Phipps LM, Thomas NJ, Gilmore RK, et al. Prospective assessment of guidelines for determining appropriate depth of endotracheal tube placement in children. Pediatr Crit Care Med 2005;6(5):519–522.",
     "lau_ett_length_2006": "Lau N, Playfor SD, Rashid A, Dhanarass M. New formulae for predicting tracheal tube length. Paediatr Anaesth 2006;16(12):1238–1243.",
     "intersurgical_igel_guide": "Intersurgical Ltd. i-gel User Guide: Adult and Paediatric Sizes. Intersurgical, Wokingham, UK (current edition).",
     "beringer_igel_2011": "Beringer RM, Kelly F, Cook TM, et al. A cohort evaluation of the paediatric i-gel airway during anaesthesia in 120 children. Anaesthesia 2011;66(12):1121–1126.",
@@ -78,7 +77,7 @@
     "van_dijk_propofol_2023": "van Dijk H, Hendriks MP, van Eck-Smaling MM, van Wolfswinkel L, van Loon K. Age-stratified propofol dosage for pediatric procedural sedation and analgesia. Anesth Analg 2023;136(3):551–558.",
     "baldwa_in_midazolam_2012": "Baldwa NM, Padvi AV, Dave NM, Garasia MB. Atomised intranasal midazolam spray as premedication in pediatric patients: comparison between two doses of 0.2 and 0.3 mg/kg. J Anesth 2012;26(3):346–350.",
     "kim_propofol_sevo_2011": "Kim SH, Hong JY, Suk EH, Jeong SM, Park PH. Optimum bolus dose of propofol for tracheal intubation during sevoflurane induction without neuromuscular blockade in children. Anaesth Intensive Care 2011;39(5):899–903.",
-    "paracetamol_iv_spc": "Paracetamol 10 mg/mL solution for infusion — Summary of Product Characteristics. electronic Medicines Compendium (emc), current edition.",
+    "paracetamol_iv_spc": "B. Braun Melsungen AG. Paracetamol 10 mg/ml solution for infusion, Summary of Product Characteristics (PL 03551/0128), section 4.2 dosing table ('≤ 10 kg: 7.5 mg/kg, maximum daily dose 30 mg/kg'; '> 10 kg to ≤ 33 kg: 15 mg/kg, 60 mg/kg not exceeding 2 g'; '> 33 kg to ≤ 50 kg: 15 mg/kg, 60 mg/kg not exceeding 3 g'; '> 50 kg: 1 g, 4 g' (3 g with additional risk factors for hepatotoxicity); 'The minimum interval between each administration must be at least 4 hours'; 'No more than 4 doses to be given in 24 hours'). electronic Medicines Compendium; text revised 18 April 2025. medicines.org.uk/emc/product/15148/smpc",
     "meakin_sux_1989": "Meakin G, McKiernan EP, Morris P, Baker RD. Dose-response curves for suxamethonium in neonates, infants and children. Br J Anaesth 1989;62(6):655–658.",
     "cravero_spa_opioids_2019": "Cravero JP, Agarwal R, Berde C, et al. The Society for Pediatric Anesthesia recommendations for the use of opioids in children during the perioperative period. Paediatr Anaesth 2019;29(6):547–571.",
     "nurofen_children_smpc": "Reckitt Benckiser Healthcare (UK) Ltd. Nurofen for Children Orange (3 months to 12 years) · Summary of Product Characteristics. electronic medicines compendium, medicines.org.uk/emc/product/396 (current edition).",
@@ -118,9 +117,11 @@
     "mannitol_20_smpc": "Baxter. Mannitol 20% Solution for Infusion BP - Summary of Product Characteristics (children: 0.5–1.5 g/kg = 2.5–7.5 mL/kg, may be repeated once or twice after 4–8 h; cerebral oedema over 30–60 min). HPRA, current edition.",
     "mclay_ketorolac_pk_2018": "McLay JS, Engelhardt T, Mohammed BS, et al. The pharmacokinetics of intravenous ketorolac in children aged 2 months to 16 years: A population analysis. Paediatr Anaesth 2018;28(2):80–86.",
     "aes_se_2016": "Glauser T, Shinnar S, Gloss D, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults: report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr 2016;16(1):48–61.",
-    "ema_lorazepam_2024": "European Medicines Agency, CHMP. Lorazepam Macure (lorazepam 4 mg/ml solution for injection) · referral under Article 13 of Regulation (EC) No 1234/2008 (EMEA/H/A-13/1536), assessment report EMA/390606/2024 (status epilepticus in infants from 1 month, children and adolescents: 0.1 mg/kg IV, maximum 4 mg per dose, a maximum of two doses; contraindicated in neonates). ema.europa.eu, 2024.",
+    "ema_lorazepam_2024": "European Medicines Agency, CHMP. Lorazepam Macure (lorazepam 4 mg/ml solution for injection) · referral under Article 13 of Regulation (EC) No 1234/2008 (EMEA/H/A-13/1536), assessment report EMA/390606/2024 (status epilepticus in infants from 1 month, children and adolescents: 0.1 mg/kg IV, maximum 4 mg per dose, a maximum of two doses; contraindicated in neonates; Annex III SmPC 4.2: 'Due to the potential risk of toxicity from accumulation of excipients the maximum dose … should not be repeated within 24 hours in children under 5 years of age', PIL: not more than two doses on a single day under 5 years). ema.europa.eu, 27 June 2024.",
     "chq_airway_equipment_2026": "Children's Health Queensland, State-wide Emergency Care of Children Working Group. Paediatric Emergency Airway Management (CHQ-NSS-51065), p.2 'Paediatric Airway Equipment Size Guide' (face mask column; 'a guide only. Please refer to manufacturer's instructions'). Children's Health Queensland; May 2026.",
-    "chq_bvm_ventilation_2024": "Children's Health Queensland. Bag Valve Mask (BVM) Ventilation, clinical skill sheet CHQ-NSS-51018, version 2.0, p.1 'Face-mask selection' ('A correctly fitted mask should sit on the bridge of the nose, cover the entire mouth and finish on the cleft of the chin'). Children's Health Queensland; October 2024."
+    "chq_bvm_ventilation_2024": "Children's Health Queensland. Bag Valve Mask (BVM) Ventilation, clinical skill sheet CHQ-NSS-51018, version 2.0, p.1 'Face-mask selection' ('A correctly fitted mask should sit on the bridge of the nose, cover the entire mouth and finish on the cleft of the chin'). Children's Health Queensland; October 2024.",
+    "seup_soporte_vital_2024": "Martínez Mejías A. Soporte vital básico y avanzado pediátrico. In: Sociedad Española de Urgencias de Pediatría (SEUP). Protocolos diagnósticos y terapéuticos en Urgencias de Pediatría, 4ª edición, chapter 3, p.13 'Mascarilla facial' ('redondas en lactantes y triangulares en niños/as'; lactante defined p.7 as 'menor de un año'). SEUP; February 2024. seup.org/wp-content/uploads/2024/04/3_Soporte_vital_4ed.pdf",
+    "kinderformularium_lorazepam": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: lorazepam (status epilepticus, IV, 1 month–18 years: 0.1 mg/kg/dose bolus, max 4 mg/dose; SE dose last revised 9 October 2020 per the NVN paediatric status epilepticus guideline). kinderformularium.nl/geneesmiddel/139/lorazepam (current edition)."
   },
   "sections": [
     {
@@ -164,18 +165,18 @@
           "name": "Defibrillation",
           "id": "defibrillation",
           "drug": "Defibrillation",
-          "type": "linear",
+          "type": "linear_max",
           "factor": 4,
+          "max": 200,
           "unit": "J",
-          "note": "max 120–200 J (adult energy)",
           "formula_note": "refractory (6th shock on) · stepwise to 8 J/kg · max 360 J",
           "note_by_weight": [
             {
-              "max_kg": 30,
-              "note": ""
+              "max_kg": 30
             },
             {
-              "max_kg": 999
+              "max_kg": 999,
+              "formula_note": "refractory (6th shock on) · stepwise to 8 J/kg · max 360 J · adult max 120–200 J by device"
             }
           ],
           "references": [
@@ -233,6 +234,7 @@
           ],
           "unit": "mg",
           "route": "IV/IO",
+          "note": "after 3rd and 5th shocks",
           "references": [
             "erc_pls_2025"
           ]
@@ -246,7 +248,7 @@
           "max": 100,
           "unit": "mg",
           "route": "IV/IO",
-          "formula_note": "after 3rd shock",
+          "note": "after 3rd shock",
           "syringe_class": "local_anaesthetic",
           "references": [
             "erc_pls_2025",
@@ -423,7 +425,7 @@
           "note": "oral tube",
           "note_by_age": [
             {
-              "max_months": 11,
+              "max_months": 12,
               "formula_note": "nasal: +1 cm"
             },
             {
@@ -432,7 +434,6 @@
             }
           ],
           "references": [
-            "phipps_ett_depth_2005",
             "lau_ett_length_2006",
             "apls_7e_2023"
           ]
@@ -490,11 +491,11 @@
           "brackets": [
             {
               "max_months": 1,
-              "value": "Size 00 or 0"
+              "value": "Size 00–0"
             },
             {
               "max_months": 6,
-              "value": "Size 0 or 1"
+              "value": "Size 0–1"
             },
             {
               "max_years": 1,
@@ -518,9 +519,19 @@
             }
           ],
           "note": "guide only, check maker's sizing · fit: nose bridge to chin cleft, eyes clear",
+          "note_by_age": [
+            {
+              "max_months": 11,
+              "note": "round mask · guide only, check maker's sizing · fit: nose bridge to chin cleft, eyes clear"
+            },
+            {
+              "max_years": 999
+            }
+          ],
           "references": [
             "chq_airway_equipment_2026",
-            "chq_bvm_ventilation_2024"
+            "chq_bvm_ventilation_2024",
+            "seup_soporte_vital_2024"
           ]
         },
         {
@@ -1013,6 +1024,20 @@
           "unit": "mg",
           "route": "IV",
           "formula_note": "q6h (min 4 h) · max 4 doses/24 h",
+          "note_by_weight": [
+            {
+              "max_kg": 10,
+              "formula_note": "q6h (min 4 h) · max 4 doses/24 h · max 30 mg/kg/24 h"
+            },
+            {
+              "max_kg": 50,
+              "formula_note": "q6h (min 4 h) · max 4 doses/24 h · max 60 mg/kg/24 h"
+            },
+            {
+              "max_kg": 999,
+              "formula_note": "q6h (min 4 h) · max 4 doses/24 h · max 4 g/24 h"
+            }
+          ],
           "references": [
             "anderson_paracetamol_2008",
             "bnfc_online",
@@ -1294,8 +1319,7 @@
           "unit": "mg",
           "group": "Respiratory",
           "route": "IV",
-          "note": "over 10 min",
-          "formula_note": "infusion 1–2 µg/kg/min (>2: ICU) · monitor K+",
+          "formula_note": "over 10 min · infusion 1–2 µg/kg/min (>2: ICU) · monitor K+",
           "references": [
             "sign_158_asthma",
             "rcuk_pls_2025"
@@ -1337,7 +1361,7 @@
             "bnfc_online",
             "erc_pls_2025"
           ],
-          "note": "over 20 min",
+          "formula_note": "over 20 min",
           "factor": 40,
           "qualifier": "asthma"
         },
@@ -1551,7 +1575,8 @@
           "max": 20,
           "unit": "mL",
           "route": "IV/IO",
-          "note": "not routine in arrest · slow IV",
+          "note": "not routine in arrest",
+          "formula_note": "slow IV",
           "group": "Metabolic",
           "references": [
             "erc_pls_2025",
@@ -1575,23 +1600,6 @@
           ]
         },
         {
-          "name": "Insulin + glucose",
-          "id": "insulin-glucose-hyperkalaemia",
-          "drug": "Insulin + glucose",
-          "type": "linear_max",
-          "factor": 0.1,
-          "max": 10,
-          "unit": "units",
-          "route": "IV",
-          "note": "with glucose 10% 5 mL/kg (max 250 mL) · never insulin alone",
-          "formula_note": "check glucose & K+ q15min",
-          "group": "Metabolic",
-          "references": [
-            "rch_hyperkalaemia_cpg",
-            "erc_pls_2025"
-          ]
-        },
-        {
           "name": "Salbutamol (nebulized, hyperkalaemia)",
           "id": "salbutamol-nebulized-hyperkalaemia",
           "drug": "Salbutamol",
@@ -1612,6 +1620,75 @@
           "group": "Metabolic",
           "references": [
             "rch_hyperkalaemia_cpg",
+            "erc_pls_2025"
+          ]
+        },
+        {
+          "name": "Midazolam (IV)",
+          "id": "midazolam-iv-status-epilepticus",
+          "drug": "Midazolam",
+          "type": "linear_max",
+          "factor": 0.15,
+          "max": 10,
+          "unit": "mg",
+          "route": "IV/IO",
+          "note": "max 2 benzodiazepine doses in total · pre-hospital doses included",
+          "formula_note": "repeat once after 5–10 min",
+          "syringe_class": "benzodiazepine",
+          "group": "Seizures",
+          "references": [
+            "rcuk_paeds_se_2026",
+            "erc_pls_2025"
+          ]
+        },
+        {
+          "name": "Lorazepam",
+          "id": "lorazepam-status-epilepticus",
+          "drug": "Lorazepam",
+          "type": "linear_max",
+          "factor": 0.1,
+          "max": 4,
+          "unit": "mg",
+          "route": "IV/IO",
+          "note": "max 2 benzodiazepine doses in total · pre-hospital doses included",
+          "formula_note": "repeat once after 5–10 min",
+          "note_by_age": [
+            {
+              "max_years": 4,
+              "formula_note": "repeat once after 5–10 min · max 2 doses in 24 h (excipients)"
+            },
+            {
+              "max_years": 999
+            }
+          ],
+          "contraindicated_below_months": 1,
+          "syringe_class": "benzodiazepine",
+          "group": "Seizures",
+          "references": [
+            "rcuk_paeds_se_2026",
+            "erc_pls_2025",
+            "aes_se_2016",
+            "ema_lorazepam_2024",
+            "kinderformularium_lorazepam"
+          ]
+        },
+        {
+          "name": "Diazepam",
+          "id": "diazepam-iv-status-epilepticus",
+          "drug": "Diazepam",
+          "type": "linear_range",
+          "low": 0.2,
+          "high": 0.25,
+          "max": 10,
+          "unit": "mg",
+          "route": "IV",
+          "note": "max 2 benzodiazepine doses in total · pre-hospital doses included",
+          "formula_note": "repeat once after 5–10 min",
+          "contraindicated_below_months": 1,
+          "syringe_class": "benzodiazepine",
+          "group": "Seizures",
+          "references": [
+            "erc_epals_2021",
             "erc_pls_2025"
           ]
         },
@@ -1646,63 +1723,6 @@
           "references": [
             "buccolam_smpc",
             "erc_pls_2025"
-          ]
-        },
-        {
-          "name": "Midazolam (IV)",
-          "id": "midazolam-iv-status-epilepticus",
-          "drug": "Midazolam",
-          "type": "linear_max",
-          "factor": 0.15,
-          "max": 10,
-          "unit": "mg",
-          "route": "IV/IO",
-          "note": "max 2 benzodiazepine doses in total · pre-hospital doses included",
-          "formula_note": "repeat once",
-          "syringe_class": "benzodiazepine",
-          "group": "Seizures",
-          "references": [
-            "rcuk_paeds_se_2026",
-            "erc_pls_2025"
-          ]
-        },
-        {
-          "name": "Lorazepam",
-          "id": "lorazepam-status-epilepticus",
-          "drug": "Lorazepam",
-          "type": "linear_max",
-          "factor": 0.1,
-          "max": 4,
-          "unit": "mg",
-          "route": "IV/IO",
-          "note": "max 2 benzodiazepine doses in total · pre-hospital doses included",
-          "formula_note": "repeat once",
-          "contraindicated_below_months": 1,
-          "syringe_class": "benzodiazepine",
-          "group": "Seizures",
-          "references": [
-            "rcuk_paeds_se_2026",
-            "aes_se_2016",
-            "ema_lorazepam_2024"
-          ]
-        },
-        {
-          "name": "Diazepam",
-          "id": "diazepam-iv-status-epilepticus",
-          "drug": "Diazepam",
-          "type": "linear_range",
-          "low": 0.15,
-          "high": 0.2,
-          "max": 10,
-          "unit": "mg",
-          "route": "IV",
-          "note": "max 2 benzodiazepine doses in total · pre-hospital doses included",
-          "formula_note": "repeat once",
-          "contraindicated_below_months": 1,
-          "syringe_class": "benzodiazepine",
-          "group": "Seizures",
-          "references": [
-            "aes_se_2016"
           ]
         },
         {
@@ -1858,8 +1878,7 @@
           "max_unit": "g",
           "unit": "mg",
           "route": "IV",
-          "note": "loading dose over 10 min",
-          "formula_note": "then 2 mg/kg/h for ≥8 h",
+          "formula_note": "loading dose over 10 min · then 2 mg/kg/h for ≥8 h",
           "references": [
             "rcpch_txa_2012",
             "faraoni_antifibrinolytic_2014",
@@ -2427,6 +2446,7 @@
     "ibuprofen-iv": "v0.0.74: removed (co-author review)",
     "paracetamol-oral": "v0.0.74: removed (co-author review)",
     "diastolic-bp": "v0.0.80: replaced by 'mean-arterial-pressure' — ERC PLS 2025 Table 2 tabulates MAP, not diastolic",
-    "rocuronium-laryngospasm": "v0.0.88: removed (clinician review); rocuronium stays under Induction"
+    "rocuronium-laryngospasm": "v0.0.88: removed (clinician review); rocuronium stays under Induction",
+    "insulin-glucose-hyperkalaemia": "v0.0.92: removed (clinician review, 29 Nov 2026)"
   }
 }

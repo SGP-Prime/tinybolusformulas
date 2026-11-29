@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.91** (updated 2026-11-28) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -111,7 +111,6 @@ Generated from `assets/formulary.json` **v0.0.91** (updated 2026-11-28) by `tool
 
 ### ETT insertion depth
 
-- Phipps LM, Thomas NJ, Gilmore RK, et al. Prospective assessment of guidelines for determining appropriate depth of endotracheal tube placement in children. Pediatr Crit Care Med 2005;6(5):519–522.
 - Lau N, Playfor SD, Rashid A, Dhanarass M. New formulae for predicting tracheal tube length. Paediatr Anaesth 2006;16(12):1238–1243.
 - Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies, 7th edition. Chichester: Wiley-Blackwell; 2023.
 
@@ -133,6 +132,7 @@ Generated from `assets/formulary.json` **v0.0.91** (updated 2026-11-28) by `tool
 
 - Children's Health Queensland, State-wide Emergency Care of Children Working Group. Paediatric Emergency Airway Management (CHQ-NSS-51065), p.2 'Paediatric Airway Equipment Size Guide' (face mask column; 'a guide only. Please refer to manufacturer's instructions'). Children's Health Queensland; May 2026.
 - Children's Health Queensland. Bag Valve Mask (BVM) Ventilation, clinical skill sheet CHQ-NSS-51018, version 2.0, p.1 'Face-mask selection' ('A correctly fitted mask should sit on the bridge of the nose, cover the entire mouth and finish on the cleft of the chin'). Children's Health Queensland; October 2024.
+- Martínez Mejías A. Soporte vital básico y avanzado pediátrico. In: Sociedad Española de Urgencias de Pediatría (SEUP). Protocolos diagnósticos y terapéuticos en Urgencias de Pediatría, 4ª edición, chapter 3, p.13 'Mascarilla facial' ('redondas en lactantes y triangulares en niños/as'; lactante defined p.7 as 'menor de un año'). SEUP; February 2024. seup.org/wp-content/uploads/2024/04/3_Soporte_vital_4ed.pdf
 
 ### Reservoir bag
 
@@ -257,7 +257,7 @@ Generated from `assets/formulary.json` **v0.0.91** (updated 2026-11-28) by `tool
 
 - Anderson BJ. Paracetamol (acetaminophen): mechanisms of action. Paediatr Anaesth 2008;18(10):915–921.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
-- Paracetamol 10 mg/mL solution for infusion — Summary of Product Characteristics. electronic Medicines Compendium (emc), current edition.
+- B. Braun Melsungen AG. Paracetamol 10 mg/ml solution for infusion, Summary of Product Characteristics (PL 03551/0128), section 4.2 dosing table ('≤ 10 kg: 7.5 mg/kg, maximum daily dose 30 mg/kg'; '> 10 kg to ≤ 33 kg: 15 mg/kg, 60 mg/kg not exceeding 2 g'; '> 33 kg to ≤ 50 kg: 15 mg/kg, 60 mg/kg not exceeding 3 g'; '> 50 kg: 1 g, 4 g' (3 g with additional risk factors for hepatotoxicity); 'The minimum interval between each administration must be at least 4 hours'; 'No more than 4 doses to be given in 24 hours'). electronic Medicines Compendium; text revised 18 April 2025. medicines.org.uk/emc/product/15148/smpc
 
 ### Metamizole
 
@@ -421,22 +421,12 @@ Generated from `assets/formulary.json` **v0.0.91** (updated 2026-11-28) by `tool
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies, 7th edition. Chichester: Wiley-Blackwell; 2023.
 
-### Insulin + glucose
-
-- Royal Children's Hospital Melbourne. Clinical Practice Guideline: Hyperkalaemia. rch.org.au/clinicalguide (current edition).
-- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
-
 ### Salbutamol (nebulized, hyperkalaemia)
 
 - Royal Children's Hospital Melbourne. Clinical Practice Guideline: Hyperkalaemia. rch.org.au/clinicalguide (current edition).
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
 #### Seizures
-
-### Midazolam (buccal)
-
-- Takeda. Buccolam (midazolam) oromucosal solution · Summary of Product Characteristics (prolonged acute convulsive seizures, 3 months to <18 years). electronic medicines compendium, medicines.org.uk/emc/product/2768 (current edition).
-- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
 ### Midazolam (IV)
 
@@ -446,12 +436,20 @@ Generated from `assets/formulary.json` **v0.0.91** (updated 2026-11-28) by `tool
 ### Lorazepam
 
 - Resuscitation Council UK. Treating convulsive status epilepticus in children (paediatric emergency algorithms, version 6, February 2026; reflects ERC Guidelines 2025). resus.org.uk (current edition).
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Glauser T, Shinnar S, Gloss D, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults: report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr 2016;16(1):48–61.
-- European Medicines Agency, CHMP. Lorazepam Macure (lorazepam 4 mg/ml solution for injection) · referral under Article 13 of Regulation (EC) No 1234/2008 (EMEA/H/A-13/1536), assessment report EMA/390606/2024 (status epilepticus in infants from 1 month, children and adolescents: 0.1 mg/kg IV, maximum 4 mg per dose, a maximum of two doses; contraindicated in neonates). ema.europa.eu, 2024.
+- European Medicines Agency, CHMP. Lorazepam Macure (lorazepam 4 mg/ml solution for injection) · referral under Article 13 of Regulation (EC) No 1234/2008 (EMEA/H/A-13/1536), assessment report EMA/390606/2024 (status epilepticus in infants from 1 month, children and adolescents: 0.1 mg/kg IV, maximum 4 mg per dose, a maximum of two doses; contraindicated in neonates; Annex III SmPC 4.2: 'Due to the potential risk of toxicity from accumulation of excipients the maximum dose … should not be repeated within 24 hours in children under 5 years of age', PIL: not more than two doses on a single day under 5 years). ema.europa.eu, 27 June 2024.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: lorazepam (status epilepticus, IV, 1 month–18 years: 0.1 mg/kg/dose bolus, max 4 mg/dose; SE dose last revised 9 October 2020 per the NVN paediatric status epilepticus guideline). kinderformularium.nl/geneesmiddel/139/lorazepam (current edition).
 
 ### Diazepam
 
-- Glauser T, Shinnar S, Gloss D, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults: report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr 2016;16(1):48–61.
+- Van de Voorde P, Turner NM, Djakow J, et al. European Resuscitation Council Guidelines 2021: Paediatric Life Support. Resuscitation. 2021;161:327–387.
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
+
+### Midazolam (buccal)
+
+- Takeda. Buccolam (midazolam) oromucosal solution · Summary of Product Characteristics (prolonged acute convulsive seizures, 3 months to <18 years). electronic medicines compendium, medicines.org.uk/emc/product/2768 (current edition).
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
 ### Levetiracetam
 

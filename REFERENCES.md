@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.93** (updated 2026-11-29) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -45,7 +45,7 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
-### Adrenaline (cardiac arrest)
+### Adrenaline
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16_suppl_2):S479–S537.
@@ -107,10 +107,11 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 ### ETT
 
 - Duracher C, Schmautz E, Martinon C, et al. Evaluation of cuffed tracheal tube size predicted using the Khine formula in children. Paediatr Anaesth 2008;18(2):113–118.
-- European Resuscitation Council. ERC Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. Resuscitation. 2025;215(Suppl 1):110766.
+- Hogeveen M, Monnelly V, Binkhorst M, et al. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. Resuscitation 2025;215(Suppl 1):110766, p.20 Table 7 'Approximate tracheal tube size and lengths for oral and nasal intubation' (internal diameter and oral intubation length by birthweight/gestation: 500 g 2.5 mm, 6.0 cm … 3000 g 3.0/3.5 mm, 9.5 cm … 4000 g 3.5 mm, 10.5 cm). doi:10.1016/j.resuscitation.2025.110766
 
 ### ETT insertion depth
 
+- Hogeveen M, Monnelly V, Binkhorst M, et al. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. Resuscitation 2025;215(Suppl 1):110766, p.20 Table 7 'Approximate tracheal tube size and lengths for oral and nasal intubation' (internal diameter and oral intubation length by birthweight/gestation: 500 g 2.5 mm, 6.0 cm … 3000 g 3.0/3.5 mm, 9.5 cm … 4000 g 3.5 mm, 10.5 cm). doi:10.1016/j.resuscitation.2025.110766
 - Lau N, Playfor SD, Rashid A, Dhanarass M. New formulae for predicting tracheal tube length. Paediatr Anaesth 2006;16(12):1238–1243.
 - Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies, 7th edition. Chichester: Wiley-Blackwell; 2023.
 
@@ -148,12 +149,38 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 - Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies, 7th edition. Chichester: Wiley-Blackwell; 2023.
 - Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
+- NSW Health. Nasogastric and Orogastric Tube Insertion and Management in Neonates, Infants and Children, Guideline GL2025_015 (issued 13 October 2025), §3.4.9 'Guide to gastric tube sizes', p.12 (decompression: preterm 6 Fr; term <28 days 8 Fr; to 2 years 8 Fr; 2–8 years 8–10 Fr; >8 years 10–14 Fr) and §3.5 step 1, p.15 (NEMU: nose to ear lobe to the midpoint between xiphoid process and umbilicus). www1.health.nsw.gov.au/pds/ActivePDSDocuments/GL2025_015.pdf
+- Children's Health Queensland. Queensland Paediatric Emergency Care skill sheet: Nasogastric Tube Insertion, CHQ-NSS-51009 v3 (August 2026), 'Nasogastric Tube Size Selection' table, p.1 (decompression: 0–4 months 6–8 Fr; 4–24 months 8–10 Fr; 2–4 years 10 Fr; 4–8 years 10–12 Fr; >8 years 12–14 Fr) and insertion steps 3–4, p.2 (nare–tragus–xiphoid–halfway to umbilicus). childrens.health.qld.gov.au
+- Freeman D, Saxton V, Holberton J. A weight-based formula for the estimation of gastric tube insertion length in newborns. Adv Neonatal Care 2012;12(3):179–182. PMID 22668691 (nasogastric length (cm) = 3 × weight (kg) + 13; orogastric = 3 × weight (kg) + 12; derived in infants of 397–4131 g).
+- Ellett MLC, Cohen MD, Perkins SM, Croffie JMB, Lane KA, Austin JK. Comparing methods of determining insertion length for placing gastric tubes in children 1 month to 17 years of age. J Spec Pediatr Nurs 2012;17(1):19–32. PMID 22188269 (randomised comparison: ARHB and NEMU more accurate than NEX; 'NEX should no longer be used').
 
 ### Oral / nasal airway sizing
 
 - Van de Voorde P, Turner NM, Djakow J, et al. European Resuscitation Council Guidelines 2021: Paediatric Life Support. Resuscitation. 2021;161:327–387.
 - Nemeth M, et al. Resuscitation. 2023;184:109702 (GUEDEL-I: oropharyngeal airway sizing by facial landmarks; PMID 36702339).
 - Nemeth M, et al. Resuscitation. 2021 (WEND:LI: nasopharyngeal airway sizing landmarks; PMID 34600970).
+
+### Peripheral venous catheter
+
+- Sydney Children's Hospitals Network. Peripheral Intravenous Catheters – Clinical Standard, Practice Guideline 2013-9077 v5.1 (effective 1 November 2024, published 12 June 2025), Appendix 2 'PIVC size and use', p.16 (26 G NICU neonates / 24 G infants; 22 G toddlers and school ages; 20 G older school age and adolescence; >20 G up to 14 G for intraoperative, trauma and fluid resuscitation). resources.schn.health.nsw.gov.au/policies/policies/pdf/2013-9077.pdf
+- Children's Hospital of Philadelphia. Vascular Access Clinical Pathway – Emergency Department: Guidelines for Choosing Catheter Sizes in the Emergency Department, table row 'Traditionally-placed Peripheral IV (G)' (24 G <1 month; 24–22 G 1 month–8 years; 22 G 8–12 years; 22–20 G 13–18 years). chop.edu/clinical-pathway/iv-access-improvement-project-guidelines-choosing-catheter-sizes (accessed 29 November 2026).
+- World Health Organization. Pocket Book of Hospital Care for Children: Guidelines for the Management of Common Childhood Illnesses, 2nd edition. Geneva: WHO; 2013 (ISBN 978 92 4 154837 3), Annex 3 'Equipment sizes', p.375 (IV cannula 24/22 G 0–5 months; 22 G 6–12 months; 22/18 G 1–3 years; 20/16 G 4–7 years).
+- Becton Dickinson. BD Insyte Autoguard Shielded IV Catheter, product specifications REF 381412 (24 G × 19 mm, gravity flow 20 mL/min), 381423 (22 G × 25 mm, 35 mL/min), 381433 (20 G × 25 mm, 65 mL/min), 381444 (18 G × 30 mm, 105 mL/min). bd.com (accessed 29 November 2026).
+- B. Braun Medical Inc. Introcan Safety 3 Closed IV Catheter brochure VAD76_7/19 (2019), 'Available Configurations' table (gravity flow: 24 G × 19 mm 22 mL/min; 22 G × 25 mm 35; 20 G × 25 mm 65; 18 G × 32 mm 105 — longer catheters flow less).
+
+### Central venous catheter
+
+- Prentice E. Choosing the correct PICC and CVC size. Department of Anaesthesia and Pain Management, The Royal Children's Hospital Melbourne; July 2011, table 'CVC sizes' (<10 kg 4 Fr; 10–20 kg 4.5–5 Fr; 20–40 kg 5 Fr; >40 kg 7 Fr). rch.org.au/uploadedFiles/Main/Content/anaes/choosing_CVC_and_PICC_size.pdf
+- Children's Hospital of Philadelphia. Vascular Access Clinical Pathway – Inpatient – Catheter Size Guide, 'PICU Guidelines for Catheter Selection', row 'Central Venous Catheter (Fr)' (≤12 months / 2.5–10 kg 4 Fr; 13 months–12 years 5 Fr; ≥13 years 7 Fr). chop.edu/clinical-pathway/vascular-access-catheter-size-guide (accessed 29 November 2026).
+- Scott-Warren VL, Morley RB. Paediatric vascular access. BJA Education 2015;15(4):199–206, p.202 'Short-term central venous catheters' (4–5 Fr <6 months, 5 Fr 6 months–5 years, 7 Fr >5 years; internal jugular line length 5 cm <15 kg, 8 cm 16–40 kg, 13 cm >40 kg). doi:10.1093/bjaceaccp/mku050
+- Andropoulos DB, Bent ST, Skjonsby B, Stayer SA. The optimal length of insertion of central venous catheters for pediatric patients. Anesth Analg 2001;93(4):883–886. PMID 11574350 (right internal jugular and subclavian lines, n = 452: 'correct length of insertion (cm) = (height in cm/10) - 1 for patients ≤100 cm in height, and (height in cm/10) - 2 for patients >100 cm in height').
+
+### Urinary catheter
+
+- The Royal Children's Hospital Melbourne. Nursing guideline: Indwelling urinary catheter – insertion and ongoing care (updated October 2024), 'Catheter size' table and 'Balloon size' (6 Fr <6 months, Nelaton recommended; 6–8 Fr, preferably 8, at 1 year; 8 Fr 2 years; 8–10 Fr 3 years; 10 Fr 5–6 years; 10–12 Fr 8 years; 12–14 Fr 12 years; sterile water only). rch.org.au/rchcpg/hospital_clinical_guideline_index/Indwelling_urinary_catheter_insertion_and_ongoing_care/
+- Starship Child Health. Nursing guideline: Urinary catheter management (last published 19 February 2026), 'Size and length selection of catheters' table and 'Balloon size' (Foley 6 Fr 0–6 months … 12–14 Fr 12 years; balloon 1.5 mL in 6 Fr, 3 or 5 mL in 8–10 Fr, 10 mL in 12 Fr and adult catheters; 'Only use sterile water to inflate the balloon'). starship.org.nz/guidelines/urinary-catheter-management/
+- Sydney Children's Hospitals Network. Catheters (Urinary) Management, Procedure 2016-9035 v3.1 (published 7 February 2025), p.6 'Approximate size selection guideline' (Fg 6 0–1 year; 6–8 at 1 year; 8 at 2 years; 8–10 at 3–4 years; 10 at 5–6 years; 10–12 at 7–8 years; 12–14 from 9 years). resources.schn.health.nsw.gov.au/policies/policies/pdf/2016-9035.pdf
+- Child and Adolescent Health Service, Western Australia (Neonatology). Guideline: Urethral Catheterisation (last reviewed August 2024), p.3 Table 1 'Catheter Size Guide' (5 Fr <1500 g; 5 Fr or 6 Fr Foley 1500–2500 g; 6 Fr Foley 0–6 months; feeding tubes not recommended; balloons generally not inflated in neonates). cahs.health.wa.gov.au
 
 ## Induction
 
@@ -163,6 +190,8 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 - Westrin P. The induction dose of propofol in infants 1–6 months of age and in children 10–16 years of age. Anesthesiology 1991;74(3):455–458.
 - van Dijk H, Hendriks MP, van Eck-Smaling MM, van Wolfswinkel L, van Loon K. Age-stratified propofol dosage for pediatric procedural sedation and analgesia. Anesth Analg 2023;136(3):551–558.
 - Kim SH, Hong JY, Suk EH, Jeong SM, Park PH. Optimum bolus dose of propofol for tracheal intubation during sevoflurane induction without neuromuscular blockade in children. Anaesth Intensive Care 2011;39(5):899–903.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: propofol (anesthesie, algemeen, IV, term neonate: 'Inleiding van de anaesthesie: 1 - 3 mg/kg/dosis, bolus. Langzaam titreren' — induction 1–3 mg/kg/dose, titrate slowly; off-label, expert opinion of the NVK neonatal pharmacology working group 2018; 1 month–18 years 2.5–4 mg/kg/dose). kinderformularium.nl/geneesmiddel/141/propofol (accessed 29 November 2026).
+- Aspen Pharma Trading Limited. Propofol 10 mg/ml (1%) emulsion for injection or infusion · Summary of Product Characteristics, sections 4.2 and 4.4 ('Propofol 1% is not recommended for induction of anaesthesia in children aged less than 1 month'; 'Relative overdose could occur on administering doses recommended for older children and result in severe cardiovascular depression'). electronic medicines compendium, medicines.org.uk/emc/product/5492/smpc (revised August 2025).
 
 ### Thiopental
 
@@ -170,15 +199,16 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 ### Etomidate
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
-- Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: etomidaat (anaesthesie, inductie, IV: term neonate and 1–6 months 0.2–0.4 mg/kg/dose, 6 months–18 years 0.3–0.4 mg/kg/dose, bolus over 15–60 s, single dose; doses up to 0.4 mg/kg on-label). kinderformularium.nl/geneesmiddel/138/etomidaat (neonatal advice revised 4 July 2024).
+- B. Braun Medical Ltd. Etomidate 2 mg/ml emulsion for injection · Summary of Product Characteristics, sections 4.1–4.3 ('the effective hypnotic dose is 0.3 mg of etomidate per kg body weight'; 'In children under 15 years the dosage may need to be increased: a supplementary dose of up to 30% of the normal dose for adults is sometimes necessary'; indicated from 6 months, neonates and infants up to 6 months 'except for imperative indications'). electronic medicines compendium, medicines.org.uk/emc/product/15214/smpc (revised 31/07/2024).
+- Piramal Critical Care Ltd. Hypnomidate 2 mg/ml Injection · Summary of Product Characteristics, section 4.2 ('Adults and children: A dose of 0.3 mg/kg bodyweight given intravenously at induction of anaesthesia'; 'In children under 15 years of age the dosage may need to be increased: a supplementary dose of up to 30% of the normal dose for adults is sometimes necessary'). electronic medicines compendium, medicines.org.uk/emc/product/9777/smpc (revised 02/2024).
 
 ### Ketamine
 
 - Craven R. Ketamine. Anaesthesia 2007;62(Suppl 1):48–53.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
-### Ketamine (IM)
+### Ketamine (IM, sedation)
 
 - Craven R. Ketamine. Anaesthesia 2007;62(Suppl 1):48–53.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
@@ -219,9 +249,11 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 ### Succinylcholine
 
-- Mazurek AJ, Rae B, Hann S, et al. Rocuronium versus succinylcholine: are they equally effective during rapid-sequence induction of anesthesia? Anesth Analg 1998;87(6):1259–1262.
-- Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
-- Meakin G, McKiernan EP, Morris P, Baker RD. Dose-response curves for suxamethonium in neonates, infants and children. Br J Anaesth 1989;62(6):655–658.
+- Meakin G, McKiernan EP, Morris P, Baker RD. Dose-response curves for suxamethonium in neonates, infants and children. Br J Anaesth 1989;62(6):655–658. PMID 2751920 ('we recommend an intubating dose of 3 mg kg-1 for neonates and infants and 2 mg kg-1 for children. These doses are 50-100% greater than those previously recommended for paediatric patients'; ED90 517 and 608 vs 352 µg/kg).
+- Meakin G, Walker RW, Dearlove OR. Myotonic and neuromuscular blocking effects of increased doses of suxamethonium in infants and children. Br J Anaesth 1990;65(6):816–818. PMID 2265051 ('Compared with adults given suxamethonium 1 mg kg-1, infants required 3-4 mg kg-1 and children at least 2 mg kg-1 to produce 6-8 min of neuromuscular block').
+- ADVANZ Pharma. Suxamethonium Chloride 50 mg/ml Solution for Injection · Summary of Product Characteristics (intravenous: 'The recommended intravenous dose of Suxamethonium for neonates and infants is 2 mg/kg. A dose of 1 mg/kg in older children is recommended'; intramuscular: infants up to 4–5 mg/kg, older children up to 4 mg/kg; a total dose of 150 mg should not be exceeded). electronic medicines compendium, medicines.org.uk/emc/product/5189 (current edition).
+- Anectine (succinylcholine chloride) injection, prescribing information, section 2.3 (intravenous: '2 mg/kg for infants and other small pediatric patients; for older pediatric patients and adolescents the dose is 1 mg/kg') and section 2.4 (intramuscular: up to 3–4 mg/kg, not more than 150 mg in total). Civica, Inc. (current revision, DailyMed).
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: suxamethonium (IV at intubation, single dose: term neonate and 1 month–1 year 2 mg/kg; 1–12 years 1–2 mg/kg; 12–18 years 1 mg/kg). kinderformularium.nl/geneesmiddel/284/suxamethonium (dosing revised 3 May 2024).
 
 ### Atracurium
 
@@ -257,7 +289,7 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 - Anderson BJ. Paracetamol (acetaminophen): mechanisms of action. Paediatr Anaesth 2008;18(10):915–921.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
-- B. Braun Melsungen AG. Paracetamol 10 mg/ml solution for infusion, Summary of Product Characteristics (PL 03551/0128), section 4.2 dosing table ('≤ 10 kg: 7.5 mg/kg, maximum daily dose 30 mg/kg'; '> 10 kg to ≤ 33 kg: 15 mg/kg, 60 mg/kg not exceeding 2 g'; '> 33 kg to ≤ 50 kg: 15 mg/kg, 60 mg/kg not exceeding 3 g'; '> 50 kg: 1 g, 4 g' (3 g with additional risk factors for hepatotoxicity); 'The minimum interval between each administration must be at least 4 hours'; 'No more than 4 doses to be given in 24 hours'). electronic Medicines Compendium; text revised 18 April 2025. medicines.org.uk/emc/product/15148/smpc
+- B. Braun Melsungen AG. Paracetamol 10 mg/ml solution for infusion, Summary of Product Characteristics (PL 03551/0128), section 4.2 dosing table ('≤ 10 kg: 7.5 mg/kg, maximum daily dose 30 mg/kg'; '> 10 kg to ≤ 33 kg: 15 mg/kg, 60 mg/kg not exceeding 2 g'; '> 33 kg to ≤ 50 kg: 15 mg/kg, 60 mg/kg not exceeding 3 g'; '> 50 kg: 1 g, 4 g' (3 g with additional risk factors for hepatotoxicity); 'The minimum interval between each administration must be at least 4 hours'; 'No more than 4 doses to be given in 24 hours'; 'The 10 ml ampoule is restricted to term newborn infants, infants and toddlers weighing up to 10 kg'; 'Preterm newborn infants: No safety and efficacy data are available for premature newborn infants'). electronic Medicines Compendium; text revised 18 April 2025. medicines.org.uk/emc/product/15148/smpc
 
 ### Metamizole
 
@@ -312,8 +344,9 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 ### Adrenaline (infusion)
 
-- Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare providers (incl. the refractory anaphylaxis algorithm). May 2021. resus.org.uk.
+- Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare providers. May 2021, section 6.6 'IV adrenaline infusion' ('Mix 1 mg (1 mL of 1 mg/ml [1:1 000]) adrenaline in 100 mL of 0.9% sodium chloride and connect using an infusion pump via a dedicated line'; 'In children and adults, start at 0.5 – 1.0 mL/kg/h depending on severity: Moderate severity 0.5 mL/kg/h (~0.1 micrograms/kg/min); Severe (hypotensive or hypoxic) 1 mL/kg/h'; 'Titrate up or down according to response, aiming for the lowest effective rate') and Appendix 3. resus.org.uk
 - Resuscitation Council UK. Paediatric emergency algorithms & resources (version 6, February 2026; reflects ERC Guidelines 2025). resus.org.uk.
+- The Royal Children's Hospital Melbourne. Clinical Practice Guideline: Anaphylaxis (last updated October 2025), 'Peripheral IV adrenaline infusion' ('Mix 1 mL of 1:1000 adrenaline in 1000 mL of sodium chloride 0.9% (approx 1 microg/mL). Start infusion at 5 mL/kg/hr (approx 0.1 microg/kg/min)'). rch.org.au/clinicalguide/guideline_index/anaphylaxis/
 
 ### Clemastine
 
@@ -378,8 +411,8 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 - Gavel G, Walker RWM. Laryngospasm in anaesthesia. Contin Educ Anaesth Crit Care Pain 2014;14(2):47–51.
 - Association of Anaesthetists. Quick Reference Handbook — 3-6 Laryngospasm and stridor (v.1, 2018; June 2023 edition: propofol, rocuronium, atracurium or suxamethonium 0.25–0.5 mg/kg IV; suxamethonium 4 mg/kg IM including intralingual). anaesthetists.org.
-- Anectine (succinylcholine chloride) injection, prescribing information, section 2.4 (intramuscular: up to 3–4 mg/kg, not more than 150 mg in total). Civica, Inc. (current revision, DailyMed).
-- ADVANZ Pharma. Suxamethonium Chloride 50 mg/ml Solution for Injection · Summary of Product Characteristics (intramuscular: infants up to 4–5 mg/kg, older children up to 4 mg/kg; a total dose of 150 mg should not be exceeded). electronic medicines compendium, medicines.org.uk/emc/product/5189 (current edition).
+- Anectine (succinylcholine chloride) injection, prescribing information, section 2.3 (intravenous: '2 mg/kg for infants and other small pediatric patients; for older pediatric patients and adolescents the dose is 1 mg/kg') and section 2.4 (intramuscular: up to 3–4 mg/kg, not more than 150 mg in total). Civica, Inc. (current revision, DailyMed).
+- ADVANZ Pharma. Suxamethonium Chloride 50 mg/ml Solution for Injection · Summary of Product Characteristics (intravenous: 'The recommended intravenous dose of Suxamethonium for neonates and infants is 2 mg/kg. A dose of 1 mg/kg in older children is recommended'; intramuscular: infants up to 4–5 mg/kg, older children up to 4 mg/kg; a total dose of 150 mg should not be exceeded). electronic medicines compendium, medicines.org.uk/emc/product/5189 (current edition).
 
 #### Cardiovascular
 
@@ -409,7 +442,8 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 ### Glucagon
 
-- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: glucagon (severe hypoglycaemia: <25 kg 0.5 mg, >25 kg 1 mg SC/IM; repeat or give IV glucose if no effect after 10 min). kinderformularium.nl/geneesmiddel/40104/glucagon (current edition).
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: glucagon (severe hypoglycaemia: <25 kg 0.5 mg, ≥25 kg 1 mg SC/IM; 'Nasaal ≥ 1 jaar … In één neusgat: 3 mg/dosis, éénmalig' — nasal from 1 year, 3 mg into one nostril, once, age limit lowered from 4 to 1 year on 22 October 2025 per the SmPC; if no effect after 10 min, repeat the dose or give IV glucose). kinderformularium.nl/geneesmiddel/191/glucagon (current edition).
+- Amphastar Pharmaceuticals / Eli Lilly. Baqsimi 3 mg nasal powder in single-dose container · Summary of Product Characteristics (EPAR product information), sections 4.1 ('severe hypoglycaemia in adults, adolescents, and children aged 1 year and over with diabetes mellitus') and 4.2 ('The recommended dose is 3 mg glucagon administered into one nostril'; 0 to <1 year: safety and efficacy not established). European Medicines Agency, ema.europa.eu/en/documents/product-information/baqsimi-epar-product-information_en.pdf (SmPC dated 15 September 2025 per the Kinderformularium reference list; current edition).
 
 ### Calcium gluconate 10%
 
@@ -420,6 +454,7 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies, 7th edition. Chichester: Wiley-Blackwell; 2023.
+- Torbay Pharmaceuticals Limited. Sodium Bicarbonate 8.4% w/v Solution for Injection · Summary of Product Characteristics, section 2 ('Each mL solution for injection contains 84 mg sodium bicarbonate') and section 4.2, paediatric population ('The usual dose is 1 mmol/kg by slow iv injection (1 mL/kg 8.4% solution)'; 'In premature infants and neonates, the 8.4% solution should be diluted 1:1 with 5% w/v dextrose'). electronic medicines compendium, medicines.org.uk/emc/product/101437/smpc (revised 27/11/2025).
 
 ### Salbutamol (nebulized, hyperkalaemia)
 
@@ -448,7 +483,7 @@ Generated from `assets/formulary.json` **v0.0.92** (updated 2026-11-29) by `tool
 
 ### Midazolam (buccal)
 
-- Takeda. Buccolam (midazolam) oromucosal solution · Summary of Product Characteristics (prolonged acute convulsive seizures, 3 months to <18 years). electronic medicines compendium, medicines.org.uk/emc/product/2768 (current edition).
+- Neuraxpharm Pharmaceuticals, S.L. BUCCOLAM (midazolam) oromucosal solution · Summary of Product Characteristics, section 4.2 (3 to 6 months, hospital setting, 2.5 mg; >6 months to <1 year 2.5 mg; 1 to <5 years 5 mg; 5 to <10 years 7.5 mg; 10 years and above 10 mg; 'Carers should only administer a single dose of midazolam'; 'A second or repeat dose when seizures re-occur after an initial response should not be given without prior medical advice'). electronic medicines compendium, medicines.org.uk/emc/product/2768/smpc (text revised 07/10/2024).
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
 ### Levetiracetam

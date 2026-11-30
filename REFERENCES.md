@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.94** (updated 2026-11-29) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -106,6 +106,11 @@ Generated from `assets/formulary.json` **v0.0.94** (updated 2026-11-29) by `tool
 
 ### ETT
 
+- Kleinman ME, de Caen AR, Chameides L, et al. Part 10: Pediatric basic and advanced life support: 2010 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations. Circulation 2010;122(16 Suppl 2):S466–S515. PMID 20956258; PMC3748977 (cuffed tracheal tube: 'reasonable to use a tube with an ID of 3.0 mm' in infants ≥3.5 kg and <1 year of age, 3.5 mm in children between 1 and 2 years of age, and after the age of 2 the formula ID (mm) = (age in years/4) + 3.5; knowledge gap: 'Is there an upper age limit for the validity of the formula to estimate tube size?').
+- Australian and New Zealand Committee on Resuscitation. ANZCOR Guideline 12.2 – Paediatric Advanced Life Support (PALS). Approved April 2026 (cuffed tubes: term newborn (>3 kg) 3.0 mm, infant up to 12 months 3.0 mm, child 1–2 years 3.5 mm, child >2 years: age (in years)/4 + 3.5; uncuffed tubes: infant up to 6 months 3.5 mm, infant 7–12 months 4.0 mm, child >1 year: age (in years)/4 + 4). anzcor.org/home/paediatric-advanced-life-support/guideline-12-2-paediatric-advanced-life-support-pals (accessed 30 November 2026).
+- Cheng A, Bhanji F. A case-based update: 2010 paediatric basic and advanced life-support guidelines. Paediatr Child Health 2011;16(5):295–300. PMID 22547949; PMC3114995 (cuffed tracheal tube: 3.0 mm ID for an infant younger than one year of age, 3.5 mm for patients one to two years of age, 3.5 + (age/4) after two years; 'For uncuffed tubes, select a tube size with an ID that is 0.5 mm larger than what is recommended for cuffed tubes for that age').
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
+- Schmidt-Deubig I, Kemper M, Wendel-Garcia PD, Weiss M, Thomas J, Both CP, Schmitz A. Exchange rates of second generation Microcuff® pediatric endotracheal tubes in children weighing more than 3 kg: a retrospective audit. Anaesthesiologie 2024;73(12):829–836. PMID 39609304; PMC11615024 (14,188 children ≥3 kg and younger than 16 years; manufacturer's size chart, Table 1: 5.5 mm at 8 to <10 years, 6.0 at 10 to <12, 6.5 at 12 to <14, 7.0 at 14 to <16; 98% of children in each of these bands without tube exchange).
 - Duracher C, Schmautz E, Martinon C, et al. Evaluation of cuffed tracheal tube size predicted using the Khine formula in children. Paediatr Anaesth 2008;18(2):113–118.
 - Hogeveen M, Monnelly V, Binkhorst M, et al. European Resuscitation Council Guidelines 2025: Newborn resuscitation and support of transition of infants at birth. Resuscitation 2025;215(Suppl 1):110766, p.20 Table 7 'Approximate tracheal tube size and lengths for oral and nasal intubation' (internal diameter and oral intubation length by birthweight/gestation: 500 g 2.5 mm, 6.0 cm … 3000 g 3.0/3.5 mm, 9.5 cm … 4000 g 3.5 mm, 10.5 cm). doi:10.1016/j.resuscitation.2025.110766
 

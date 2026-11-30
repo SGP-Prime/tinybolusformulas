@@ -1,7 +1,7 @@
 {
   "$schema_comment": "TinyBolus formulary. Edit values here to correct doses/ranges; the app picks up changes on next launch (via remote fetch). Item types: 'linear' (factor * weight), 'linear_range' (low..high * weight), 'linear_max' (factor * weight, capped at max), 'fixed' (string value, no calc), 'computed' (dispatches to a named calculator in lib/calculators/). All weights in kg. Units: mg, µg (microgram), mL, mL/h, J, cm. SCHEMA V2 (v0.0.69): every item carries 'id' (stable slug — IMMUTABLE, never renamed, never reused; survives section moves and display renames; the app keys user visibility prefs on it), 'drug' (display line one) and optional 'qualifier' (display line two, NEVER contains the route — the 'route' field is the only route surface). 'name' is the frozen v1 legacy display string old binaries read; for new rows author name as \"Drug (qualifier)\" per existing convention — on-device validate() rejects structural contradictions (missing/duplicate/malformed ids, mixed id-less payloads, wrong drug prefix, fabricated qualifiers, route tokens inside qualifier), and the app repo's test suite additionally enforces EXACT drug/qualifier derivation from name+route for this bundled file. Deleting a row moves its id into $retired_ids forever. 'group' (optional, v0.0.82): short sub-heading label; rows sharing a group must be adjacent, and the app prints the label once above the first visible row of the group. Presentational only. 'syringe_class' (optional, v0.0.83): ISO 26825 syringe-label colour class of the DRUG (never the indication) — one of induction, benzodiazepine, benzodiazepine_antagonist, opioid, opioid_antagonist, neuromuscular_blocker, nmb_antagonist, anticholinergic, vasopressor, hypotensive, local_anaesthetic, antiemetic; omitted when the standard has no class for the drug. Presentational only: the app draws a small dot in the class colour beside the drug name (antagonist classes striped). 'formula_note' (optional, v0.0.87): formula-layer note — derivations, concentrations/preparations, administration speed, intervals, repeats, escalation arithmetic, follow-on regimens, monitoring — rendered under the formula line ONLY while 'Show formulas' is on; 'note' keeps only what makes the number safe (a condition changing the number, a safety qualifier, the concentration behind a volume/rate value; v0.0.92: also the shock timing of an arrest antiarrhythmic — administration speeds, the four push-hazard ones included, live in formula_note since v0.0.92). Both ≤90 characters. 'note_by_age' (optional, v0.0.87): age brackets (max_months / max_years, first match wins, terminal max_years 999) carrying only 'note' and/or 'formula_note'; the matched bracket's non-null fields replace the item-level ones for that patient (empty string clears), so an age-clause note prints only the clause for the age at hand. v0.0.88: the former Respiratory section lives on as the 'Respiratory' group inside Emergency Drugs (item ids unchanged; the section id 'respiratory' is gone — the app pins the pre-v2 'respiratory:' keys of the moved rows to their ids, and folds a hidden 'respiratory' section preference into per-row hides). v0.0.89: 'note_by_weight' — the weight-scoped twin of note_by_age (brackets by 'max_kg', first bracket whose max_kg ≥ the patient's weight wins, terminal max_kg 999). (v0.0.89–v0.0.91 the defibrillation row used it to print its 'max 120–200 J' clause only above 30 kg; since v0.0.92 that ceiling is a data cap — 'max': 200 on a linear_max row — and the bracket scopes the formula-layer explanation instead.) The Emergency Drugs group 'Status epilepticus' is labelled 'Seizures' (item ids unchanged). v0.0.90: inside 'note' and 'formula_note' the ONLY clause separator is ' · ' (the app breaks a line that would wrap at those separators, so a separator is a layout promise, not punctuation); no dashes or semicolons between clauses.",
-  "version": "0.0.94",
-  "updated": "2026-11-29",
+  "version": "0.0.95",
+  "updated": "2026-11-30",
   "source": "TinyBolus_Formularium_v1.md",
   "remote_config": {
     "enabled": true,
@@ -152,7 +152,11 @@
     "pch_phenylephrine_2025": "Perth Children's Hospital (Child and Adolescent Health Service, Western Australia). Medication Management Manual, Monograph: Phenylephrine (Parenteral), p.2, under 'Hypotension (4 weeks to 18 years)', intravenous injection: '5 – 20 microg/kg/dose every 10 – 15 minutes as needed. Maximum initial dose 500 microg/dose' (Tet spells: 'Dose as for hypotension'; the monograph's own sources are Clinical Pharmacology, AMH, UpToDate/Lexicomp, MIMS, RCH Melbourne and the AIDH). Approved by the PCHN Medication Safety Committee October 2025, endorsed by the CAHS Drug and Therapeutics Committee November 2025, first issued November 2025, next review October 2028. pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Phenyleprine.pdf (accessed 29 November 2026).",
     "kinderformularium_fenylefrine": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis' from 1 month; neonates and infants 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 µg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 29 November 2026).",
     "atracurium_fda_label_hospira": "Hospira, Inc. Atracurium besylate injection, USP · US prescribing information (DailyMed SPL, setid de1c2dcd-295b-47ce-b7a1-a8be59939a54, version 12, effective 23 November 2023; label revised 07/2021). Dosage and Administration, Pediatric Patients: 'An atracurium besylate dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anesthesia' and 'No atracurium dosage adjustments are required for pediatric patients two years of age or older' (adults: 'An atracurium besylate dose of 0.4 to 0.5 mg/kg (1.7 to 2.2 times the ED95), given as an intravenous bolus injection, is the recommended initial dose for most patients'); Precautions, Pediatric Use: 'Safety and effectiveness in pediatric patients below the age of 1 month have not been established.' dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de1c2dcd-295b-47ce-b7a1-a8be59939a54 (accessed 29 November 2026).",
-    "atracurium_monograph_sandoz": "Sandoz Canada Inc. Atracurium Besylate Injection · Product Monograph (Health Canada Drug Product Database; date of revision 25 March 2013, control no. 161881; DIN 02236759, licence cancelled 29 March 2021 — an archived monograph, its paediatric text identical to the current US label). Dosage and Administration, Children: 'A dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anaesthesia' and 'No dosage adjustments are required for pediatric patients 2 years of age or older' (adults: 0.4 to 0.5 mg/kg); Precautions, Children: 'Safety and effectiveness in children below the age of 1 month have not been established.' pdf.hres.ca/dpd_pm/00020057.PDF (accessed 29 November 2026)."
+    "atracurium_monograph_sandoz": "Sandoz Canada Inc. Atracurium Besylate Injection · Product Monograph (Health Canada Drug Product Database; date of revision 25 March 2013, control no. 161881; DIN 02236759, licence cancelled 29 March 2021 — an archived monograph, its paediatric text identical to the current US label). Dosage and Administration, Children: 'A dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anaesthesia' and 'No dosage adjustments are required for pediatric patients 2 years of age or older' (adults: 0.4 to 0.5 mg/kg); Precautions, Children: 'Safety and effectiveness in children below the age of 1 month have not been established.' pdf.hres.ca/dpd_pm/00020057.PDF (accessed 29 November 2026).",
+    "ilcor_peds_2010": "Kleinman ME, de Caen AR, Chameides L, et al. Part 10: Pediatric basic and advanced life support: 2010 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations. Circulation 2010;122(16 Suppl 2):S466–S515. PMID 20956258; PMC3748977 (cuffed tracheal tube: 'reasonable to use a tube with an ID of 3.0 mm' in infants ≥3.5 kg and <1 year of age, 3.5 mm in children between 1 and 2 years of age, and after the age of 2 the formula ID (mm) = (age in years/4) + 3.5; knowledge gap: 'Is there an upper age limit for the validity of the formula to estimate tube size?').",
+    "anzcor_pals_2026": "Australian and New Zealand Committee on Resuscitation. ANZCOR Guideline 12.2 – Paediatric Advanced Life Support (PALS). Approved April 2026 (cuffed tubes: term newborn (>3 kg) 3.0 mm, infant up to 12 months 3.0 mm, child 1–2 years 3.5 mm, child >2 years: age (in years)/4 + 3.5; uncuffed tubes: infant up to 6 months 3.5 mm, infant 7–12 months 4.0 mm, child >1 year: age (in years)/4 + 4). anzcor.org/home/paediatric-advanced-life-support/guideline-12-2-paediatric-advanced-life-support-pals (accessed 30 November 2026).",
+    "schmidt_deubig_ett_2024": "Schmidt-Deubig I, Kemper M, Wendel-Garcia PD, Weiss M, Thomas J, Both CP, Schmitz A. Exchange rates of second generation Microcuff® pediatric endotracheal tubes in children weighing more than 3 kg: a retrospective audit. Anaesthesiologie 2024;73(12):829–836. PMID 39609304; PMC11615024 (14,188 children ≥3 kg and younger than 16 years; manufacturer's size chart, Table 1: 5.5 mm at 8 to <10 years, 6.0 at 10 to <12, 6.5 at 12 to <14, 7.0 at 14 to <16; 98% of children in each of these bands without tube exchange).",
+    "cheng_paeds_als_2011": "Cheng A, Bhanji F. A case-based update: 2010 paediatric basic and advanced life-support guidelines. Paediatr Child Health 2011;16(5):295–300. PMID 22547949; PMC3114995 (cuffed tracheal tube: 3.0 mm ID for an infant younger than one year of age, 3.5 mm for patients one to two years of age, 3.5 + (age/4) after two years; 'For uncuffed tubes, select a tube size with an ID that is 0.5 mm larger than what is recommended for cuffed tubes for that age')."
   },
   "sections": [
     {
@@ -390,6 +394,7 @@
           "type": "computed",
           "computer": "vitals_sbp",
           "unit": "mmHg",
+          "note": "percentiles 5–50",
           "references": [
             "erc_pls_2025"
           ]
@@ -401,6 +406,7 @@
           "type": "computed",
           "computer": "vitals_map",
           "unit": "mmHg",
+          "note": "percentiles 5–50",
           "references": [
             "erc_pls_2025"
           ]
@@ -452,7 +458,24 @@
           "drug": "ETT",
           "type": "computed",
           "computer": "ett",
+          "note_by_age": [
+            {
+              "max_months": 12
+            },
+            {
+              "max_months": 23,
+              "formula_note": "uncuffed: add 0.5"
+            },
+            {
+              "max_years": 999
+            }
+          ],
           "references": [
+            "ilcor_peds_2010",
+            "anzcor_pals_2026",
+            "cheng_paeds_als_2011",
+            "erc_pls_2025",
+            "schmidt_deubig_ett_2024",
             "duracher_ett_2008",
             "erc_nls_2025"
           ]
@@ -2524,7 +2547,7 @@
     ]
   },
   "ett_rules": {
-    "comment": "Neonatal weight-based UNCUFFED sizes per ERC 2025 Newborn Table 7 (v0.0.60 reband: ≤1.5 kg 2.5 / ≤3 kg 3.0 / ≤4 kg 3.5 – the previous ≤2 kg 3.0 / >2 kg 3.5 ran one size large at 2–3 kg), then infant age table (CUFFED, v0.0.43 Duracher/Motoyama), then CUFFED formula 3.5 + age/4 (uncuffed adds 0.5, ≥1 y only – see 'notes'). Round formula result both ways to nearest 0.5. infant_under_1y_size kept as legacy fallback for pre-v0.0.43 binaries.",
+    "comment": "Neonatal weight-based UNCUFFED sizes per ERC 2025 Newborn Table 7 (v0.0.60 reband: ≤1.5 kg 2.5 / ≤3 kg 3.0 / ≤4 kg 3.5 – the previous ≤2 kg 3.0 / >2 kg 3.5 ran one size large at 2–3 kg), then the CUFFED age table (v0.0.95, Sérgio 30 Nov 2026, P-54 A1: 1–12 completed months 3.0, also for a neonate heavier than the weight table (ANZCOR cuffed 'term newborn (>3 kg) 3.0') · 13–23 months 3.5; ANZCOR 12.2 2026 cuffed table and ILCOR 2010 CoSTR both give 3.0 below 1 year – ANZCOR's 'infant up to 12 months' means up to the first birthday – and 3.5 from 1 to 2 years; the 12th completed month stays on 3.0 by the app's ≤12 mo convention, shared with the insertion-depth row (P-43); the v0.0.43 table ≤6 mo 3.5 · ≤12 mo 4.0 was ANZCOR's UNCUFFED infant rows and stepped DOWN at 13 mo; the JSON key keeps its old name for older binaries), then the CUFFED formula 3.5 + age/4 from 2 y (ILCOR 'after the age of 2'; P-54 B1: kept to 17 y – ERC PLS 2025 states it to 8 y, the Schmidt-Deubig 2024 audit of the matching chart covers 8 to <16 y). Uncuffed = cuffed + 0.5 at every age in AHA 2010 as summarised by Cheng & Bhanji 2011 ('0.5 mm larger than what is recommended for cuffed tubes for that age'); ANZCOR's uncuffed age/4 + 4 equals it from 2 y. The app prints 'uncuffed: add 0.5' from 13 months only (its choice: under 13 months +0.5 on the cuffed 3.0 would miss ANZCOR's uncuffed 4.0 at 7–12 months): the child formula's note in 'notes', and for 13–23 months the ETT item's note_by_age, which every binary since v0.0.87 applies. Round formula result both ways to nearest 0.5. infant_under_1y_size kept as legacy fallback for pre-v0.0.43 binaries (3.0 since v0.0.95).",
     "neonatal_weight_table": [
       {
         "max_kg": 1.5,
@@ -2542,6 +2565,8 @@
         "gestation": "term ≥39 wk"
       }
     ],
+    "infant_depth_comment": "v0.0.95 (P-55 A, Sérgio 30 Nov 2026: \"Apply A\"): oral depth from 1 to 12 completed months is weight/2 + 8 (Lau 2006, under 1 year) but never deeper than infant_depth_max_cm, the age formula's own value at 1 year (1/2 + 12 = 12.5 cm). Uncapped, weight/2 + 8 passed 12.5 cm above 9 kg (10 kg 13.0, 11 kg 13.5) and the depth then stepped DOWN to age/2 + 12 = 12.5 cm at 13 months; every chart read gives 11–12.5 cm at 1 year (ANZCOR Guideline 12.2: 12.0 cm). Binaries older than v0.0.95 ignore the cap.",
+    "infant_depth_max_cm": 12.5,
     "neonatal_depth_table_comment": "v0.0.93 (P-43, Sérgio 29 Nov 2026: 'switch depth to ERC NLS table 7'): oral tracheal tube length at the lips for <1 month from ERC NLS 2025 Table 7 (birthweight 500 g 6.0 cm · 750 g 6.5 · 1000 g 7.0 · 1250 g 7.5 · 1500 g 7.5 · 1750 g 8.0 · 2000 g 8.5 · 2500 g 9.0 · 3000 g 9.5 · 3500 g 10.0 · 4000 g 10.5). Rows are read to the NEAREST table weight, so each max_kg is the midpoint to the next row; the last row (4000 g, 10.5 cm) also covers heavier neonates — the table is read to the nearest row, and falling through to weight/2 + 8 would have printed 10.0 cm at 4.01 kg. Replaces the uncited '6 + weight' rule (0.5 cm shallower than the table from 2 kg up). Binaries older than v0.0.93 ignore this table and keep 6 + weight.",
     "neonatal_depth_table": [
       {
@@ -2597,22 +2622,22 @@
     ],
     "infant_age_table": [
       {
-        "max_months": 6,
-        "size": 3.5
+        "max_months": 12,
+        "size": 3.0
       },
       {
-        "max_months": 12,
-        "size": 4.0
+        "max_months": 23,
+        "size": 3.5
       }
     ],
-    "infant_under_1y_size": 4.0,
+    "infant_under_1y_size": 3.0,
     "child_formula": {
       "base": 3.5,
       "divisor": 4
     },
     "round_to_nearest": 0.5,
     "notes": {
-      "comment": "v0.0.87: the ETT row's note / formula_note follow the sizing branch (the item carries none).",
+      "comment": "v0.0.87: the ETT row's note / formula_note follow the sizing branch (the item carries none). v0.0.95: the age-table pair covers 0–23 months; the 13–23 mo 'uncuffed: add 0.5' rides on the ETT item's note_by_age instead.",
       "neonatal_table": {
         "note": "uncuffed"
       },

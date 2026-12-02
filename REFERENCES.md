@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.96** (updated 2026-12-02) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.97** (updated 2026-12-02) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -136,13 +136,15 @@ Generated from `assets/formulary.json` **v0.0.96** (updated 2026-12-02) by `tool
 
 ### Face mask
 
-- Children's Health Queensland, State-wide Emergency Care of Children Working Group. Paediatric Emergency Airway Management (CHQ-NSS-51065), p.2 'Paediatric Airway Equipment Size Guide' (face mask column; 'a guide only. Please refer to manufacturer's instructions'). Children's Health Queensland; May 2026.
+- Children's Health Queensland, State-wide Emergency Care of Children Working Group. Paediatric Emergency Airway Management (CHQ-NSS-51065), p.2 'Paediatric Airway Equipment Size Guide' (face mask column; T-piece bag column 500 mL to 2 years (12 kg), 1 L from 3 years (14 kg) to 13 years; 'a guide only. Please refer to manufacturer's instructions'). Children's Health Queensland; May 2026.
 - Children's Health Queensland. Bag Valve Mask (BVM) Ventilation, clinical skill sheet CHQ-NSS-51018, version 2.0, p.1 'Face-mask selection' ('A correctly fitted mask should sit on the bridge of the nose, cover the entire mouth and finish on the cleft of the chin'). Children's Health Queensland; October 2024.
 - Martínez Mejías A. Soporte vital básico y avanzado pediátrico. In: Sociedad Española de Urgencias de Pediatría (SEUP). Protocolos diagnósticos y terapéuticos en Urgencias de Pediatría, 4ª edición, chapter 3, p.13 'Mascarilla facial' ('redondas en lactantes y triangulares en niños/as'; lactante defined p.7 as 'menor de un año'). SEUP; February 2024. seup.org/wp-content/uploads/2024/04/3_Soporte_vital_4ed.pdf
 
 ### Reservoir bag
 
-- Kalra A. Pediatric Anesthesia Digital Handbook. Department of Anesthesiology, Tufts Medical Center, Boston, MA (maskinduction.com: reservoir bag 0.5 L for neonates <3 kg; 1 L to 25–30 kg; 2 L 30–50 kg; 3 L over 50 kg), current edition.
+- Sims C, Flett T. Equipment and Monitoring for Pediatric Anesthesia. In: Sims C, Weber D, Johnson C, eds. A Guide to Pediatric Anesthesia, 2nd edition. Cham: Springer; 2020. Chapter 6, pp. 135–154, §6.1.3 'The T-Piece Circuit' (reservoir bag 500 mL for neonates and infants, 1 L for children). doi:10.1007/978-3-030-19246-4_6.
+- Children's Health Queensland, State-wide Emergency Care of Children Working Group. Paediatric Emergency Airway Management (CHQ-NSS-51065), p.2 'Paediatric Airway Equipment Size Guide' (face mask column; T-piece bag column 500 mL to 2 years (12 kg), 1 L from 3 years (14 kg) to 13 years; 'a guide only. Please refer to manufacturer's instructions'). Children's Health Queensland; May 2026.
+- Kalra A. Pediatric Anesthesia Digital Handbook. Department of Anesthesiology, Tufts Medical Center, Boston, MA (maskinduction.com, 'Step 2: Pedi OR setup, breathing circuit': reservoir bag 1 L from 6 months to 6 years, under 25–30 kg; 2 L 30–50 kg; 3 L over 50 kg; 0.5 L bag on the neonatal circuit), current edition.
 - Intersurgical Ltd. Reservoir bags (paediatric 0.5 L and 1 L; adult 2 L; 3 L also available). Intersurgical, Wokingham, UK (current edition).
 
 ### Suction catheter

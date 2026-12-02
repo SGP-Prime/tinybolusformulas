@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.97** (updated 2026-12-02) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -311,6 +311,7 @@ Generated from `assets/formulary.json` **v0.0.97** (updated 2026-12-02) by `tool
 
 ### Ketorolac
 
+- Trottier ED, Ali S, Doré-Bergeron MJ, Chauvin-Kimoff L; Canadian Paediatric Society, Acute Care Committee, Hospital Paediatrics Section, Paediatric Emergency Medicine Section. Best practices in pain assessment and management for children. Paediatr Child Health. 2022;27(7):429–437. Table 2: ketorolac IV 0.5 mg/kg/dose, maximum 15 mg/dose under 16 years (30 mg/dose from 16 years), every 6–8 h, maximum 4 doses a day for 2 days. doi:10.1093/pch/pxac048. PMID 36524020.
 - Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.
 - McLay JS, Engelhardt T, Mohammed BS, et al. The pharmacokinetics of intravenous ketorolac in children aged 2 months to 16 years: A population analysis. Paediatr Anaesth 2018;28(2):80–86.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.

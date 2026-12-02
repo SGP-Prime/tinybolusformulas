@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.96** (updated 2026-12-02) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -249,8 +249,8 @@ Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool
 
 ### Rocuronium
 
-- Taivainen T, Meretoja OA, Erkola O, Rautoma P, Juvakoski M. Rocuronium in infants, children and adults during balanced anaesthesia. Paediatr Anaesth 1996;6(4):271–275.
-- Mazurek AJ, Rae B, Hann S, et al. Rocuronium versus succinylcholine: are they equally effective during rapid-sequence induction of anesthesia? Anesth Analg 1998;87(6):1259–1262.
+- Nederlands Kenniscentrum voor Farmacotherapie bij Kinderen (NKFK). Kinderformularium: Rocuronium. kinderformularium.nl/geneesmiddel/35509/rocuronium (neuromuscular blockade, IV, term neonate and 1 month–18 years: 'Startdosering: 0,3 - 0,6 mg/kg/dosis, éénmalig'; 'In geval van nood kan een snelle intubatie sequentie van 0,9 - 1,2 mg/kg/dosis worden overwogen' — in an emergency a rapid sequence intubation dose of 0.9–1.2 mg/kg may be considered; preterm <37 weeks 0.3–0.6 mg/kg without an RSI clause) (accessed 2 December 2026).
+- Mazurek AJ, Rae B, Hann S, Kim JI, Castro B, Coté CJ. Rocuronium versus succinylcholine: are they equally effective during rapid-sequence induction of anesthesia? Anesth Analg 1998;87(6):1259–1262. PMID 9842809 (children for emergency surgery, thiopental 5 mg/kg + rocuronium 1.2 mg/kg, n = 13: intubating conditions in <60 s comparable to succinylcholine 1.5 mg/kg).
 
 ### Succinylcholine
 
@@ -313,11 +313,6 @@ Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool
 - McLay JS, Engelhardt T, Mohammed BS, et al. The pharmacokinetics of intravenous ketorolac in children aged 2 months to 16 years: A population analysis. Paediatr Anaesth 2018;28(2):80–86.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
-### Diclofenac (PO/PR)
-
-- Novartis. Voltarol 12.5 mg Suppositories · Summary of Product Characteristics (juvenile idiopathic arthritis 1–12 y: 1–3 mg/kg/day divided). electronic medicines compendium, medicines.org.uk/emc/product/1044 (current edition).
-- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium (Dutch national paediatric formulary). kinderformularium.nl (current edition).
-
 ### Morphine
 
 - Bouwmeester NJ, Anderson BJ, Tibboel D, Holford NH. Developmental pharmacokinetics of morphine and its metabolites in neonates, infants and young children. Br J Anaesth 2004;92(2):208–217.
@@ -355,9 +350,10 @@ Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool
 
 ### Clemastine
 
-- Ring J, Beyer K, Biedermann T, et al. Guideline (S2k) on acute therapy and management of anaphylaxis: 2021 update. Allergo J Int 2021;30(1):1–25.
-- Tavegyl (clemastine fumarate) 1 mg/mL solution for injection — Summary of Product Characteristics, current edition.
-- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: clemastine (25–50 µg/kg/dose IV/IM, max 2 mg/dose). kinderformularium.nl (current edition).
+- Direção-Geral da Saúde (Portugal). Norma nº 014/2012: Anafilaxia: Abordagem Clínica. 16/12/2012, atualizada a 18/12/2014. normas.dgs.min-saude.pt/2012/12/16/anafilaxia-abordagem-clinica/ (algorithm p.3, 'Intensificar terapêutica' after IM adrenaline: 'Clemastina 0.025mg/Kg/dose I.M. ou E.V. (máximo 2mg)'; IM adrenaline is the first line of treatment) (accessed 1 December 2026).
+- Carneiro-Leão L, Santos N, Gaspar Â; Grupo de Interesse de "Anafilaxia e Doenças Imunoalérgicas Fatais" da SPAIC. Carta ao Editor: Anafilaxia, Diagnóstico e Tratamento. Acta Med Port 2018;31(2):134–135. doi:10.20344/amp.10271. PMID 29596775 (poster, second step: antihistamine 'Preferencialmente oral e não sedativo'; 'Se necessário EV ou IM: CLEMASTINA 0,025mg/kg/dose (máx: 2mg)'; letter text: corticosteroids and antihistamines 'nunca constituem uma alternativa à adrenalina').
+- INFARMED. Tavist 2 mg/2 ml solução injetável (clemastina): Resumo das Características do Medicamento, aprovado 16-09-2015 (holder on Infomed: Stada, Lda.; not marketed in Portugal). extranet.infarmed.pt/INFOMED-fo/detalhes-medicamento.xhtml?med_id=8302 (§4.3: not 'Em crianças com idade inferior a um ano'; §4.2: 'As injeções intravenosas devem ser administradas lentamente (além de 2-3 minutos)'; children 0,025 mg/kg per day IM in 2 doses) (accessed 1 December 2026).
+- Nederlands Kenniscentrum voor Farmacotherapie bij Kinderen (NKFK). Kinderformularium: Clemastine. kinderformularium.nl/geneesmiddel/10/clemastine (IV or IM, 1 month to 18 years: 25–50 µg/kg/dose, at most twice daily, max 2 mg/dose; IV above 1 year on-label up to 25 µg/kg/dose; 'Er zijn geen studies verricht naar gebruik van clemastine IV bij kinderen') (last change-log entry 30 August 2022; accessed 1 December 2026).
 
 #### Respiratory
 
@@ -386,7 +382,7 @@ Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
-### Hydrocortisone
+### Hydrocortisone (asthma)
 
 - British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.
 
@@ -403,6 +399,8 @@ Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool
 ### Propofol (laryngospasm)
 
 - Gavel G, Walker RWM. Laryngospasm in anaesthesia. Contin Educ Anaesth Crit Care Pain 2014;14(2):47–51.
+- Hampson-Evans D, Morgan P, Farrar M. Pediatric laryngospasm. Paediatr Anaesth 2008;18(4):303–307.
+- Association of Anaesthetists. Quick Reference Handbook — 3-6 Laryngospasm and stridor (v.1, 2018; June 2023 edition: propofol, rocuronium, atracurium or suxamethonium 0.25–0.5 mg/kg IV; suxamethonium 4 mg/kg IM including intralingual). anaesthetists.org.
 
 ### Succinylcholine (laryngospasm)
 
@@ -412,7 +410,7 @@ Generated from `assets/formulary.json` **v0.0.95** (updated 2026-11-30) by `tool
 - Hampson-Evans D, Morgan P, Farrar M. Pediatric laryngospasm. Paediatr Anaesth 2008;18(4):303–307.
 - Chung DC, Rowbottom SJ. A very small dose of suxamethonium relieves laryngospasm. Anaesthesia 1993;48(3):229–230.
 
-### Succinylcholine (IM)
+### Succinylcholine (IM, laryngospasm)
 
 - Gavel G, Walker RWM. Laryngospasm in anaesthesia. Contin Educ Anaesth Crit Care Pain 2014;14(2):47–51.
 - Association of Anaesthetists. Quick Reference Handbook — 3-6 Laryngospasm and stridor (v.1, 2018; June 2023 edition: propofol, rocuronium, atracurium or suxamethonium 0.25–0.5 mg/kg IV; suxamethonium 4 mg/kg IM including intralingual). anaesthetists.org.

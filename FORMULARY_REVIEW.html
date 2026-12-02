@@ -192,7 +192,7 @@
        holding a printout can compare against the live JSON. */
     @page {
       @bottom-center {
-        content: "TinyBolus Formulary v0.0.95 · page " counter(page) " of " counter(pages);
+        content: "TinyBolus Formulary v0.0.96 · page " counter(page) " of " counter(pages);
         font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
         font-size: 8.5pt;
         color: #888;
@@ -205,7 +205,7 @@
 <article class="cover">
   <h1>TinyBolus Formulary</h1>
   <p class="subtitle">Peer-review document</p>
-  <p class="version">Version 0.0.95 · Updated 2026-11-30</p>
+  <p class="version">Version 0.0.96 · Updated 2026-12-02</p>
   <p class="credits"><strong>Published by Aether Somnus</strong></p>
   <p class="credits">Developed by Sérgio Pinto, M.D. and Patrícia Lima, M.D.</p>
   <p class="contact">
@@ -564,11 +564,11 @@
   </tbody></table>
   <div class="item-dose"><span class="label">&lt;2 y</span><span class="mono">Age table (cuffed):</span></div>
   <table class="brackets"><tbody>
-    <tr><td class="age">≤12 mo</td><td class="dose">size 3.0</td></tr>
-    <tr><td class="age">13–23 mo</td><td class="dose">size 3.5</td></tr>
+    <tr><td class="age">≤11 mo</td><td class="dose">size 3.0</td></tr>
+    <tr><td class="age">12–23 mo</td><td class="dose">size 3.5</td></tr>
   </tbody></table>
 
-  <div class="item-note"><span style="color:var(--muted);">13–23 mo → </span>formula layer: uncuffed: add 0.5</div>
+  <div class="item-note"><span style="color:var(--muted);">12–23 mo → </span>formula layer: uncuffed: add 0.5</div>
   <div class="item-refs">References: <span class="cites">[8], [9], [10], [1], [11], [12], [13]</span></div>
 </div>
 
@@ -576,11 +576,11 @@
   <div class="item-header">
     <span class="item-name">ETT insertion depth</span>
   </div>
-  <div class="item-dose"><span class="label">RULE</span><span class="mono">ERC NLS 2025 Table 7 by weight (&lt;1 mo) · weight/2 + 8, max 12.5 (≤12 mo) · age/2 + 12 (&gt;12 mo) <em>(cm)</em></span></div>
+  <div class="item-dose"><span class="label">RULE</span><span class="mono">ERC NLS 2025 Table 7 by weight (&lt;1 mo) · weight/2 + 8, max 12.5 (≤11 mo) · age/2 + 12 (&gt;11 mo) <em>(cm)</em></span></div>
   <div class="item-dose"><span class="label">&lt;1 mo</span><span class="mono">≤0.625 kg 6 · ≤0.875 kg 6.5 · ≤1.125 kg 7 · ≤1.625 kg 7.5 · ≤1.875 kg 8 · ≤2.25 kg 8.5 · ≤2.75 kg 9 · ≤3.25 kg 9.5 · ≤3.75 kg 10 · ≤999 kg 10.5 <em>(cm at the lips; nearest Table 7 row)</em></span></div>
 
   <div class="item-note">oral tube</div>
-  <div class="item-note"><span style="color:var(--muted);">≤12 mo → </span>formula layer: nasal: +1 cm</div>
+  <div class="item-note"><span style="color:var(--muted);">≤11 mo → </span>formula layer: nasal: +1 cm</div>
   <div class="item-note"><span style="color:var(--muted);">older → </span>formula layer: nasal: +2–3 cm</div>
   <div class="item-refs">References: <span class="cites">[13], [14], [15]</span></div>
 </div>
@@ -644,8 +644,8 @@
   </div>
   <table class="brackets">
     <tbody>
-      <tr><td class="age">≤1 mo</td><td class="dose">Size 00–0</td></tr>
-      <tr><td class="age">2–6 mo</td><td class="dose">Size 0–1</td></tr>
+      <tr><td class="age">≤0 mo</td><td class="dose">Size 00–0</td></tr>
+      <tr><td class="age">1–6 mo</td><td class="dose">Size 0–1</td></tr>
       <tr><td class="age">7 mo – 1 y</td><td class="dose">Size 1</td></tr>
       <tr><td class="age">2–3 y</td><td class="dose">Size 2</td></tr>
       <tr><td class="age">4–7 y</td><td class="dose">Size 3</td></tr>
@@ -1080,18 +1080,6 @@
 
 <div class="item">
   <div class="item-header">
-    <span class="item-name">Diclofenac (PO/PR)</span>
-    <span class="item-route" style="opacity:.65">hidden by default</span>
-    <span class="item-route">PO/PR</span>
-  </div>
-  <div class="item-dose"><span class="label">DOSE</span><span class="mono">0.3–1 mg/kg</span></div>
-  <div class="item-contra">Not indicated &lt;12 months (age floor)</div>
-  <div class="item-note" style="font-family:monospace;"><span style="color:var(--muted);">formula layer: </span>q8–12h</div>
-  <div class="item-refs">References: <span class="cites">[87], [88]</span></div>
-</div>
-
-<div class="item">
-  <div class="item-header">
     <span class="item-name">Morphine</span>
     <span class="item-route">IV</span>
     <span class="item-route" style="display:inline-flex;align-items:center;gap:5px"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#85c7e3;border:1px solid rgba(0,0,0,.3)"></span>ISO 26825 · Opioid</span>
@@ -1103,7 +1091,7 @@
     </tbody>
   </table>
 
-  <div class="item-refs">References: <span class="cites">[89], [57]</span></div>
+  <div class="item-refs">References: <span class="cites">[87], [57]</span></div>
 </div>
 
 <div class="item">
@@ -1127,7 +1115,7 @@
   <div class="item-dose"><span class="label">DOSE</span><span class="mono">1–2 mg/kg (max 100 mg)</span></div>
   <div class="item-contra">Not indicated &lt;12 months (age floor)</div>
   <div class="item-note" style="font-family:monospace;"><span style="color:var(--muted);">formula layer: </span>q6h</div>
-  <div class="item-refs">References: <span class="cites">[90], [88]</span></div>
+  <div class="item-refs">References: <span class="cites">[88], [89]</span></div>
 </div>
 
 </section>
@@ -1170,17 +1158,19 @@
   <div class="item-dose"><span class="label">DOSE</span><span class="mono">0.083–0.167 µg/kg/min</span></div>
   <div class="item-note">starting rate · titrate to response</div>
   <div class="item-note" style="font-family:monospace;"><span style="color:var(--muted);">formula layer: </span>1 mg in 100 mL NaCl 0.9% = 10 µg/mL · 0.5–1 mL/kg/h · dedicated pump line</div>
-  <div class="item-refs">References: <span class="cites">[91], [4], [92]</span></div>
+  <div class="item-refs">References: <span class="cites">[90], [4], [91]</span></div>
 </div>
 
 <div class="item">
   <div class="item-header">
     <span class="item-name">Clemastine</span>
+    <span class="item-route" style="opacity:.65">hidden by default</span>
     <span class="item-route">IV</span>
   </div>
   <div class="item-dose"><span class="label">DOSE</span><span class="mono">0.025 mg/kg (max 2 mg)</span></div>
   <div class="item-contra">Not indicated &lt;12 months (age floor)</div>
-  <div class="item-refs">References: <span class="cites">[93], [94], [95]</span></div>
+  <div class="item-note" style="font-family:monospace;"><span style="color:var(--muted);">formula layer: </span>over 2–3 min</div>
+  <div class="item-refs">References: <span class="cites">[92], [93], [94], [95]</span></div>
 </div>
 
   <h3 class="group" style="font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:#5f6f71;margin:22px 0 4px;font-weight:600">Respiratory</h3>
@@ -1256,7 +1246,7 @@
 
 <div class="item">
   <div class="item-header">
-    <span class="item-name">Hydrocortisone</span>
+    <span class="item-name">Hydrocortisone (asthma)</span>
     <span class="item-route" style="opacity:.65">hidden by default</span>
     <span class="item-route">IV</span>
   </div>
@@ -1294,7 +1284,7 @@
   </div>
   <div class="item-dose"><span class="label">DOSE</span><span class="mono">0.5 mg/kg</span></div>
   <div class="item-note" style="font-family:monospace;"><span style="color:var(--muted);">formula layer: </span>in increments</div>
-  <div class="item-refs">References: <span class="cites">[103]</span></div>
+  <div class="item-refs">References: <span class="cites">[103], [104], [105]</span></div>
 </div>
 
 <div class="item">
@@ -1304,17 +1294,18 @@
     <span class="item-route" style="display:inline-flex;align-items:center;gap:5px"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#f54029;border:1px solid rgba(0,0,0,.3)"></span>ISO 26825 · Neuromuscular blocker</span>
   </div>
   <div class="item-dose"><span class="label">DOSE</span><span class="mono">0.1–1 mg/kg</span></div>
-  <div class="item-refs">References: <span class="cites">[103], [104], [105], [106], [107]</span></div>
+  <div class="item-note" style="font-family:monospace;"><span style="color:var(--muted);">formula layer: </span>atropine 0.02 mg/kg if bradycardic</div>
+  <div class="item-refs">References: <span class="cites">[103], [105], [106], [104], [107]</span></div>
 </div>
 
 <div class="item">
   <div class="item-header">
-    <span class="item-name">Succinylcholine (IM)</span>
+    <span class="item-name">Succinylcholine (IM, laryngospasm)</span>
     <span class="item-route">IM</span>
     <span class="item-route" style="display:inline-flex;align-items:center;gap:5px"><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:#f54029;border:1px solid rgba(0,0,0,.3)"></span>ISO 26825 · Neuromuscular blocker</span>
   </div>
   <div class="item-dose"><span class="label">DOSE</span><span class="mono">4 mg/kg (max 150 mg)</span></div>
-  <div class="item-refs">References: <span class="cites">[103], [104], [69], [68]</span></div>
+  <div class="item-refs">References: <span class="cites">[103], [105], [69], [68]</span></div>
 </div>
 
   <h3 class="group" style="font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:#5f6f71;margin:22px 0 4px;font-weight:600">Cardiovascular</h3>
@@ -1402,6 +1393,7 @@
   <div class="item-dose"><span class="label">DOSE</span><span class="mono">1 mmol/kg</span></div>
   <div class="item-note">not routine in arrest</div>
   <div class="item-note" style="font-family:monospace;"><span style="color:var(--muted);">formula layer: </span>= 1 mL/kg</div>
+  <div class="item-note"><span style="color:var(--muted);">≤0 mo → </span>formula layer: = 1 mL/kg · dilute 1:1 with glucose 5%</div>
   <div class="item-refs">References: <span class="cites">[1], [15], [113]</span></div>
 </div>
 
@@ -1861,8 +1853,8 @@
     <li id="ref-61">Jun JH, Kim KN, Kim JY, Song SM. The effects of intranasal dexmedetomidine premedication in children: a systematic review and meta-analysis. Can J Anaesth 2017;64(9):947–961.</li>
     <li id="ref-62">Fentanyl 50 micrograms/ml Solution for Injection/Infusion - Summary of Product Characteristics (children 2–11 years: initial 1–3 micrograms/kg). electronic medicines compendium, medicines.org.uk/emc/product/6617 (current edition).</li>
     <li id="ref-63">Cravero JP, Agarwal R, Berde C, et al. The Society for Pediatric Anesthesia recommendations for the use of opioids in children during the perioperative period. Paediatr Anaesth 2019;29(6):547–571.</li>
-    <li id="ref-64">Taivainen T, Meretoja OA, Erkola O, Rautoma P, Juvakoski M. Rocuronium in infants, children and adults during balanced anaesthesia. Paediatr Anaesth 1996;6(4):271–275.</li>
-    <li id="ref-65">Mazurek AJ, Rae B, Hann S, et al. Rocuronium versus succinylcholine: are they equally effective during rapid-sequence induction of anesthesia? Anesth Analg 1998;87(6):1259–1262.</li>
+    <li id="ref-64">Nederlands Kenniscentrum voor Farmacotherapie bij Kinderen (NKFK). Kinderformularium: Rocuronium. kinderformularium.nl/geneesmiddel/35509/rocuronium (neuromuscular blockade, IV, term neonate and 1 month–18 years: 'Startdosering: 0,3 - 0,6 mg/kg/dosis, éénmalig'; 'In geval van nood kan een snelle intubatie sequentie van 0,9 - 1,2 mg/kg/dosis worden overwogen' — in an emergency a rapid sequence intubation dose of 0.9–1.2 mg/kg may be considered; preterm &lt;37 weeks 0.3–0.6 mg/kg without an RSI clause) (accessed 2 December 2026).</li>
+    <li id="ref-65">Mazurek AJ, Rae B, Hann S, Kim JI, Castro B, Coté CJ. Rocuronium versus succinylcholine: are they equally effective during rapid-sequence induction of anesthesia? Anesth Analg 1998;87(6):1259–1262. PMID 9842809 (children for emergency surgery, thiopental 5 mg/kg + rocuronium 1.2 mg/kg, n = 13: intubating conditions in &lt;60 s comparable to succinylcholine 1.5 mg/kg).</li>
     <li id="ref-66">Meakin G, McKiernan EP, Morris P, Baker RD. Dose-response curves for suxamethonium in neonates, infants and children. Br J Anaesth 1989;62(6):655–658. PMID 2751920 ('we recommend an intubating dose of 3 mg kg-1 for neonates and infants and 2 mg kg-1 for children. These doses are 50-100% greater than those previously recommended for paediatric patients'; ED90 517 and 608 vs 352 µg/kg).</li>
     <li id="ref-67">Meakin G, Walker RW, Dearlove OR. Myotonic and neuromuscular blocking effects of increased doses of suxamethonium in infants and children. Br J Anaesth 1990;65(6):816–818. PMID 2265051 ('Compared with adults given suxamethonium 1 mg kg-1, infants required 3-4 mg kg-1 and children at least 2 mg kg-1 to produce 6-8 min of neuromuscular block').</li>
     <li id="ref-68">ADVANZ Pharma. Suxamethonium Chloride 50 mg/ml Solution for Injection · Summary of Product Characteristics (intravenous: 'The recommended intravenous dose of Suxamethonium for neonates and infants is 2 mg/kg. A dose of 1 mg/kg in older children is recommended'; intramuscular: infants up to 4–5 mg/kg, older children up to 4 mg/kg; a total dose of 150 mg should not be exceeded). electronic medicines compendium, medicines.org.uk/emc/product/5189 (current edition).</li>
@@ -1884,15 +1876,15 @@
     <li id="ref-84">Reckitt Benckiser Healthcare (UK) Ltd. Nurofen for Children Orange (3 months to 12 years) · Summary of Product Characteristics. electronic medicines compendium, medicines.org.uk/emc/product/396 (current edition).</li>
     <li id="ref-85">Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.</li>
     <li id="ref-86">McLay JS, Engelhardt T, Mohammed BS, et al. The pharmacokinetics of intravenous ketorolac in children aged 2 months to 16 years: A population analysis. Paediatr Anaesth 2018;28(2):80–86.</li>
-    <li id="ref-87">Novartis. Voltarol 12.5 mg Suppositories · Summary of Product Characteristics (juvenile idiopathic arthritis 1–12 y: 1–3 mg/kg/day divided). electronic medicines compendium, medicines.org.uk/emc/product/1044 (current edition).</li>
-    <li id="ref-88">Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium (Dutch national paediatric formulary). kinderformularium.nl (current edition).</li>
-    <li id="ref-89">Bouwmeester NJ, Anderson BJ, Tibboel D, Holford NH. Developmental pharmacokinetics of morphine and its metabolites in neonates, infants and young children. Br J Anaesth 2004;92(2):208–217.</li>
-    <li id="ref-90">AS Kalceks. Tramadol 50 mg/ml solution for injection/infusion · Summary of Product Characteristics (children ≥1 y: 1–2 mg/kg/dose; daily max 8 mg/kg or 400 mg). electronic medicines compendium, medicines.org.uk/emc/product/13177 (current edition).</li>
-    <li id="ref-91">Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare providers. May 2021, section 6.6 'IV adrenaline infusion' ('Mix 1 mg (1 mL of 1 mg/ml [1:1 000]) adrenaline in 100 mL of 0.9% sodium chloride and connect using an infusion pump via a dedicated line'; 'In children and adults, start at 0.5 – 1.0 mL/kg/h depending on severity: Moderate severity 0.5 mL/kg/h (~0.1 micrograms/kg/min); Severe (hypotensive or hypoxic) 1 mL/kg/h'; 'Titrate up or down according to response, aiming for the lowest effective rate') and Appendix 3. resus.org.uk</li>
-    <li id="ref-92">The Royal Children's Hospital Melbourne. Clinical Practice Guideline: Anaphylaxis (last updated October 2025), 'Peripheral IV adrenaline infusion' ('Mix 1 mL of 1:1000 adrenaline in 1000 mL of sodium chloride 0.9% (approx 1 microg/mL). Start infusion at 5 mL/kg/hr (approx 0.1 microg/kg/min)'). rch.org.au/clinicalguide/guideline_index/anaphylaxis/</li>
-    <li id="ref-93">Ring J, Beyer K, Biedermann T, et al. Guideline (S2k) on acute therapy and management of anaphylaxis: 2021 update. Allergo J Int 2021;30(1):1–25.</li>
-    <li id="ref-94">Tavegyl (clemastine fumarate) 1 mg/mL solution for injection — Summary of Product Characteristics, current edition.</li>
-    <li id="ref-95">Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: clemastine (25–50 µg/kg/dose IV/IM, max 2 mg/dose). kinderformularium.nl (current edition).</li>
+    <li id="ref-87">Bouwmeester NJ, Anderson BJ, Tibboel D, Holford NH. Developmental pharmacokinetics of morphine and its metabolites in neonates, infants and young children. Br J Anaesth 2004;92(2):208–217.</li>
+    <li id="ref-88">AS Kalceks. Tramadol 50 mg/ml solution for injection/infusion · Summary of Product Characteristics (children ≥1 y: 1–2 mg/kg/dose; daily max 8 mg/kg or 400 mg). electronic medicines compendium, medicines.org.uk/emc/product/13177 (current edition).</li>
+    <li id="ref-89">Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium (Dutch national paediatric formulary). kinderformularium.nl (current edition).</li>
+    <li id="ref-90">Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare providers. May 2021, section 6.6 'IV adrenaline infusion' ('Mix 1 mg (1 mL of 1 mg/ml [1:1 000]) adrenaline in 100 mL of 0.9% sodium chloride and connect using an infusion pump via a dedicated line'; 'In children and adults, start at 0.5 – 1.0 mL/kg/h depending on severity: Moderate severity 0.5 mL/kg/h (~0.1 micrograms/kg/min); Severe (hypotensive or hypoxic) 1 mL/kg/h'; 'Titrate up or down according to response, aiming for the lowest effective rate') and Appendix 3. resus.org.uk</li>
+    <li id="ref-91">The Royal Children's Hospital Melbourne. Clinical Practice Guideline: Anaphylaxis (last updated October 2025), 'Peripheral IV adrenaline infusion' ('Mix 1 mL of 1:1000 adrenaline in 1000 mL of sodium chloride 0.9% (approx 1 microg/mL). Start infusion at 5 mL/kg/hr (approx 0.1 microg/kg/min)'). rch.org.au/clinicalguide/guideline_index/anaphylaxis/</li>
+    <li id="ref-92">Direção-Geral da Saúde (Portugal). Norma nº 014/2012: Anafilaxia: Abordagem Clínica. 16/12/2012, atualizada a 18/12/2014. normas.dgs.min-saude.pt/2012/12/16/anafilaxia-abordagem-clinica/ (algorithm p.3, 'Intensificar terapêutica' after IM adrenaline: 'Clemastina 0.025mg/Kg/dose I.M. ou E.V. (máximo 2mg)'; IM adrenaline is the first line of treatment) (accessed 1 December 2026).</li>
+    <li id="ref-93">Carneiro-Leão L, Santos N, Gaspar Â; Grupo de Interesse de "Anafilaxia e Doenças Imunoalérgicas Fatais" da SPAIC. Carta ao Editor: Anafilaxia, Diagnóstico e Tratamento. Acta Med Port 2018;31(2):134–135. doi:10.20344/amp.10271. PMID 29596775 (poster, second step: antihistamine 'Preferencialmente oral e não sedativo'; 'Se necessário EV ou IM: CLEMASTINA 0,025mg/kg/dose (máx: 2mg)'; letter text: corticosteroids and antihistamines 'nunca constituem uma alternativa à adrenalina').</li>
+    <li id="ref-94">INFARMED. Tavist 2 mg/2 ml solução injetável (clemastina): Resumo das Características do Medicamento, aprovado 16-09-2015 (holder on Infomed: Stada, Lda.; not marketed in Portugal). extranet.infarmed.pt/INFOMED-fo/detalhes-medicamento.xhtml?med_id=8302 (§4.3: not 'Em crianças com idade inferior a um ano'; §4.2: 'As injeções intravenosas devem ser administradas lentamente (além de 2-3 minutos)'; children 0,025 mg/kg per day IM in 2 doses) (accessed 1 December 2026).</li>
+    <li id="ref-95">Nederlands Kenniscentrum voor Farmacotherapie bij Kinderen (NKFK). Kinderformularium: Clemastine. kinderformularium.nl/geneesmiddel/10/clemastine (IV or IM, 1 month to 18 years: 25–50 µg/kg/dose, at most twice daily, max 2 mg/dose; IV above 1 year on-label up to 25 µg/kg/dose; 'Er zijn geen studies verricht naar gebruik van clemastine IV bij kinderen') (last change-log entry 30 August 2022; accessed 1 December 2026).</li>
     <li id="ref-96">British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.</li>
     <li id="ref-97">Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 update. https://ginasthma.org/</li>
     <li id="ref-98">Resuscitation Council UK. Paediatric Life Support (basic and advanced) Guidelines 2025 (published 27 October 2025). resus.org.uk.</li>
@@ -1901,9 +1893,9 @@
     <li id="ref-101">Anene O, Meert KL, Uy H, Simpson P, Sarnaik AP. Dexamethasone for the prevention of postextubation airway obstruction: a prospective, randomized, double-blind, placebo-controlled trial. Crit Care Med 1996;24(10):1666–1669.</li>
     <li id="ref-102">Malhotra D, Gurcoo S, Qazi S, Gupta S. Randomized comparative efficacy of dexamethasone to prevent postextubation upper airway complications in children and adults in ICU. Indian J Anaesth 2009;53(4):442–449.</li>
     <li id="ref-103">Gavel G, Walker RWM. Laryngospasm in anaesthesia. Contin Educ Anaesth Crit Care Pain 2014;14(2):47–51.</li>
-    <li id="ref-104">Association of Anaesthetists. Quick Reference Handbook — 3-6 Laryngospasm and stridor (v.1, 2018; June 2023 edition: propofol, rocuronium, atracurium or suxamethonium 0.25–0.5 mg/kg IV; suxamethonium 4 mg/kg IM including intralingual). anaesthetists.org.</li>
-    <li id="ref-105">Society for Pediatric Anesthesia, Quality and Safety Committee. Pedi Crisis Critical Events Checklists — 16 Laryngospasm (card revised June 2018; booklet January 2025: succinylcholine 0.1–2 mg/kg IV or 2–4 mg/kg IM, atropine 0.02 mg/kg IV if bradycardic, propofol 1–3 mg/kg). pedsanesthesia.org.</li>
-    <li id="ref-106">Hampson-Evans D, Morgan P, Farrar M. Pediatric laryngospasm. Paediatr Anaesth 2008;18(4):303–307.</li>
+    <li id="ref-104">Hampson-Evans D, Morgan P, Farrar M. Pediatric laryngospasm. Paediatr Anaesth 2008;18(4):303–307.</li>
+    <li id="ref-105">Association of Anaesthetists. Quick Reference Handbook — 3-6 Laryngospasm and stridor (v.1, 2018; June 2023 edition: propofol, rocuronium, atracurium or suxamethonium 0.25–0.5 mg/kg IV; suxamethonium 4 mg/kg IM including intralingual). anaesthetists.org.</li>
+    <li id="ref-106">Society for Pediatric Anesthesia, Quality and Safety Committee. Pedi Crisis Critical Events Checklists — 16 Laryngospasm (card revised June 2018; booklet January 2025: succinylcholine 0.1–2 mg/kg IV or 2–4 mg/kg IM, atropine 0.02 mg/kg IV if bradycardic, propofol 1–3 mg/kg). pedsanesthesia.org.</li>
     <li id="ref-107">Chung DC, Rowbottom SJ. A very small dose of suxamethonium relieves laryngospasm. Anaesthesia 1993;48(3):229–230.</li>
     <li id="ref-108">Szostek AS, Saunier C, Elsensohn MH, Boucher P, Merquiol F, Gerst A, et al. Effective dose of ephedrine for treatment of hypotension after induction of general anaesthesia in neonates and infants less than 6 months of age: a multicentre randomised, controlled, open label, dose escalation trial. Br J Anaesth 2023;130(5):603–610.</li>
     <li id="ref-109">Perth Children's Hospital (Child and Adolescent Health Service, Western Australia). Medication Management Manual, Monograph: Phenylephrine (Parenteral), p.2, under 'Hypotension (4 weeks to 18 years)', intravenous injection: '5 – 20 microg/kg/dose every 10 – 15 minutes as needed. Maximum initial dose 500 microg/dose' (Tet spells: 'Dose as for hypotension'; the monograph's own sources are Clinical Pharmacology, AMH, UpToDate/Lexicomp, MIMS, RCH Melbourne and the AIDH). Approved by the PCHN Medication Safety Committee October 2025, endorsed by the CAHS Drug and Therapeutics Committee November 2025, first issued November 2025, next review October 2028. pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Phenyleprine.pdf (accessed 29 November 2026).</li>

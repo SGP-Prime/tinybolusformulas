@@ -1,28 +1,28 @@
 # TinyBolus — Formulary References
 
-Every clinical reference cited by the TinyBolus formulary, organised by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
+Every clinical reference cited by the TinyBolus formulary, organized by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
 ## Contents
 
-- [Paediatric ALS](#paediatric-als)
-- [Vital Signs](#vital-signs)
+- [Pediatric ALS](#pediatric-als)
+- [Vital signs](#vital-signs)
 - [Equipment](#equipment)
 - [Induction](#induction)
 - [PONV](#ponv)
 - [Analgesia](#analgesia)
-- [Emergency Drugs](#emergency-drugs)
-- [Fluids and Blood](#fluids-and-blood)
-- [Reversal Agents](#reversal-agents)
-- [Regional Anaesthesia](#regional-anaesthesia)
-- [Weight Estimation](#weight-estimation)
+- [Emergency drugs](#emergency-drugs)
+- [Fluids and blood](#fluids-and-blood)
+- [Reversal agents](#reversal-agents)
+- [Regional anesthesia](#regional-anesthesia)
+- [Weight estimation](#weight-estimation)
 
 ---
 
-## Paediatric ALS
+## Pediatric ALS
 
 ### Compression rate
 
@@ -40,10 +40,6 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Acworth J, Del Castillo J, Tiwari LK, et al. Energy doses for paediatric defibrillation in cardiac arrest: systematic review and meta-analysis. Resuscitation Plus 2025;24:100991.
-
-### Cardioversion (synchronised)
-
-- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
 ### Adrenaline
 
@@ -65,20 +61,24 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Resuscitation Council UK. Paediatric emergency algorithms & resources (version 6, February 2026; reflects ERC Guidelines 2025). resus.org.uk.
 - Barrington KJ. The myth of a minimum dose for atropine. Pediatrics 2011;127(4):783–784.
 
-### Adrenaline (bradycardia)
+### Adrenaline (unstable bradycardia)
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Resuscitation Council UK. Paediatric emergency algorithms & resources (version 6, February 2026; reflects ERC Guidelines 2025). resus.org.uk.
+
+### Cardioversion (synchronized)
+
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
 ### Adenosine
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
-### Magnesium sulphate
+### Magnesium sulfate
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
-## Vital Signs
+## Vital signs
 
 ### Heart rate
 
@@ -120,7 +120,7 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Lau N, Playfor SD, Rashid A, Dhanarass M. New formulae for predicting tracheal tube length. Paediatr Anaesth 2006;16(12):1238–1243.
 - Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies, 7th edition. Chichester: Wiley-Blackwell; 2023.
 
-### iGel LMA
+### i-gel LMA
 
 - Intersurgical Ltd. i-gel User Guide: Adult and Paediatric Sizes. Intersurgical, Wokingham, UK (current edition).
 - Beringer RM, Kelly F, Cook TM, et al. A cohort evaluation of the paediatric i-gel airway during anaesthesia in 120 children. Anaesthesia 2011;66(12):1121–1126.
@@ -195,8 +195,8 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 
 - Aun CST, Short SM, Leung DH, Oh TE. Induction dose-response of propofol in unpremedicated children. Br J Anaesth 1992;68(1):64–67.
 - Westrin P. The induction dose of propofol in infants 1–6 months of age and in children 10–16 years of age. Anesthesiology 1991;74(3):455–458.
+- Hannallah RS, Baker SB, Casey W, McGill WA, Broadman LM, Norden JM. Propofol: effective dose and induction characteristics in unpremedicated children. Anesthesiology 1991;74(2):217–219 (90 children aged 3–12 y: 'A dose of 2.5-3.0 mg.kg-1 is recommended to ensure a smooth transition to an inhalational maintenance technique'). PMID 1990895.
 - van Dijk H, Hendriks MP, van Eck-Smaling MM, van Wolfswinkel L, van Loon K. Age-stratified propofol dosage for pediatric procedural sedation and analgesia. Anesth Analg 2023;136(3):551–558.
-- Kim SH, Hong JY, Suk EH, Jeong SM, Park PH. Optimum bolus dose of propofol for tracheal intubation during sevoflurane induction without neuromuscular blockade in children. Anaesth Intensive Care 2011;39(5):899–903.
 - Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: propofol (anesthesie, algemeen, IV, term neonate: 'Inleiding van de anaesthesie: 1 - 3 mg/kg/dosis, bolus. Langzaam titreren' — induction 1–3 mg/kg/dose, titrate slowly; off-label, expert opinion of the NVK neonatal pharmacology working group 2018; 1 month–18 years 2.5–4 mg/kg/dose). kinderformularium.nl/geneesmiddel/141/propofol (accessed 29 November 2026).
 - Aspen Pharma Trading Limited. Propofol 10 mg/ml (1%) emulsion for injection or infusion · Summary of Product Characteristics, sections 4.2 and 4.4 ('Propofol 1% is not recommended for induction of anaesthesia in children aged less than 1 month'; 'Relative overdose could occur on administering doses recommended for older children and result in severe cardiovascular depression'). electronic medicines compendium, medicines.org.uk/emc/product/5492/smpc (revised August 2025).
 
@@ -225,7 +225,7 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Midazolam 5 mg/ml solution for injection/infusion · Summary of Product Characteristics (sedation: 6 months–5 years initial 0.05–0.1 mg/kg; 6–12 years 0.025–0.05 mg/kg; <6 months: conscious sedation not recommended). electronic medicines compendium, medicines.org.uk/emc/product/15365 (current edition).
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
-### Midazolam (oral premed)
+### Midazolam (PO premed)
 
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
@@ -294,7 +294,6 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 
 ### Paracetamol
 
-- Anderson BJ. Paracetamol (acetaminophen): mechanisms of action. Paediatr Anaesth 2008;18(10):915–921.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 - B. Braun Melsungen AG. Paracetamol 10 mg/ml solution for infusion, Summary of Product Characteristics (PL 03551/0128), section 4.2 dosing table ('≤ 10 kg: 7.5 mg/kg, maximum daily dose 30 mg/kg'; '> 10 kg to ≤ 33 kg: 15 mg/kg, 60 mg/kg not exceeding 2 g'; '> 33 kg to ≤ 50 kg: 15 mg/kg, 60 mg/kg not exceeding 3 g'; '> 50 kg: 1 g, 4 g' (3 g with additional risk factors for hepatotoxicity); 'The minimum interval between each administration must be at least 4 hours'; 'No more than 4 doses to be given in 24 hours'; 'The 10 ml ampoule is restricted to term newborn infants, infants and toddlers weighing up to 10 kg'; 'Preterm newborn infants: No safety and efficacy data are available for premature newborn infants'). electronic Medicines Compendium; text revised 18 April 2025. medicines.org.uk/emc/product/15148/smpc
 
@@ -303,7 +302,7 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: metamizol (IV, 3 months–18 years: 8–16 mg/kg/dose, max 4 doses/day, max 1 g/dose). kinderformularium.nl/geneesmiddel/40460/metamizol (current edition).
 - Fieler M, Eich C, Becke K, et al. Metamizole for postoperative pain therapy in 1177 children: a prospective, multicentre, observational, postauthorisation safety study. Eur J Anaesthesiol 2015;32(12):839–843.
 
-### Ibuprofen (oral)
+### Ibuprofen (PO)
 
 - Southey ER, Soares-Weiser K, Kleijnen J. Systematic review and meta-analysis of the clinical safety and tolerability of ibuprofen compared with paracetamol in paediatric pain and fever. Curr Med Res Opin 2009;25(9):2207–2222.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
@@ -318,7 +317,6 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 
 ### Morphine
 
-- Bouwmeester NJ, Anderson BJ, Tibboel D, Holford NH. Developmental pharmacokinetics of morphine and its metabolites in neonates, infants and young children. Br J Anaesth 2004;92(2):208–217.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
 ### Fentanyl
@@ -332,7 +330,7 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - AS Kalceks. Tramadol 50 mg/ml solution for injection/infusion · Summary of Product Characteristics (children ≥1 y: 1–2 mg/kg/dose; daily max 8 mg/kg or 400 mg). electronic medicines compendium, medicines.org.uk/emc/product/13177 (current edition).
 - Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium (Dutch national paediatric formulary). kinderformularium.nl (current edition).
 
-## Emergency Drugs
+## Emergency drugs
 
 #### Anaphylaxis
 
@@ -343,7 +341,8 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 
 ### Adrenaline (IV)
 
-- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
+- Dodd A, Turner PJ, Soar J, Savic L; UK Perioperative Allergy Network. Emergency treatment of peri-operative anaphylaxis: Resuscitation Council UK algorithm for anaesthetists. Anaesthesia 2024;79(5):535–541, Fig. 2 (the algorithm 'For anaesthetists/intensivists', also published at resus.org.uk: initial IV adrenaline bolus 'Adult and child > 12 years: 50 micrograms IV' and 'Child < 12 years: 1 microgram/kg, needs careful dilution, titrate to effect'; if poor response to adrenaline boluses, start an IV infusion). doi:10.1111/anae.16206. PMID 38205901. Correction (tryptase units only): doi:10.1111/anae.70471.
+- Association of Anaesthetists. Quick Reference Handbook: Guidelines for crises in anaesthesia, 3-1 Anaphylaxis, v.5 (June 2023 edition): 'Adult adrenaline: i.v. 50 μg' and 'Paediatric adrenaline: i.v. 1.0 μg.kg-1 (0.1 ml.kg-1 of 1:100 000)', repeat as necessary; consider an infusion after three boluses. anaesthetists.org.
 
 ### Adrenaline (infusion)
 
@@ -370,31 +369,36 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.
 - Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 update. https://ginasthma.org/
 
-### Salbutamol (IV)
-
-- British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.
-- Resuscitation Council UK. Paediatric Life Support (basic and advanced) Guidelines 2025 (published 27 October 2025). resus.org.uk.
-
 ### Ipratropium (nebulized)
 
+- British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
-### Magnesium sulphate (asthma)
+### Hydrocortisone (asthma)
+
+- British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.
+
+### Magnesium sulfate (asthma)
 
 - Griffiths B, Kew KM. Intravenous magnesium sulfate for treating children with acute asthma in the emergency department. Cochrane Database Syst Rev 2016;4:CD011050.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 
-### Hydrocortisone (asthma)
+### Salbutamol (IV)
 
 - British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
+- Resuscitation Council UK. Paediatric Life Support (basic and advanced) Guidelines 2025 (published 27 October 2025). resus.org.uk.
+- Newcastle upon Tyne Hospitals NHS Foundation Trust. NECTAR (North East Children's Transport and Retrieval) Asthma guideline, version 2.5 (Rose C). Effective 1 November 2023, review by 1 September 2027: IV salbutamol loading 15 micrograms/kg over 5–10 min (max 250 micrograms; printed 'mcg/kg/min'), then infusion 1–2 micrograms/kg/min. newcastle-hospitals.nhs.uk.
+- NHS Greater Glasgow and Clyde. Acute wheeze: escalation to intravenous therapy for acute wheeze – integrated care pathway (ICP) for patients over 2 years old. Document 1128, version 2 (Foster S, Wilson M). Last reviewed 9 July 2025: 'The LOADING dose of salbutamol is 15 micrograms/kg (maximum 250 micrograms)', slow injection over 5–10 minutes. Right Decision Service, NHS Scotland (rightdecisions.scot.nhs.uk).
 
 ### Adrenaline (nebulized)
 
 - Bjornson C, Russell K, Vandermeer B, Klassen TP, Johnson DW. Nebulized epinephrine for croup in children. Cochrane Database Syst Rev 2013;(10):CD006619.
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
-### Dexamethasone (airway oedema)
+### Dexamethasone (airway edema)
 
 - Anene O, Meert KL, Uy H, Simpson P, Sarnaik AP. Dexamethasone for the prevention of postextubation airway obstruction: a prospective, randomized, double-blind, placebo-controlled trial. Crit Care Med 1996;24(10):1666–1669.
 - Malhotra D, Gurcoo S, Qazi S, Gupta S. Randomized comparative efficacy of dexamethasone to prevent postextubation upper airway complications in children and adults in ICU. Indian J Anaesth 2009;53(4):442–449.
@@ -453,6 +457,11 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: glucagon (severe hypoglycaemia: <25 kg 0.5 mg, ≥25 kg 1 mg SC/IM; 'Nasaal ≥ 1 jaar … In één neusgat: 3 mg/dosis, éénmalig' — nasal from 1 year, 3 mg into one nostril, once, age limit lowered from 4 to 1 year on 22 October 2025 per the SmPC; if no effect after 10 min, repeat the dose or give IV glucose). kinderformularium.nl/geneesmiddel/191/glucagon (current edition).
 - Amphastar Pharmaceuticals / Eli Lilly. Baqsimi 3 mg nasal powder in single-dose container · Summary of Product Characteristics (EPAR product information), sections 4.1 ('severe hypoglycaemia in adults, adolescents, and children aged 1 year and over with diabetes mellitus') and 4.2 ('The recommended dose is 3 mg glucagon administered into one nostril'; 0 to <1 year: safety and efficacy not established). European Medicines Agency, ema.europa.eu/en/documents/product-information/baqsimi-epar-product-information_en.pdf (SmPC dated 15 September 2025 per the Kinderformularium reference list; current edition).
 
+### Salbutamol (nebulized, hyperkalemia)
+
+- Royal Children's Hospital Melbourne. Clinical Practice Guideline: Hyperkalaemia. rch.org.au/clinicalguide (current edition).
+- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
+
 ### Calcium gluconate 10%
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
@@ -464,14 +473,9 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies, 7th edition. Chichester: Wiley-Blackwell; 2023.
 - Torbay Pharmaceuticals Limited. Sodium Bicarbonate 8.4% w/v Solution for Injection · Summary of Product Characteristics, section 2 ('Each mL solution for injection contains 84 mg sodium bicarbonate') and section 4.2, paediatric population ('The usual dose is 1 mmol/kg by slow iv injection (1 mL/kg 8.4% solution)'; 'In premature infants and neonates, the 8.4% solution should be diluted 1:1 with 5% w/v dextrose'). electronic medicines compendium, medicines.org.uk/emc/product/101437/smpc (revised 27/11/2025).
 
-### Salbutamol (nebulized, hyperkalaemia)
-
-- Royal Children's Hospital Melbourne. Clinical Practice Guideline: Hyperkalaemia. rch.org.au/clinicalguide (current edition).
-- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
-
 #### Seizures
 
-### Midazolam (IV)
+### Midazolam (IV/IO)
 
 - Resuscitation Council UK. Treating convulsive status epilepticus in children (paediatric emergency algorithms, version 6, February 2026; reflects ERC Guidelines 2025). resus.org.uk (current edition).
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
@@ -503,8 +507,8 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 
 ### Dantrolene
 
-- Hopkins PM, Girard T, Dalay S, Jenkins B, Thacker A, Patteril M, McGrady E. Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists. Anaesthesia 2021;76(5):655–664.
-- Glahn KPE, Ellis FR, Halsall PJ, Müller CR, Snoeck MMJ, Urwyler A, Wappler F. Recognizing and managing a malignant hyperthermia crisis: guidelines from the European Malignant Hyperthermia Group. Br J Anaesth 2010;105(4):417–420.
+- Hopkins PM, Girard T, Dalay S, Jenkins B, Thacker A, Patteril M, McGrady E. Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists. Anaesthesia 2021;76(5):655–664 (recommendations: dantrolene '2–3 mg.kg−1 with a further 1 mg.kg−1 every 5 min until treatment goals are reached'; the same regimen for children).
+- Glahn KPE, Girard T, Hellblom A, Hopkins PM, Johannsen S, Rüffert H, Snoeck MM, Urwyler A; European Malignant Hyperthermia Group. Recognition and management of a malignant hyperthermia crisis: updated 2024 guideline from the European Malignant Hyperthermia Group. Br J Anaesth 2025;134(1):221–223 (Box 2: 'Give dantrolene sodium 2–2.5 mg kg−1 i.v.', actual body weight 'up to a maximum of 300 mg per dose'; 'The initial dose of dantrolene sodium should be repeated every 10 min'; 'The maximum total dose (10 mg kg−1) might need to be exceeded'). Full guideline: European Malignant Hyperthermia Group, 'Recognising and managing a malignant hyperthermia crisis (v2024)', emhg.org, 4 November 2024. doi:10.1016/j.bja.2024.09.022. PMID 39482150.
 
 #### Intracranial pressure
 
@@ -523,7 +527,7 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: mannitol intraveneus (raised intracranial pressure, 0–18 y: 0.25–1.5 g/kg/dose; keep serum osmolality below 320 mOsmol/kg). kinderformularium.nl (current edition).
 - Baxter. Mannitol 20% Solution for Infusion BP - Summary of Product Characteristics (children: 0.5–1.5 g/kg = 2.5–7.5 mL/kg, may be repeated once or twice after 4–8 h; cerebral oedema over 30–60 min). HPRA, current edition.
 
-## Fluids and Blood
+## Fluids and blood
 
 ### Fluid bolus
 
@@ -551,20 +555,17 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Gross JB. Estimating allowable blood loss: corrected for dilution. Anesthesiology. 1983;58(3):277–280.
 - Breglio AM, Eck JB. Allowable Blood Loss (Question of the Week #176). Society for Pediatric Anesthesia, 2023. pedsanesthesia.org.
 
-## Reversal Agents
+## Reversal agents
 
-### Naloxone (titrated)
+### Naloxone
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
-- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
-
-### Naloxone (overdose)
-
-- Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
+- hameln pharma ltd. Naloxone 400 micrograms/ml solution for injection/infusion · Summary of Product Characteristics (children: initially 0.01–0.02 mg/kg IV at intervals of 2–3 minutes; suspected acute opioid overdose: usual starting dose 0.01 mg/kg IV, increased in the next injection to 0.1 mg/kg if the clinical response is not satisfactory; IM, initial dose 0.01 mg/kg, only if IV administration is not possible). electronic medicines compendium, medicines.org.uk/emc/product/6344 (revised 13 February 2026).
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: naloxon (opiaat overdosering, vermoed of bekend, zoals bij anesthesie of postoperatieve pijnstilling, IV, 1 month–18 years: '10 microg./kg/dosis, bolus. Max: 400 microg./dosis' — 10 µg/kg per dose, maximum 400 µg; the maximum is the adult dose, added 18 January 2018). kinderformularium.nl/geneesmiddel/389/naloxon (accessed 5 December 2026).
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
 ### Flumazenil
 
+- hameln pharma ltd. Flumazenil 100 micrograms/ml solution for injection/infusion · Summary of Product Characteristics (children above 1 year, reversal of conscious sedation: 10 micrograms/kg, up to 200 micrograms, IV over 15 seconds; further 10 micrograms/kg, up to 200 micrograms, repeated at 60-second intervals, a maximum of 4 times; maximum total dose 50 micrograms/kg or 1000 micrograms, whichever is lower). electronic medicines compendium, medicines.org.uk/emc/product/6300 (revised 2 September 2022).
 - Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
 ### Sugammadex
@@ -591,23 +592,29 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 
 - Martindale Pharma. Glycopyrronium Bromide 0.5 mg / Neostigmine Metilsulfate 2.5 mg per ml solution for injection · Summary of Product Characteristics (paediatric 0.02 mL/kg IV; total dose not to exceed 2 mL). electronic medicines compendium, medicines.org.uk/emc/product/3390 (current edition).
 
-## Regional Anaesthesia
+## Regional anesthesia
 
 ### Lidocaine (perineural)
 
-- Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: lidocaine (Perifere zenuw blokkade, perineuraal, single dose, 1 month–1 year: 'Zonder adrenaline: Max. 3 mg/kg/dosis, eenmalig' — without adrenaline maximum 3 mg/kg per dose; 1–18 years: 'Zonder adrenaline: Max. 5 mg/kg/dosis, eenmalig, max 400 mg'; with adrenaline maximum 5 and 7 mg/kg respectively; no neonatal perineural advice; regional anesthesia advice added 29 August 2024). kinderformularium.nl/geneesmiddel/212/lidocaine (accessed 5 December 2026).
 
 ### Bupivacaine (perineural)
 
-- Neal JM, Barrington MJ, Fettiplace MR, et al. The third American Society of Regional Anesthesia and Pain Medicine practice advisory on local anesthetic systemic toxicity: executive summary 2017. Reg Anesth Pain Med 2018;43(2):113–123.
+- Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: bupivacaine ((Perifere) zenuw blokkade, perineuraal, 1 month–18 years: 'Max 2,5 mg/kg/dosis Zo nodig herhalen' — maximum 2.5 mg/kg per dose, repeat if needed; no neonatal perineural advice; peripheral nerve block indication added 20 February 2024). kinderformularium.nl/geneesmiddel/131/bupivacaine (accessed 5 December 2026).
 - Suresh S, Ecoffey C, Bosenberg A, et al. The European Society of Regional Anaesthesia and Pain Therapy/American Society of Regional Anesthesia and Pain Medicine recommendations on local anesthetics and adjuvants dosage in pediatric regional anesthesia. Reg Anesth Pain Med 2018;43(2):211–216.
 
 ### Ropivacaine (perineural)
 
-- Lönnqvist PA, Westrin P, Larsson BA, et al. Ropivacaine pharmacokinetics after caudal block in 1–8-year-old children. Br J Anaesth 2000;85(4):506–511.
-- Bosenberg AT, Thomas J, Lopez T, et al. Plasma concentrations of ropivacaine following a single-shot caudal block of 1, 2 or 3 mg/kg in children. Acta Anaesthesiol Scand 2001;45(10):1276–1280.
+- Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: ropivacaine ((Perifere) zenuw blokkade, perineuraal, 1 month–18 years: 'Max. 2,5 mg/kg/dosis Zo nodig herhalen' — maximum 2.5 mg/kg per dose, repeat if needed; no neonatal perineural advice; extrapolated from (levo)bupivacaine data, editorial board 18 December 2023; revised 25 April 2024). kinderformularium.nl/geneesmiddel/134/ropivacaine (accessed 5 December 2026).
 - Suresh S, Ecoffey C, Bosenberg A, et al. The European Society of Regional Anaesthesia and Pain Therapy/American Society of Regional Anesthesia and Pain Medicine recommendations on local anesthetics and adjuvants dosage in pediatric regional anesthesia. Reg Anesth Pain Med 2018;43(2):211–216.
+
+### Levobupivacaine (perineural)
+
+- Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: levobupivacaine ((Perifere) zenuw blokkade, perineuraal, 1 month–18 years: 'Max 2,5 mg/kg/dosis Zo nodig herhalen' — maximum 2.5 mg/kg per dose, repeat if needed; no neonatal perineural advice; off-label (the SmPC limits children 6 months–12 years to 1.25 mg/kg per side, ilioinguinal/iliohypogastric block); the bupivacaine assessment applied to levobupivacaine 4 July 2024). kinderformularium.nl/geneesmiddel/1765/levobupivacaine (accessed 5 December 2026).
 
 ### Lipid emulsion 20% (bolus)
 
@@ -619,11 +626,7 @@ Generated from `assets/formulary.json` **v0.0.98** (updated 2026-12-03) by `tool
 - Neal JM, Barrington MJ, Fettiplace MR, et al. The third American Society of Regional Anesthesia and Pain Medicine practice advisory on local anesthetic systemic toxicity: executive summary 2017. Reg Anesth Pain Med 2018;43(2):113–123.
 - American Society of Regional Anesthesia and Pain Medicine. Checklist for treatment of local anesthetic systemic toxicity. ASRA Pain Medicine; 2020 revision.
 
-### Levobupivacaine
-
-- Altan. Levobupivacaine 2.5 mg/ml · Summary of Product Characteristics (children: max 1.25 mg/kg per side, ilioinguinal/iliohypogastric; no data <6 months). electronic medicines compendium, medicines.org.uk/emc/product/13642 (current edition).
-
-## Weight Estimation
+## Weight estimation
 
 ### 1–12 mo: (0.5 × months) + 4
 

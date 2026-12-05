@@ -1,7 +1,7 @@
 {
-  "$schema_comment": "TinyBolus formulary. Edit values here to correct doses/ranges; the app picks up changes on next launch (via remote fetch). Item types: 'linear' (factor * weight), 'linear_range' (low..high * weight), 'linear_max' (factor * weight, capped at max), 'fixed' (string value, no calc), 'computed' (dispatches to a named calculator in lib/calculators/). All weights in kg. Units: mg, µg (microgram), mL, mL/h, J, cm. SCHEMA V2 (v0.0.69): every item carries 'id' (stable slug — IMMUTABLE, never renamed, never reused; survives section moves and display renames; the app keys user visibility prefs on it), 'drug' (display line one) and optional 'qualifier' (display line two, NEVER contains the route — the 'route' field is the only route surface). 'name' is the frozen v1 legacy display string old binaries read; for new rows author name as \"Drug (qualifier)\" per existing convention — on-device validate() rejects structural contradictions (missing/duplicate/malformed ids, mixed id-less payloads, wrong drug prefix, fabricated qualifiers, route tokens inside qualifier), and the app repo's test suite additionally enforces EXACT drug/qualifier derivation from name+route for this bundled file. Deleting a row moves its id into $retired_ids forever. 'group' (optional, v0.0.82): short sub-heading label; rows sharing a group must be adjacent, and the app prints the label once above the first visible row of the group. Presentational only. 'syringe_class' (optional, v0.0.83): ISO 26825 syringe-label colour class of the DRUG (never the indication) — one of induction, benzodiazepine, benzodiazepine_antagonist, opioid, opioid_antagonist, neuromuscular_blocker, nmb_antagonist, anticholinergic, vasopressor, hypotensive, local_anaesthetic, antiemetic; omitted when the standard has no class for the drug. Presentational only: the app draws a small dot in the class colour beside the drug name (antagonist classes striped). 'formula_note' (optional, v0.0.87): formula-layer note — derivations, concentrations/preparations, administration speed, intervals, repeats, escalation arithmetic, follow-on regimens, monitoring — rendered under the formula line ONLY while 'Show formulas' is on; 'note' keeps only what makes the number safe (a condition changing the number, a safety qualifier, the concentration behind a volume/rate value; v0.0.92: also the shock timing of an arrest antiarrhythmic; v0.0.98: and lidocaine's place as the alternative to amiodarone, by ruling — administration speeds, the four push-hazard ones included, live in formula_note since v0.0.92). Both ≤90 characters. 'note_by_age' (optional, v0.0.87): age brackets (max_months / max_years, first match wins, terminal max_years 999) carrying only 'note' and/or 'formula_note'; the matched bracket's non-null fields replace the item-level ones for that patient (empty string clears), so an age-clause note prints only the clause for the age at hand. v0.0.88: the former Respiratory section lives on as the 'Respiratory' group inside Emergency Drugs (item ids unchanged; the section id 'respiratory' is gone — the app pins the pre-v2 'respiratory:' keys of the moved rows to their ids, and folds a hidden 'respiratory' section preference into per-row hides). v0.0.89: 'note_by_weight' — the weight-scoped twin of note_by_age (brackets by 'max_kg', first bracket whose max_kg ≥ the patient's weight wins, terminal max_kg 999). (v0.0.89–v0.0.91 the defibrillation row used it to print its 'max 120–200 J' clause only above 30 kg; since v0.0.92 that ceiling is a data cap — 'max': 200 on a linear_max row — and the bracket scopes the formula-layer explanation instead.) The Emergency Drugs group 'Status epilepticus' is labelled 'Seizures' (item ids unchanged). v0.0.90: inside 'note' and 'formula_note' the ONLY clause separator is ' · ' (the app breaks a line that would wrap at those separators, so a separator is a layout promise, not punctuation); no dashes or semicolons between clauses.",
-  "version": "0.0.98",
-  "updated": "2026-12-03",
+  "$schema_comment": "TinyBolus formulary. Edit values here to correct doses/ranges; the app picks up changes on next launch (via remote fetch). Item types: 'linear' (factor * weight), 'linear_range' (low..high * weight), 'linear_max' (factor * weight, capped at max), 'fixed' (string value, no calc), 'computed' (dispatches to a named calculator in lib/calculators/). All weights in kg. Units: mg, µg (microgram), mL, mL/h, J, cm. SCHEMA V2 (v0.0.69): every item carries 'id' (stable slug — IMMUTABLE, never renamed, never reused; survives section moves and display renames; the app keys user visibility prefs on it), 'drug' (display line one) and optional 'qualifier' (display line two, NEVER contains the route — the 'route' field is the only route surface). 'name' is the frozen v1 legacy display string old binaries read; for new rows author name as \"Drug (qualifier)\" per existing convention — on-device validate() rejects structural contradictions (missing/duplicate/malformed ids, mixed id-less payloads, wrong drug prefix, fabricated qualifiers, route tokens inside qualifier), and the app repo's test suite additionally enforces EXACT drug/qualifier derivation from name+route for this bundled file. Deleting a row moves its id into $retired_ids forever. 'group' (optional, v0.0.82): short sub-heading label; rows sharing a group must be adjacent, and the app prints the label once above the first visible row of the group. Presentational only. 'syringe_class' (optional, v0.0.83): ISO 26825 syringe-label color class of the DRUG (never the indication) — one of induction, benzodiazepine, benzodiazepine_antagonist, opioid, opioid_antagonist, neuromuscular_blocker, nmb_antagonist, anticholinergic, vasopressor, hypotensive, local_anaesthetic, antiemetic; omitted when the standard has no class for the drug. Presentational only: the app draws a small dot in the class color beside the drug name (antagonist classes striped). 'formula_note' (optional, v0.0.87): formula-layer note — derivations, concentrations/preparations, administration speed, intervals, repeats, escalation arithmetic, follow-on regimens, monitoring — rendered under the formula line ONLY while 'Show formulas' is on; 'note' keeps only what makes the number safe (a condition changing the number, a safety qualifier, the concentration behind a volume/rate value; v0.0.92: also the shock timing of an arrest antiarrhythmic; v0.0.98: and lidocaine's place as the alternative to amiodarone, by ruling — administration speeds, the four push-hazard ones included, live in formula_note since v0.0.92). Both ≤90 characters. 'note_by_age' (optional, v0.0.87): age brackets (max_months / max_years, first match wins, terminal max_years 999) carrying only 'note' and/or 'formula_note'; the matched bracket's non-null fields replace the item-level ones for that patient (empty string clears), so an age-clause note prints only the clause for the age at hand. v0.0.88: the former Respiratory section lives on as the 'Respiratory' group inside Emergency Drugs (item ids unchanged; the section id 'respiratory' is gone — the app pins the pre-v2 'respiratory:' keys of the moved rows to their ids, and folds a hidden 'respiratory' section preference into per-row hides). v0.0.89: 'note_by_weight' — the weight-scoped twin of note_by_age (brackets by 'max_kg', first bracket whose max_kg ≥ the patient's weight wins, terminal max_kg 999). (v0.0.89–v0.0.91 the defibrillation row used it to print its 'max 120–200 J' clause only above 30 kg; since v0.0.92 that ceiling is a data cap — 'max': 200 on a linear_max row — and the bracket scopes the formula-layer explanation instead.) The Emergency Drugs group 'Status epilepticus' is labelled 'Seizures' (item ids unchanged). v0.0.90: inside 'note' and 'formula_note' the ONLY clause separator is ' · ' (the app breaks a line that would wrap at those separators, so a separator is a layout promise, not punctuation); no dashes or semicolons between clauses.",
+  "version": "0.0.99",
+  "updated": "2026-12-05",
   "source": "TinyBolus_Formularium_v1.md",
   "remote_config": {
     "enabled": true,
@@ -20,19 +20,19 @@
     "malhotra_dexamethasone_2009": "Malhotra D, Gurcoo S, Qazi S, Gupta S. Randomized comparative efficacy of dexamethasone to prevent postextubation upper airway complications in children and adults in ICU. Indian J Anaesth 2009;53(4):442–449.",
     "rcpch_txa_2012": "Royal College of Paediatrics and Child Health. Evidence statement: major trauma and the use of tranexamic acid in children. RCPCH; November 2012.",
     "erc_pls_2025": "Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.",
+    "rcuk_periop_anaphylaxis_2024": "Dodd A, Turner PJ, Soar J, Savic L; UK Perioperative Allergy Network. Emergency treatment of peri-operative anaphylaxis: Resuscitation Council UK algorithm for anaesthetists. Anaesthesia 2024;79(5):535–541, Fig. 2 (the algorithm 'For anaesthetists/intensivists', also published at resus.org.uk: initial IV adrenaline bolus 'Adult and child > 12 years: 50 micrograms IV' and 'Child < 12 years: 1 microgram/kg, needs careful dilution, titrate to effect'; if poor response to adrenaline boluses, start an IV infusion). doi:10.1111/anae.16206. PMID 38205901. Correction (tryptase units only): doi:10.1111/anae.70471.",
+    "aoa_qrh_anaphylaxis_2023": "Association of Anaesthetists. Quick Reference Handbook: Guidelines for crises in anaesthesia, 3-1 Anaphylaxis, v.5 (June 2023 edition): 'Adult adrenaline: i.v. 50 μg' and 'Paediatric adrenaline: i.v. 1.0 μg.kg-1 (0.1 ml.kg-1 of 1:100 000)', repeat as necessary; consider an infusion after three boluses. anaesthetists.org.",
     "aha_pals_2025": "Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16_suppl_2):S479–S537.",
     "ilcor_defib_2025": "Acworth J, Del Castillo J, Tiwari LK, et al. Energy doses for paediatric defibrillation in cardiac arrest: systematic review and meta-analysis. Resuscitation Plus 2025;24:100991.",
     "barrington_atropine_2011": "Barrington KJ. The myth of a minimum dose for atropine. Pediatrics 2011;127(4):783–784.",
     "bnfc_online": "Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.",
     "szostek_ephedrine_2023": "Szostek AS, Saunier C, Elsensohn MH, Boucher P, Merquiol F, Gerst A, et al. Effective dose of ephedrine for treatment of hypotension after induction of general anaesthesia in neonates and infants less than 6 months of age: a multicentre randomised, controlled, open label, dose escalation trial. Br J Anaesth 2023;130(5):603–610.",
-    "emhg_mh_2010": "Glahn KPE, Ellis FR, Halsall PJ, Müller CR, Snoeck MMJ, Urwyler A, Wappler F. Recognizing and managing a malignant hyperthermia crisis: guidelines from the European Malignant Hyperthermia Group. Br J Anaesth 2010;105(4):417–420.",
-    "aoa_mh_2021": "Hopkins PM, Girard T, Dalay S, Jenkins B, Thacker A, Patteril M, McGrady E. Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists. Anaesthesia 2021;76(5):655–664.",
+    "emhg_mh_2024": "Glahn KPE, Girard T, Hellblom A, Hopkins PM, Johannsen S, Rüffert H, Snoeck MM, Urwyler A; European Malignant Hyperthermia Group. Recognition and management of a malignant hyperthermia crisis: updated 2024 guideline from the European Malignant Hyperthermia Group. Br J Anaesth 2025;134(1):221–223 (Box 2: 'Give dantrolene sodium 2–2.5 mg kg−1 i.v.', actual body weight 'up to a maximum of 300 mg per dose'; 'The initial dose of dantrolene sodium should be repeated every 10 min'; 'The maximum total dose (10 mg kg−1) might need to be exceeded'). Full guideline: European Malignant Hyperthermia Group, 'Recognising and managing a malignant hyperthermia crisis (v2024)', emhg.org, 4 November 2024. doi:10.1016/j.bja.2024.09.022. PMID 39482150.",
+    "aoa_mh_2021": "Hopkins PM, Girard T, Dalay S, Jenkins B, Thacker A, Patteril M, McGrady E. Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists. Anaesthesia 2021;76(5):655–664 (recommendations: dantrolene '2–3 mg.kg−1 with a further 1 mg.kg−1 every 5 min until treatment goals are reached'; the same regimen for children).",
     "craven_ketamine_2007": "Craven R. Ketamine. Anaesthesia 2007;62(Suppl 1):48–53.",
     "mazurek_rocuronium_1998": "Mazurek AJ, Rae B, Hann S, Kim JI, Castro B, Coté CJ. Rocuronium versus succinylcholine: are they equally effective during rapid-sequence induction of anesthesia? Anesth Analg 1998;87(6):1259–1262. PMID 9842809 (children for emergency surgery, thiopental 5 mg/kg + rocuronium 1.2 mg/kg, n = 13: intubating conditions in <60 s comparable to succinylcholine 1.5 mg/kg).",
     "gan_ponv_2020": "Gan TJ, Belani KG, Bergese S, et al. Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting. Anesth Analg 2020;131(2):411–448.",
     "apagbi_pain_2012": "Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.",
-    "anderson_paracetamol_2008": "Anderson BJ. Paracetamol (acetaminophen): mechanisms of action. Paediatr Anaesth 2008;18(10):915–921.",
-    "bouwmeester_morphine_2004": "Bouwmeester NJ, Anderson BJ, Tibboel D, Holford NH. Developmental pharmacokinetics of morphine and its metabolites in neonates, infants and young children. Br J Anaesth 2004;92(2):208–217.",
     "plaud_sugammadex_2009": "Plaud B, Meretoja O, Hofmockel R, et al. Reversal of rocuronium-induced neuromuscular blockade with sugammadex in pediatric and adult surgical patients. Anesthesiology 2009;110(2):284–294.",
     "lee_sugammadex_2024": "Lee S, Chung W. Sugammadex for our little ones: a brief narrative review. Anesth Pain Med (Seoul) 2024;19(4):269–279.",
     "lee_sugammadex_profound_2009": "Lee C, Jahr JS, Candiotti KA, Warriner B, Zornow MH, Naguib M. Reversal of profound neuromuscular block by sugammadex administered three minutes after rocuronium: a comparison with spontaneous recovery from succinylcholine. Anesthesiology 2009;110(5):1020–1025.",
@@ -57,8 +57,6 @@
     "griffiths_mgso4_2016": "Griffiths B, Kew KM. Intravenous magnesium sulfate for treating children with acute asthma in the emergency department. Cochrane Database Syst Rev 2016;4:CD011050.",
     "neal_last_2018": "Neal JM, Barrington MJ, Fettiplace MR, et al. The third American Society of Regional Anesthesia and Pain Medicine practice advisory on local anesthetic systemic toxicity: executive summary 2017. Reg Anesth Pain Med 2018;43(2):113–123.",
     "suresh_esra_asra_2018": "Suresh S, Ecoffey C, Bosenberg A, et al. The European Society of Regional Anaesthesia and Pain Therapy/American Society of Regional Anesthesia and Pain Medicine recommendations on local anesthetics and adjuvants dosage in pediatric regional anesthesia. Reg Anesth Pain Med 2018;43(2):211–216.",
-    "lonnqvist_ropi_2000": "Lönnqvist PA, Westrin P, Larsson BA, et al. Ropivacaine pharmacokinetics after caudal block in 1–8-year-old children. Br J Anaesth 2000;85(4):506–511.",
-    "bosenberg_ropi_2001": "Bosenberg AT, Thomas J, Lopez T, et al. Plasma concentrations of ropivacaine following a single-shot caudal block of 1, 2 or 3 mg/kg in children. Acta Anaesthesiol Scand 2001;45(10):1276–1280.",
     "asra_last_checklist_2020": "American Society of Regional Anesthesia and Pain Medicine. Checklist for treatment of local anesthetic systemic toxicity. ASRA Pain Medicine; 2020 revision.",
     "duracher_ett_2008": "Duracher C, Schmautz E, Martinon C, et al. Evaluation of cuffed tracheal tube size predicted using the Khine formula in children. Paediatr Anaesth 2008;18(2):113–118.",
     "lau_ett_length_2006": "Lau N, Playfor SD, Rashid A, Dhanarass M. New formulae for predicting tracheal tube length. Paediatr Anaesth 2006;16(12):1238–1243.",
@@ -69,12 +67,14 @@
     "fieler_metamizole_2015": "Fieler M, Eich C, Becke K, et al. Metamizole for postoperative pain therapy in 1177 children: a prospective, multicentre, observational, postauthorisation safety study. Eur J Anaesthesiol 2015;32(12):839–843.",
     "southey_ibuprofen_2009": "Southey ER, Soares-Weiser K, Kleijnen J. Systematic review and meta-analysis of the clinical safety and tolerability of ibuprofen compared with paracetamol in paediatric pain and fever. Curr Med Res Opin 2009;25(9):2207–2222.",
     "sign_158_asthma": "British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.",
+    "nectar_asthma_2023": "Newcastle upon Tyne Hospitals NHS Foundation Trust. NECTAR (North East Children's Transport and Retrieval) Asthma guideline, version 2.5 (Rose C). Effective 1 November 2023, review by 1 September 2027: IV salbutamol loading 15 micrograms/kg over 5–10 min (max 250 micrograms; printed 'mcg/kg/min'), then infusion 1–2 micrograms/kg/min. newcastle-hospitals.nhs.uk.",
+    "nhs_ggc_iv_wheeze_2025": "NHS Greater Glasgow and Clyde. Acute wheeze: escalation to intravenous therapy for acute wheeze – integrated care pathway (ICP) for patients over 2 years old. Document 1128, version 2 (Foster S, Wilson M). Last reviewed 9 July 2025: 'The LOADING dose of salbutamol is 15 micrograms/kg (maximum 250 micrograms)', slow injection over 5–10 minutes. Right Decision Service, NHS Scotland (rightdecisions.scot.nhs.uk).",
     "gina_asthma_2024": "Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention, 2024 update. https://ginasthma.org/",
     "aun_propofol_1992": "Aun CST, Short SM, Leung DH, Oh TE. Induction dose-response of propofol in unpremedicated children. Br J Anaesth 1992;68(1):64–67.",
     "westrin_propofol_1991": "Westrin P. The induction dose of propofol in infants 1–6 months of age and in children 10–16 years of age. Anesthesiology 1991;74(3):455–458.",
+    "hannallah_propofol_1991": "Hannallah RS, Baker SB, Casey W, McGill WA, Broadman LM, Norden JM. Propofol: effective dose and induction characteristics in unpremedicated children. Anesthesiology 1991;74(2):217–219 (90 children aged 3–12 y: 'A dose of 2.5-3.0 mg.kg-1 is recommended to ensure a smooth transition to an inhalational maintenance technique'). PMID 1990895.",
     "van_dijk_propofol_2023": "van Dijk H, Hendriks MP, van Eck-Smaling MM, van Wolfswinkel L, van Loon K. Age-stratified propofol dosage for pediatric procedural sedation and analgesia. Anesth Analg 2023;136(3):551–558.",
     "baldwa_in_midazolam_2012": "Baldwa NM, Padvi AV, Dave NM, Garasia MB. Atomised intranasal midazolam spray as premedication in pediatric patients: comparison between two doses of 0.2 and 0.3 mg/kg. J Anesth 2012;26(3):346–350.",
-    "kim_propofol_sevo_2011": "Kim SH, Hong JY, Suk EH, Jeong SM, Park PH. Optimum bolus dose of propofol for tracheal intubation during sevoflurane induction without neuromuscular blockade in children. Anaesth Intensive Care 2011;39(5):899–903.",
     "paracetamol_iv_spc": "B. Braun Melsungen AG. Paracetamol 10 mg/ml solution for infusion, Summary of Product Characteristics (PL 03551/0128), section 4.2 dosing table ('≤ 10 kg: 7.5 mg/kg, maximum daily dose 30 mg/kg'; '> 10 kg to ≤ 33 kg: 15 mg/kg, 60 mg/kg not exceeding 2 g'; '> 33 kg to ≤ 50 kg: 15 mg/kg, 60 mg/kg not exceeding 3 g'; '> 50 kg: 1 g, 4 g' (3 g with additional risk factors for hepatotoxicity); 'The minimum interval between each administration must be at least 4 hours'; 'No more than 4 doses to be given in 24 hours'; 'The 10 ml ampoule is restricted to term newborn infants, infants and toddlers weighing up to 10 kg'; 'Preterm newborn infants: No safety and efficacy data are available for premature newborn infants'). electronic Medicines Compendium; text revised 18 April 2025. medicines.org.uk/emc/product/15148/smpc",
     "meakin_sux_1989": "Meakin G, McKiernan EP, Morris P, Baker RD. Dose-response curves for suxamethonium in neonates, infants and children. Br J Anaesth 1989;62(6):655–658. PMID 2751920 ('we recommend an intubating dose of 3 mg kg-1 for neonates and infants and 2 mg kg-1 for children. These doses are 50-100% greater than those previously recommended for paediatric patients'; ED90 517 and 608 vs 352 µg/kg).",
     "cravero_spa_opioids_2019": "Cravero JP, Agarwal R, Berde C, et al. The Society for Pediatric Anesthesia recommendations for the use of opioids in children during the perioperative period. Paediatr Anaesth 2019;29(6):547–571.",
@@ -91,8 +91,14 @@
     "thiopental_smpc": "Mercury Pharmaceuticals (ADVANZ). Thiopental powder for solution for injection · Summary of Product Characteristics (paediatric induction: newborns 3–4, infants 5–8, children 5–6 mg/kg). electronic medicines compendium, medicines.org.uk/emc/product/665 (current edition).",
     "tramadol_kalceks_smpc": "AS Kalceks. Tramadol 50 mg/ml solution for injection/infusion · Summary of Product Characteristics (children ≥1 y: 1–2 mg/kg/dose; daily max 8 mg/kg or 400 mg). electronic medicines compendium, medicines.org.uk/emc/product/13177 (current edition).",
     "kinderformularium_online": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium (Dutch national paediatric formulary). kinderformularium.nl (current edition).",
-    "levobupivacaine_smpc": "Altan. Levobupivacaine 2.5 mg/ml · Summary of Product Characteristics (children: max 1.25 mg/kg per side, ilioinguinal/iliohypogastric; no data <6 months). electronic medicines compendium, medicines.org.uk/emc/product/13642 (current edition).",
     "glyco_neostigmine_smpc": "Martindale Pharma. Glycopyrronium Bromide 0.5 mg / Neostigmine Metilsulfate 2.5 mg per ml solution for injection · Summary of Product Characteristics (paediatric 0.02 mL/kg IV; total dose not to exceed 2 mL). electronic medicines compendium, medicines.org.uk/emc/product/3390 (current edition).",
+    "flumazenil_smpc": "hameln pharma ltd. Flumazenil 100 micrograms/ml solution for injection/infusion · Summary of Product Characteristics (children above 1 year, reversal of conscious sedation: 10 micrograms/kg, up to 200 micrograms, IV over 15 seconds; further 10 micrograms/kg, up to 200 micrograms, repeated at 60-second intervals, a maximum of 4 times; maximum total dose 50 micrograms/kg or 1000 micrograms, whichever is lower). electronic medicines compendium, medicines.org.uk/emc/product/6300 (revised 2 September 2022).",
+    "naloxone_smpc": "hameln pharma ltd. Naloxone 400 micrograms/ml solution for injection/infusion · Summary of Product Characteristics (children: initially 0.01–0.02 mg/kg IV at intervals of 2–3 minutes; suspected acute opioid overdose: usual starting dose 0.01 mg/kg IV, increased in the next injection to 0.1 mg/kg if the clinical response is not satisfactory; IM, initial dose 0.01 mg/kg, only if IV administration is not possible). electronic medicines compendium, medicines.org.uk/emc/product/6344 (revised 13 February 2026).",
+    "kinderformularium_naloxone": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: naloxon (opiaat overdosering, vermoed of bekend, zoals bij anesthesie of postoperatieve pijnstilling, IV, 1 month–18 years: '10 microg./kg/dosis, bolus. Max: 400 microg./dosis' — 10 µg/kg per dose, maximum 400 µg; the maximum is the adult dose, added 18 January 2018). kinderformularium.nl/geneesmiddel/389/naloxon (accessed 5 December 2026).",
+    "kinderformularium_bupivacaine": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: bupivacaine ((Perifere) zenuw blokkade, perineuraal, 1 month–18 years: 'Max 2,5 mg/kg/dosis Zo nodig herhalen' — maximum 2.5 mg/kg per dose, repeat if needed; no neonatal perineural advice; peripheral nerve block indication added 20 February 2024). kinderformularium.nl/geneesmiddel/131/bupivacaine (accessed 5 December 2026).",
+    "kinderformularium_lidocaine": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: lidocaine (Perifere zenuw blokkade, perineuraal, single dose, 1 month–1 year: 'Zonder adrenaline: Max. 3 mg/kg/dosis, eenmalig' — without adrenaline maximum 3 mg/kg per dose; 1–18 years: 'Zonder adrenaline: Max. 5 mg/kg/dosis, eenmalig, max 400 mg'; with adrenaline maximum 5 and 7 mg/kg respectively; no neonatal perineural advice; regional anesthesia advice added 29 August 2024). kinderformularium.nl/geneesmiddel/212/lidocaine (accessed 5 December 2026).",
+    "kinderformularium_ropivacaine": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: ropivacaine ((Perifere) zenuw blokkade, perineuraal, 1 month–18 years: 'Max. 2,5 mg/kg/dosis Zo nodig herhalen' — maximum 2.5 mg/kg per dose, repeat if needed; no neonatal perineural advice; extrapolated from (levo)bupivacaine data, editorial board 18 December 2023; revised 25 April 2024). kinderformularium.nl/geneesmiddel/134/ropivacaine (accessed 5 December 2026).",
+    "kinderformularium_levobupivacaine": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: levobupivacaine ((Perifere) zenuw blokkade, perineuraal, 1 month–18 years: 'Max 2,5 mg/kg/dosis Zo nodig herhalen' — maximum 2.5 mg/kg per dose, repeat if needed; no neonatal perineural advice; off-label (the SmPC limits children 6 months–12 years to 1.25 mg/kg per side, ilioinguinal/iliohypogastric block); the bupivacaine assessment applied to levobupivacaine 4 July 2024). kinderformularium.nl/geneesmiddel/1765/levobupivacaine (accessed 5 December 2026).",
     "gross_mabl_1983": "Gross JB. Estimating allowable blood loss: corrected for dilution. Anesthesiology. 1983;58(3):277–280.",
     "spa_abl_2023": "Breglio AM, Eck JB. Allowable Blood Loss (Question of the Week #176). Society for Pediatric Anesthesia, 2023. pedsanesthesia.org.",
     "nemeth_guedel_2023": "Nemeth M, et al. Resuscitation. 2023;184:109702 (GUEDEL-I: oropharyngeal airway sizing by facial landmarks; PMID 36702339).",
@@ -163,7 +169,7 @@
   "sections": [
     {
       "id": "pals",
-      "title": "Paediatric ALS",
+      "title": "Pediatric ALS",
       "emergency": true,
       "items": [
         {
@@ -203,7 +209,7 @@
           "drug": "C:V ratio",
           "type": "fixed",
           "value": "15:2",
-          "note": "30:2 if not paediatric-BLS trained",
+          "note": "30:2 if not pediatric-BLS trained",
           "references": [
             "erc_pls_2025"
           ]
@@ -231,19 +237,6 @@
             "erc_pls_2025",
             "ilcor_defib_2025"
           ]
-        },
-        {
-          "name": "Cardioversion (synchronised)",
-          "id": "cardioversion-synchronised",
-          "drug": "Cardioversion",
-          "qualifier": "synchronised",
-          "type": "linear",
-          "factor": 1,
-          "unit": "J",
-          "references": [
-            "erc_pls_2025"
-          ],
-          "formula_note": "double per attempt to max 4 J/kg"
         },
         {
           "name": "Adrenaline",
@@ -318,10 +311,10 @@
           "max": 0.5
         },
         {
-          "name": "Adrenaline (bradycardia)",
+          "name": "Adrenaline (unstable bradycardia)",
           "id": "adrenaline-bradycardia",
           "drug": "Adrenaline",
-          "qualifier": "bradycardia",
+          "qualifier": "unstable bradycardia",
           "type": "linear_range",
           "low": 1,
           "high": 2,
@@ -331,6 +324,33 @@
           "references": [
             "erc_pls_2025",
             "rcuk_paeds_algorithms_2026"
+          ]
+        },
+        {
+          "name": "Cardioversion (synchronized)",
+          "id": "cardioversion-synchronised",
+          "drug": "Cardioversion",
+          "qualifier": "synchronized",
+          "type": "steps",
+          "steps": [
+            {
+              "label": "1st",
+              "factor": 1
+            },
+            {
+              "label": "2nd",
+              "factor": 2,
+              "max": 200
+            },
+            {
+              "label": "3rd on",
+              "factor": 4,
+              "max": 200
+            }
+          ],
+          "unit": "J",
+          "references": [
+            "erc_pls_2025"
           ]
         },
         {
@@ -358,9 +378,9 @@
           ]
         },
         {
-          "name": "Magnesium sulphate",
+          "name": "Magnesium sulfate",
           "id": "magnesium-sulphate-torsades",
-          "drug": "Magnesium sulphate",
+          "drug": "Magnesium sulfate",
           "type": "linear_max",
           "factor": 50,
           "max": 2,
@@ -375,7 +395,7 @@
     },
     {
       "id": "vital_signs",
-      "title": "Vital Signs",
+      "title": "Vital signs",
       "items": [
         {
           "name": "Heart rate",
@@ -505,9 +525,9 @@
           ]
         },
         {
-          "name": "iGel LMA",
+          "name": "i-gel LMA",
           "id": "igel-lma",
-          "drug": "iGel LMA",
+          "drug": "i-gel LMA",
           "type": "computed",
           "computer": "lma",
           "references": [
@@ -703,7 +723,7 @@
           "drug": "Oral / nasal airway sizing",
           "type": "fixed",
           "value": "by landmark",
-          "note": "Guedel: incisors → jaw angle · nasal: nostril → tragus −1 cm",
+          "formula_note": "oral: incisors → jaw angle · nasal: nostril → tragus −1 cm",
           "references": [
             "erc_epals_2021",
             "nemeth_guedel_2023",
@@ -847,7 +867,7 @@
           "type": "linear_age",
           "brackets": [
             {
-              "max_months": 1,
+              "max_months": 0,
               "low": 1,
               "high": 3
             },
@@ -868,19 +888,18 @@
             },
             {
               "max_years": 999,
-              "low": 2,
+              "low": 2.5,
               "high": 2.5
             }
           ],
           "unit": "mg",
           "route": "IV",
           "syringe_class": "induction",
-          "note": "≈ halve after sevoflurane induction",
           "references": [
             "aun_propofol_1992",
             "westrin_propofol_1991",
+            "hannallah_propofol_1991",
             "van_dijk_propofol_2023",
-            "kim_propofol_sevo_2011",
             "kinderformularium_propofol",
             "propofol_smpc_aspen"
           ]
@@ -979,11 +998,6 @@
           "type": "linear_age",
           "brackets": [
             {
-              "max_months": 6,
-              "low": 0.05,
-              "high": 0.1
-            },
-            {
               "max_years": 5,
               "low": 0.05,
               "high": 0.1
@@ -1005,7 +1019,7 @@
           ]
         },
         {
-          "name": "Midazolam (oral premed)",
+          "name": "Midazolam (PO premed)",
           "id": "midazolam-oral-premed",
           "drug": "Midazolam",
           "qualifier": "premed",
@@ -1252,7 +1266,6 @@
           "max_unit": "g",
           "unit": "mg",
           "route": "IV",
-          "formula_note": "q6h (min 4 h) · max 4 doses/24 h",
           "note_by_age": [
             {
               "max_months": 0,
@@ -1262,22 +1275,7 @@
               "max_years": 999
             }
           ],
-          "note_by_weight": [
-            {
-              "max_kg": 10,
-              "formula_note": "q6h (min 4 h) · max 4 doses/24 h · max 30 mg/kg/24 h"
-            },
-            {
-              "max_kg": 50,
-              "formula_note": "q6h (min 4 h) · max 4 doses/24 h · max 60 mg/kg/24 h"
-            },
-            {
-              "max_kg": 999,
-              "formula_note": "q6h (min 4 h) · max 4 doses/24 h · max 4 g/24 h"
-            }
-          ],
           "references": [
-            "anderson_paracetamol_2008",
             "bnfc_online",
             "paracetamol_iv_spc"
           ]
@@ -1300,7 +1298,7 @@
           "high": 16
         },
         {
-          "name": "Ibuprofen (oral)",
+          "name": "Ibuprofen (PO)",
           "id": "ibuprofen-oral",
           "drug": "Ibuprofen",
           "type": "linear_range",
@@ -1355,7 +1353,6 @@
           "route": "IV",
           "syringe_class": "opioid",
           "references": [
-            "bouwmeester_morphine_2004",
             "bnfc_online"
           ]
         },
@@ -1398,7 +1395,7 @@
     },
     {
       "id": "emergency",
-      "title": "Emergency Drugs",
+      "title": "Emergency drugs",
       "items": [
         {
           "name": "Adrenaline (IM)",
@@ -1416,15 +1413,15 @@
             },
             {
               "max_years": 5,
-              "formula_note": "repeat q5 min as needed · auto-injector 0.15 mg"
+              "formula_note": "repeat q5 min as needed · by age 0.15 mg"
             },
             {
               "max_years": 12,
-              "formula_note": "repeat q5 min as needed · auto-injector 0.3 mg"
+              "formula_note": "repeat q5 min as needed · by age 0.3 mg"
             },
             {
               "max_years": 999,
-              "formula_note": "repeat q5 min as needed · auto-injector 0.5 mg"
+              "formula_note": "repeat q5 min as needed · by age 0.5 mg"
             }
           ],
           "syringe_class": "vasopressor",
@@ -1438,15 +1435,17 @@
           "name": "Adrenaline (IV)",
           "id": "adrenaline-anaphylaxis-iv",
           "drug": "Adrenaline",
-          "type": "linear",
+          "type": "linear_max",
           "factor": 1,
+          "max": 50,
           "unit": "µg",
           "route": "IV",
           "formula_note": "titrate to response",
           "syringe_class": "vasopressor",
           "group": "Anaphylaxis",
           "references": [
-            "erc_pls_2025"
+            "rcuk_periop_anaphylaxis_2024",
+            "aoa_qrh_anaphylaxis_2023"
           ]
         },
         {
@@ -1536,22 +1535,6 @@
           ]
         },
         {
-          "name": "Salbutamol (IV)",
-          "id": "salbutamol-iv-severe-asthma",
-          "drug": "Salbutamol",
-          "type": "linear_max",
-          "factor": 0.015,
-          "max": 0.25,
-          "unit": "mg",
-          "group": "Respiratory",
-          "route": "IV",
-          "formula_note": "over 10 min · infusion 1–2 µg/kg/min (>2: ICU) · monitor K+",
-          "references": [
-            "sign_158_asthma",
-            "rcuk_pls_2025"
-          ]
-        },
-        {
           "name": "Ipratropium (nebulized)",
           "id": "ipratropium-nebulized",
           "drug": "Ipratropium",
@@ -1569,13 +1552,30 @@
           ],
           "route": "Nebulized",
           "references": [
+            "sign_158_asthma",
+            "erc_pls_2025",
             "bnfc_online"
           ]
         },
         {
-          "name": "Magnesium sulphate (asthma)",
+          "name": "Hydrocortisone (asthma)",
+          "id": "hydrocortisone-iv-asthma",
+          "drug": "Hydrocortisone",
+          "qualifier": "asthma",
+          "type": "linear",
+          "factor": 4,
+          "unit": "mg",
+          "group": "Respiratory",
+          "route": "IV",
+          "formula_note": "q4h",
+          "references": [
+            "sign_158_asthma"
+          ]
+        },
+        {
+          "name": "Magnesium sulfate (asthma)",
           "id": "magnesium-sulphate",
-          "drug": "Magnesium sulphate",
+          "drug": "Magnesium sulfate",
           "type": "linear_max",
           "max": 2,
           "max_unit": "g",
@@ -1592,18 +1592,22 @@
           "qualifier": "asthma"
         },
         {
-          "name": "Hydrocortisone (asthma)",
-          "id": "hydrocortisone-iv-asthma",
-          "drug": "Hydrocortisone",
-          "qualifier": "asthma",
-          "type": "linear",
-          "factor": 4,
+          "name": "Salbutamol (IV)",
+          "id": "salbutamol-iv-severe-asthma",
+          "drug": "Salbutamol",
+          "type": "linear_max",
+          "factor": 0.015,
+          "max": 0.25,
           "unit": "mg",
           "group": "Respiratory",
           "route": "IV",
-          "formula_note": "q4h",
+          "formula_note": "over 10 min · infusion 1–2 µg/kg/min (>2: ICU) · monitor K+",
           "references": [
-            "sign_158_asthma"
+            "sign_158_asthma",
+            "erc_pls_2025",
+            "rcuk_pls_2025",
+            "nectar_asthma_2023",
+            "nhs_ggc_iv_wheeze_2025"
           ]
         },
         {
@@ -1624,10 +1628,10 @@
           ]
         },
         {
-          "name": "Dexamethasone (airway oedema)",
+          "name": "Dexamethasone (airway edema)",
           "id": "dexamethasone-anti-inflammatory",
           "drug": "Dexamethasone",
-          "qualifier": "airway oedema",
+          "qualifier": "airway edema",
           "type": "linear_max",
           "factor": 0.5,
           "max": 8,
@@ -1810,53 +1814,10 @@
           ]
         },
         {
-          "name": "Calcium gluconate 10%",
-          "id": "calcium-gluconate-10",
-          "drug": "Calcium gluconate 10%",
-          "type": "linear_max",
-          "factor": 0.5,
-          "max": 20,
-          "unit": "mL",
-          "route": "IV/IO",
-          "note": "not routine in arrest",
-          "formula_note": "slow IV",
-          "group": "Metabolic",
-          "references": [
-            "erc_pls_2025",
-            "apls_7e_2023"
-          ]
-        },
-        {
-          "name": "Sodium bicarbonate 8.4%",
-          "id": "sodium-bicarbonate-8-4",
-          "drug": "Sodium bicarbonate 8.4%",
-          "type": "linear",
-          "factor": 1,
-          "unit": "mmol",
-          "route": "IV/IO",
-          "note": "not routine in arrest",
-          "formula_note": "= 1 mL/kg",
-          "note_by_age": [
-            {
-              "max_months": 0,
-              "formula_note": "= 1 mL/kg · dilute 1:1 with glucose 5%"
-            },
-            {
-              "max_years": 999
-            }
-          ],
-          "group": "Metabolic",
-          "references": [
-            "erc_pls_2025",
-            "apls_7e_2023",
-            "sodium_bicarbonate_smpc"
-          ]
-        },
-        {
-          "name": "Salbutamol (nebulized, hyperkalaemia)",
+          "name": "Salbutamol (nebulized, hyperkalemia)",
           "id": "salbutamol-nebulized-hyperkalaemia",
           "drug": "Salbutamol",
-          "qualifier": "hyperkalaemia",
+          "qualifier": "hyperkalemia",
           "type": "fixed_weight",
           "brackets": [
             {
@@ -1877,7 +1838,48 @@
           ]
         },
         {
-          "name": "Midazolam (IV)",
+          "name": "Calcium gluconate 10%",
+          "id": "calcium-gluconate-10",
+          "drug": "Calcium gluconate 10%",
+          "type": "linear_max",
+          "factor": 0.5,
+          "max": 20,
+          "unit": "mL",
+          "route": "IV/IO",
+          "formula_note": "slow IV",
+          "group": "Metabolic",
+          "references": [
+            "erc_pls_2025",
+            "apls_7e_2023"
+          ]
+        },
+        {
+          "name": "Sodium bicarbonate 8.4%",
+          "id": "sodium-bicarbonate-8-4",
+          "drug": "Sodium bicarbonate 8.4%",
+          "type": "linear",
+          "factor": 1,
+          "unit": "mL",
+          "route": "IV/IO",
+          "formula_note": "= 1 mmol/kg",
+          "note_by_age": [
+            {
+              "max_months": 0,
+              "formula_note": "= 1 mmol/kg · dilute 1:1 with glucose 5%"
+            },
+            {
+              "max_years": 999
+            }
+          ],
+          "group": "Metabolic",
+          "references": [
+            "erc_pls_2025",
+            "apls_7e_2023",
+            "sodium_bicarbonate_smpc"
+          ]
+        },
+        {
+          "name": "Midazolam (IV/IO)",
           "id": "midazolam-iv-status-epilepticus",
           "drug": "Midazolam",
           "type": "linear_max",
@@ -2001,16 +2003,25 @@
           "name": "Dantrolene",
           "id": "dantrolene",
           "drug": "Dantrolene",
-          "type": "linear",
-          "factor": 2.5,
+          "type": "steps",
+          "steps": [
+            {
+              "label": "initial",
+              "factor": 2.5
+            },
+            {
+              "label": "repeat q5 min",
+              "factor": 1
+            }
+          ],
           "unit": "mg",
           "route": "IV",
           "note": "dissolve vials immediately · sterile water, volume per label · repeat until controlled",
-          "formula_note": "repeat 1 mg/kg q5 min · may exceed 10 mg/kg",
+          "formula_note": "max 10 mg/kg (may be exceeded)",
           "group": "Malignant hyperthermia",
           "references": [
             "aoa_mh_2021",
-            "emhg_mh_2010"
+            "emhg_mh_2024"
           ]
         },
         {
@@ -2054,13 +2065,13 @@
     },
     {
       "id": "fluids",
-      "title": "Fluids and Blood",
+      "title": "Fluids and blood",
       "items": [
         {
           "name": "Fluid bolus",
           "id": "fluid-bolus",
           "drug": "Fluid bolus",
-          "type": "linear_max",
+          "type": "linear",
           "factor": 10,
           "unit": "mL",
           "route": "IV",
@@ -2068,8 +2079,7 @@
             "erc_pls_2025",
             "rcuk_paeds_algorithms_2026"
           ],
-          "note": "balanced crystalloid · cardiogenic shock: 5 mL/kg",
-          "max": 500
+          "note": "balanced crystalloid · cardiogenic shock: 5 mL/kg"
         },
         {
           "name": "Maintenance",
@@ -2155,37 +2165,22 @@
     },
     {
       "id": "antidotes",
-      "title": "Reversal Agents",
+      "title": "Reversal agents",
       "items": [
         {
-          "name": "Naloxone (titrated)",
+          "name": "Naloxone",
           "id": "naloxone-titrated",
           "drug": "Naloxone",
-          "qualifier": "titrated",
-          "type": "linear",
+          "type": "linear_max",
           "factor": 0.01,
+          "max": 0.4,
           "unit": "mg",
           "route": "IV",
           "formula_note": "repeat q2–3 min",
           "syringe_class": "opioid_antagonist",
           "references": [
-            "bnfc_online",
-            "erc_pls_2025"
-          ]
-        },
-        {
-          "name": "Naloxone (overdose)",
-          "id": "naloxone-overdose",
-          "drug": "Naloxone",
-          "qualifier": "overdose",
-          "type": "linear_max",
-          "factor": 0.1,
-          "max": 2,
-          "unit": "mg",
-          "route": "IV/IO/IM",
-          "syringe_class": "opioid_antagonist",
-          "references": [
-            "erc_pls_2025",
+            "naloxone_smpc",
+            "kinderformularium_naloxone",
             "bnfc_online"
           ]
         },
@@ -2201,6 +2196,7 @@
           "formula_note": "repeat ≤4× · total max 0.05 mg/kg (up to 1 mg)",
           "syringe_class": "benzodiazepine_antagonist",
           "references": [
+            "flumazenil_smpc",
             "bnfc_online"
           ]
         },
@@ -2280,6 +2276,7 @@
           "max": 2,
           "unit": "mL",
           "route": "IV",
+          "note": "1 mL: 2.5 mg neostigmine + 0.5 mg glycopyrronium",
           "syringe_class": "nmb_antagonist",
           "references": [
             "glyco_neostigmine_smpc"
@@ -2289,7 +2286,7 @@
     },
     {
       "id": "regional",
-      "title": "Regional Anaesthesia",
+      "title": "Regional anesthesia",
       "items": [
         {
           "name": "Lidocaine (perineural)",
@@ -2298,14 +2295,15 @@
           "type": "linear_age",
           "brackets": [
             {
-              "max_months": 5,
-              "low": 3.5,
-              "high": 3.5
+              "max_months": 11,
+              "low": 3,
+              "high": 3
             },
             {
               "max_years": 999,
               "low": 5,
-              "high": 5
+              "high": 5,
+              "max": 400
             }
           ],
           "unit": "mg",
@@ -2313,8 +2311,8 @@
           "syringe_class": "local_anaesthetic",
           "value_prefix": "maximum",
           "references": [
-            "cote_anesthesia_2019",
-            "bnfc_online"
+            "apagbi_pain_2012",
+            "kinderformularium_lidocaine"
           ],
           "note": "plain solution · no adrenaline"
         },
@@ -2325,13 +2323,13 @@
           "type": "linear_age",
           "brackets": [
             {
-              "max_months": 5,
-              "low": 1.5,
+              "max_months": 0,
+              "low": 2,
               "high": 2
             },
             {
               "max_years": 999,
-              "low": 2,
+              "low": 2.5,
               "high": 2.5
             }
           ],
@@ -2341,7 +2339,8 @@
           "syringe_class": "local_anaesthetic",
           "value_prefix": "maximum",
           "references": [
-            "neal_last_2018",
+            "apagbi_pain_2012",
+            "kinderformularium_bupivacaine",
             "suresh_esra_asra_2018"
           ]
         },
@@ -2352,14 +2351,14 @@
           "type": "linear_age",
           "brackets": [
             {
-              "max_months": 5,
+              "max_months": 0,
               "low": 2,
               "high": 2
             },
             {
               "max_years": 999,
-              "low": 3,
-              "high": 3
+              "low": 2.5,
+              "high": 2.5
             }
           ],
           "unit": "mg",
@@ -2368,9 +2367,35 @@
           "syringe_class": "local_anaesthetic",
           "value_prefix": "maximum",
           "references": [
-            "lonnqvist_ropi_2000",
-            "bosenberg_ropi_2001",
+            "apagbi_pain_2012",
+            "kinderformularium_ropivacaine",
             "suresh_esra_asra_2018"
+          ]
+        },
+        {
+          "name": "Levobupivacaine (perineural)",
+          "id": "levobupivacaine-max",
+          "drug": "Levobupivacaine",
+          "type": "linear_age",
+          "brackets": [
+            {
+              "max_months": 0,
+              "low": 2,
+              "high": 2
+            },
+            {
+              "max_years": 999,
+              "low": 2.5,
+              "high": 2.5
+            }
+          ],
+          "unit": "mg",
+          "route": "Perineural",
+          "syringe_class": "local_anaesthetic",
+          "value_prefix": "maximum",
+          "references": [
+            "apagbi_pain_2012",
+            "kinderformularium_levobupivacaine"
           ]
         },
         {
@@ -2403,23 +2428,6 @@
             "asra_last_checklist_2020"
           ],
           "qualifier": "infusion"
-        },
-        {
-          "name": "Levobupivacaine",
-          "id": "levobupivacaine-max",
-          "drug": "Levobupivacaine",
-          "type": "linear_max",
-          "factor": 1.25,
-          "max": 150,
-          "unit": "mg",
-          "route": "Perineural",
-          "syringe_class": "local_anaesthetic",
-          "value_prefix": "maximum",
-          "contraindicated_below_months": 6,
-          "references": [
-            "levobupivacaine_smpc"
-          ],
-          "note": "per side"
         }
       ]
     }
@@ -2761,6 +2769,7 @@
     "diastolic-bp": "v0.0.80: replaced by 'mean-arterial-pressure' — ERC PLS 2025 Table 2 tabulates MAP, not diastolic",
     "rocuronium-laryngospasm": "v0.0.88: removed (clinician review); rocuronium stays under Induction",
     "insulin-glucose-hyperkalaemia": "v0.0.92: removed (clinician review, 29 Nov 2026)",
-    "diclofenac-po-pr": "v0.0.96: removed (clinician review, 2 Dec 2026: the oral/rectal row's low end was the IV dose)"
+    "diclofenac-po-pr": "v0.0.96: removed (clinician review, 2 Dec 2026: the oral/rectal row's low end was the IV dose)",
+    "naloxone-overdose": "v0.0.99: removed (clinician review, 5 Dec 2026: 'Remove naloxone overdose'); the single 'Naloxone' row (id naloxone-titrated) remains"
   }
 }

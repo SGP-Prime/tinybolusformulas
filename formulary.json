@@ -1,7 +1,7 @@
 {
-  "$schema_comment": "TinyBolus formulary. Edit values here to correct doses/ranges; the app picks up changes on next launch (via remote fetch). Item types: 'linear' (factor * weight), 'linear_range' (low..high * weight), 'linear_max' (factor * weight, capped at max), 'fixed' (string value, no calc), 'computed' (dispatches to a named calculator in lib/calculators/). All weights in kg. Units: mg, µg (microgram), mL, mL/h, J, cm. SCHEMA V2 (v0.0.69): every item carries 'id' (stable slug — IMMUTABLE, never renamed, never reused; survives section moves and display renames; the app keys user visibility prefs on it), 'drug' (display line one) and optional 'qualifier' (display line two, NEVER contains the route — the 'route' field is the only route surface). 'name' is the frozen v1 legacy display string old binaries read; for new rows author name as \"Drug (qualifier)\" per existing convention — on-device validate() rejects structural contradictions (missing/duplicate/malformed ids, mixed id-less payloads, wrong drug prefix, fabricated qualifiers, route tokens inside qualifier), and the app repo's test suite additionally enforces EXACT drug/qualifier derivation from name+route for this bundled file. Deleting a row moves its id into $retired_ids forever. 'group' (optional, v0.0.82): short sub-heading label; rows sharing a group must be adjacent, and the app prints the label once above the first visible row of the group. Presentational only. 'syringe_class' (optional, v0.0.83): ISO 26825 syringe-label color class of the DRUG (never the indication) — one of induction, benzodiazepine, benzodiazepine_antagonist, opioid, opioid_antagonist, neuromuscular_blocker, nmb_antagonist, anticholinergic, vasopressor, hypotensive, local_anaesthetic, antiemetic; omitted when the standard has no class for the drug. Presentational only: the app draws a small dot in the class color beside the drug name (antagonist classes striped). 'formula_note' (optional, v0.0.87): formula-layer note — derivations, concentrations/preparations, administration speed, intervals, repeats, escalation arithmetic, follow-on regimens, monitoring — rendered under the formula line ONLY while 'Show formulas' is on; 'note' keeps only what makes the number safe (a condition changing the number, a safety qualifier, the concentration behind a volume/rate value; v0.0.92: also the shock timing of an arrest antiarrhythmic; v0.0.98: and lidocaine's place as the alternative to amiodarone, by ruling — administration speeds, the four push-hazard ones included, live in formula_note since v0.0.92). Both ≤90 characters. 'note_by_age' (optional, v0.0.87): age brackets (max_months / max_years, first match wins, terminal max_years 999) carrying only 'note' and/or 'formula_note'; the matched bracket's non-null fields replace the item-level ones for that patient (empty string clears), so an age-clause note prints only the clause for the age at hand. v0.0.88: the former Respiratory section lives on as the 'Respiratory' group inside Emergency Drugs (item ids unchanged; the section id 'respiratory' is gone — the app pins the pre-v2 'respiratory:' keys of the moved rows to their ids, and folds a hidden 'respiratory' section preference into per-row hides). v0.0.89: 'note_by_weight' — the weight-scoped twin of note_by_age (brackets by 'max_kg', first bracket whose max_kg ≥ the patient's weight wins, terminal max_kg 999). (v0.0.89–v0.0.91 the defibrillation row used it to print its 'max 120–200 J' clause only above 30 kg; since v0.0.92 that ceiling is a data cap — 'max': 200 on a linear_max row — and the bracket scopes the formula-layer explanation instead.) The Emergency Drugs group 'Status epilepticus' is labelled 'Seizures' (item ids unchanged). v0.0.90: inside 'note' and 'formula_note' the ONLY clause separator is ' · ' (the app breaks a line that would wrap at those separators, so a separator is a layout promise, not punctuation); no dashes or semicolons between clauses.",
-  "version": "0.0.99",
-  "updated": "2026-12-05",
+  "$schema_comment": "TinyBolus formulary. Edit values here to correct doses/ranges; the app picks up changes on next launch (via remote fetch). Item types: 'linear' (factor * weight), 'linear_range' (low..high * weight), 'linear_max' (factor * weight, capped at max), 'fixed' (string value, no calc), 'computed' (dispatches to a named calculator in lib/calculators/). All weights in kg. Units: mg, µg (microgram), mL, mL/h, J, cm. SCHEMA V2 (v0.0.69): every item carries 'id' (stable slug — IMMUTABLE, never renamed, never reused; survives section moves and display renames; the app keys user visibility prefs on it), 'drug' (display line one) and optional 'qualifier' (display line two, NEVER contains the route — the 'route' field is the only route surface). 'name' is the frozen v1 legacy display string old binaries read; for new rows author name as \"Drug (qualifier)\" per existing convention — on-device validate() rejects structural contradictions (missing/duplicate/malformed ids, mixed id-less payloads, wrong drug prefix, fabricated qualifiers, route tokens inside qualifier), and the app repo's test suite additionally enforces EXACT drug/qualifier derivation from name+route for this bundled file. Deleting a row moves its id into $retired_ids forever. 'group' (optional, v0.0.82): short sub-heading label; rows sharing a group must be adjacent, and the app prints the label once above the first visible row of the group. Presentational only. 'syringe_class' (optional, v0.0.83): ISO 26825 syringe-label color class of the DRUG (never the indication) — one of induction, benzodiazepine, benzodiazepine_antagonist, opioid, opioid_antagonist, neuromuscular_blocker, nmb_antagonist, anticholinergic, vasopressor, hypotensive, local_anaesthetic, antiemetic; omitted when the standard has no class for the drug. Presentational only: the app draws a small dot in the class color beside the drug name (antagonist classes striped). 'formula_note' (optional, v0.0.87): formula-layer note — derivations, concentrations/preparations, administration speed, intervals, repeats, escalation arithmetic, follow-on regimens, monitoring — rendered under the formula line ONLY while 'Show formulas' is on; 'note' keeps only what makes the number safe (a condition changing the number, a safety qualifier, the concentration behind a volume/rate value; v0.0.92: also the shock timing of an arrest antiarrhythmic; v0.0.98: and lidocaine's place as the alternative to amiodarone, by ruling — administration speeds, the four push-hazard ones included, live in formula_note since v0.0.92). Both ≤90 characters. 'note_by_age' (optional, v0.0.87): age brackets (max_months / max_years, first match wins, terminal max_years 999) carrying only 'note' and/or 'formula_note'; the matched bracket's non-null fields replace the item-level ones for that patient (empty string clears), so an age-clause note prints only the clause for the age at hand. v0.0.88: the former Respiratory section lives on as the 'Respiratory' group inside Emergency Drugs (item ids unchanged; the section id 'respiratory' is gone — the app pins the pre-v2 'respiratory:' keys of the moved rows to their ids, and folds a hidden 'respiratory' section preference into per-row hides). v0.0.89: 'note_by_weight' — the weight-scoped twin of note_by_age (brackets by 'max_kg', first bracket whose max_kg ≥ the patient's weight wins, terminal max_kg 999). (v0.0.89–v0.0.91 the defibrillation row used it to print its 'max 120–200 J' clause only above 30 kg; since v0.0.92 that ceiling is a data cap — 'max': 200 on a linear_max row — and the bracket scopes the formula-layer explanation instead.) The Emergency Drugs group 'Status epilepticus' is labelled 'Seizures' (item ids unchanged). v0.0.90: inside 'note' and 'formula_note' the ONLY clause separator is ' · ' (the app breaks a line that would wrap at those separators, so a separator is a layout promise, not punctuation); no dashes or semicolons between clauses. v0.0.100: a 'linear_age' or 'linear_weight' bracket may carry a fixed 'value' (a string in the row's unit, e.g. '6–7 mg', '1000 mg') that replaces the per-kg figures for that band (no formula line). Such a bracket still carries 'low'/'high' (and a cap): app versions up to v0.0.99 ignore 'value' and show that per-kg fallback, which must never exceed the fixed value. v0.0.100: a 'linear_weight' bracket may carry 'by_age', a list of age sub-brackets (same shape as 'brackets' of a 'linear_age' row); the first that fits the patient's age replaces the band's dose. The band's own 'low'/'high' stay as the figure app versions up to v0.0.99 show, and must be the lowest of the sub-bracket doses.",
+  "version": "0.0.100",
+  "updated": "2026-12-07",
   "source": "TinyBolus_Formularium_v1.md",
   "remote_config": {
     "enabled": true,
@@ -25,7 +25,7 @@
     "aha_pals_2025": "Lasa JJ, Dhillon GS, Duff JP, et al. Part 8: Pediatric Advanced Life Support: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025;152(16_suppl_2):S479–S537.",
     "ilcor_defib_2025": "Acworth J, Del Castillo J, Tiwari LK, et al. Energy doses for paediatric defibrillation in cardiac arrest: systematic review and meta-analysis. Resuscitation Plus 2025;24:100991.",
     "barrington_atropine_2011": "Barrington KJ. The myth of a minimum dose for atropine. Pediatrics 2011;127(4):783–784.",
-    "bnfc_online": "Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.",
+    "bnfc_online": "Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).",
     "szostek_ephedrine_2023": "Szostek AS, Saunier C, Elsensohn MH, Boucher P, Merquiol F, Gerst A, et al. Effective dose of ephedrine for treatment of hypotension after induction of general anaesthesia in neonates and infants less than 6 months of age: a multicentre randomised, controlled, open label, dose escalation trial. Br J Anaesth 2023;130(5):603–610.",
     "emhg_mh_2024": "Glahn KPE, Girard T, Hellblom A, Hopkins PM, Johannsen S, Rüffert H, Snoeck MM, Urwyler A; European Malignant Hyperthermia Group. Recognition and management of a malignant hyperthermia crisis: updated 2024 guideline from the European Malignant Hyperthermia Group. Br J Anaesth 2025;134(1):221–223 (Box 2: 'Give dantrolene sodium 2–2.5 mg kg−1 i.v.', actual body weight 'up to a maximum of 300 mg per dose'; 'The initial dose of dantrolene sodium should be repeated every 10 min'; 'The maximum total dose (10 mg kg−1) might need to be exceeded'). Full guideline: European Malignant Hyperthermia Group, 'Recognising and managing a malignant hyperthermia crisis (v2024)', emhg.org, 4 November 2024. doi:10.1016/j.bja.2024.09.022. PMID 39482150.",
     "aoa_mh_2021": "Hopkins PM, Girard T, Dalay S, Jenkins B, Thacker A, Patteril M, McGrady E. Malignant hyperthermia 2020: Guideline from the Association of Anaesthetists. Anaesthesia 2021;76(5):655–664 (recommendations: dantrolene '2–3 mg.kg−1 with a further 1 mg.kg−1 every 5 min until treatment goals are reached'; the same regimen for children).",
@@ -117,6 +117,8 @@
     "bsped_dka_2021": "British Society for Paediatric Endocrinology and Diabetes. BSPED Guideline for the Management of Children and Young People under the age of 18 years with Diabetic Ketoacidosis – 2021 (cerebral oedema: hypertonic saline 2.7–3% 2.5–5 mL/kg or mannitol 20% 0.5–1 g/kg, over 10–15 min). bsped.org.uk.",
     "ispad_dka_2022": "Glaser N, Fritsch M, Priyambada L, et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes 2022;23(7):835–856.",
     "kinderformularium_mannitol": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: mannitol intraveneus (raised intracranial pressure, 0–18 y: 0.25–1.5 g/kg/dose; keep serum osmolality below 320 mOsmol/kg). kinderformularium.nl (current edition).",
+    "kinderformularium_magnesium": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: magnesiumsulfaat (Status astmaticus, intraveneus, 1 month–18 years: '40 mg/kg/dosis in 10-15 min. Maximale dosering per gift: 2 g/dosis' — 40 mg/kg per dose over 10–15 min, maximum 2 g per dose; off-label). kinderformularium.nl/geneesmiddel/402/magnesiumsulfaat (accessed 7 December 2026).",
+    "kinderformularium_midazolam": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: midazolam (Premedicatie vóór inleiding van anesthesie, nasaal, 1 month–18 years: '0,25 - 0,5 mg/kg/dosis, éénmalig. Max: 10 mg/dosis' — 0.25–0.5 mg/kg once, maximum 10 mg per dose; off-label; nasal premedication advice added 11 January 2016). kinderformularium.nl/geneesmiddel/140/midazolam (accessed 7 December 2026).",
     "mannitol_20_smpc": "Baxter. Mannitol 20% Solution for Infusion BP - Summary of Product Characteristics (children: 0.5–1.5 g/kg = 2.5–7.5 mL/kg, may be repeated once or twice after 4–8 h; cerebral oedema over 30–60 min). HPRA, current edition.",
     "mclay_ketorolac_pk_2018": "McLay JS, Engelhardt T, Mohammed BS, et al. The pharmacokinetics of intravenous ketorolac in children aged 2 months to 16 years: A population analysis. Paediatr Anaesth 2018;28(2):80–86.",
     "cps_pain_2022": "Trottier ED, Ali S, Doré-Bergeron MJ, Chauvin-Kimoff L; Canadian Paediatric Society, Acute Care Committee, Hospital Paediatrics Section, Paediatric Emergency Medicine Section. Best practices in pain assessment and management for children. Paediatr Child Health. 2022;27(7):429–437. Table 2: ketorolac IV 0.5 mg/kg/dose, maximum 15 mg/dose under 16 years (30 mg/dose from 16 years), every 6–8 h, maximum 4 doses a day for 2 days. doi:10.1093/pch/pxac048. PMID 36524020.",
@@ -154,7 +156,7 @@
     "ellett_ng_length_2012": "Ellett MLC, Cohen MD, Perkins SM, Croffie JMB, Lane KA, Austin JK. Comparing methods of determining insertion length for placing gastric tubes in children 1 month to 17 years of age. J Spec Pediatr Nurs 2012;17(1):19–32. PMID 22188269 (randomised comparison: ARHB and NEMU more accurate than NEX; 'NEX should no longer be used').",
     "bbraun_introcan_flow_rates": "B. Braun Medical Inc. Introcan Safety 3 Closed IV Catheter brochure VAD76_7/19 (2019), 'Available Configurations' table (gravity flow: 24 G × 19 mm 22 mL/min; 22 G × 25 mm 35; 20 G × 25 mm 65; 18 G × 32 mm 105 — longer catheters flow less).",
     "pch_phenylephrine_2025": "Perth Children's Hospital (Child and Adolescent Health Service, Western Australia). Medication Management Manual, Monograph: Phenylephrine (Parenteral), p.2, under 'Hypotension (4 weeks to 18 years)', intravenous injection: '5 – 20 microg/kg/dose every 10 – 15 minutes as needed. Maximum initial dose 500 microg/dose' (Tet spells: 'Dose as for hypotension'; the monograph's own sources are Clinical Pharmacology, AMH, UpToDate/Lexicomp, MIMS, RCH Melbourne and the AIDH). Approved by the PCHN Medication Safety Committee October 2025, endorsed by the CAHS Drug and Therapeutics Committee November 2025, first issued November 2025, next review October 2028. pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Phenyleprine.pdf (accessed 29 November 2026).",
-    "kinderformularium_fenylefrine": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis' from 1 month; neonates and infants 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 µg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 29 November 2026).",
+    "kinderformularium_fenylefrine": "Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — premature and term neonates: '1 - 2 microg./kg/dosis, bolus. Zo nodig na 5-10 minuten herhalen' — 1–2 µg/kg per dose, repeat after 5–10 min if needed; from 1 month every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis'; 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 µg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 7 December 2026).",
     "atracurium_fda_label_hospira": "Hospira, Inc. Atracurium besylate injection, USP · US prescribing information (DailyMed SPL, setid de1c2dcd-295b-47ce-b7a1-a8be59939a54, version 12, effective 23 November 2023; label revised 07/2021). Dosage and Administration, Pediatric Patients: 'An atracurium besylate dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anesthesia' and 'No atracurium dosage adjustments are required for pediatric patients two years of age or older' (adults: 'An atracurium besylate dose of 0.4 to 0.5 mg/kg (1.7 to 2.2 times the ED95), given as an intravenous bolus injection, is the recommended initial dose for most patients'); Precautions, Pediatric Use: 'Safety and effectiveness in pediatric patients below the age of 1 month have not been established.' dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de1c2dcd-295b-47ce-b7a1-a8be59939a54 (accessed 29 November 2026).",
     "atracurium_monograph_sandoz": "Sandoz Canada Inc. Atracurium Besylate Injection · Product Monograph (Health Canada Drug Product Database; date of revision 25 March 2013, control no. 161881; DIN 02236759, licence cancelled 29 March 2021 — an archived monograph, its paediatric text identical to the current US label). Dosage and Administration, Children: 'A dose of 0.3 to 0.4 mg/kg is recommended as the initial dose for infants (1 month to 2 years of age) under halothane anaesthesia' and 'No dosage adjustments are required for pediatric patients 2 years of age or older' (adults: 0.4 to 0.5 mg/kg); Precautions, Children: 'Safety and effectiveness in children below the age of 1 month have not been established.' pdf.hres.ca/dpd_pm/00020057.PDF (accessed 29 November 2026).",
     "ilcor_peds_2010": "Kleinman ME, de Caen AR, Chameides L, et al. Part 10: Pediatric basic and advanced life support: 2010 International Consensus on Cardiopulmonary Resuscitation and Emergency Cardiovascular Care Science With Treatment Recommendations. Circulation 2010;122(16 Suppl 2):S466–S515. PMID 20956258; PMC3748977 (cuffed tracheal tube: 'reasonable to use a tube with an ID of 3.0 mm' in infants ≥3.5 kg and <1 year of age, 3.5 mm in children between 1 and 2 years of age, and after the age of 2 the formula ID (mm) = (age in years/4) + 3.5; knowledge gap: 'Is there an upper age limit for the validity of the formula to estimate tube size?').",
@@ -1038,12 +1040,26 @@
           "id": "midazolam-buccal-premed",
           "drug": "Midazolam",
           "qualifier": "premed",
-          "type": "linear_max",
-          "factor": 0.3,
-          "max": 10,
+          "type": "linear_age",
+          "brackets": [
+            {
+              "max_years": 9,
+              "low": 0.2,
+              "high": 0.3,
+              "max": 5
+            },
+            {
+              "max_years": 999,
+              "low": 0.2,
+              "high": 0.3,
+              "max": 7,
+              "value": "6–7 mg"
+            }
+          ],
           "unit": "mg",
           "route": "Buccal",
           "syringe_class": "benzodiazepine",
+          "contraindicated_below_months": 6,
           "references": [
             "bnfc_online"
           ]
@@ -1064,7 +1080,7 @@
           "syringe_class": "benzodiazepine",
           "references": [
             "baldwa_in_midazolam_2012",
-            "bnfc_online"
+            "kinderformularium_midazolam"
           ]
         },
         {
@@ -1214,8 +1230,7 @@
           "references": [
             "gan_ponv_2026",
             "gan_ponv_2020",
-            "madan_dexamethasone_2005",
-            "bnfc_online"
+            "madan_dexamethasone_2005"
           ]
         },
         {
@@ -1254,12 +1269,30 @@
             {
               "max_kg": 10,
               "low": 7.5,
-              "high": 7.5
+              "high": 7.5,
+              "by_age": [
+                {
+                  "max_months": 0,
+                  "low": 7.5,
+                  "high": 7.5
+                },
+                {
+                  "max_years": 999,
+                  "low": 10,
+                  "high": 10
+                }
+              ]
+            },
+            {
+              "max_kg": 50,
+              "low": 15,
+              "high": 15
             },
             {
               "max_kg": 9999,
               "low": 15,
-              "high": 15
+              "high": 15,
+              "value": "1000 mg"
             }
           ],
           "max": 1,
@@ -1269,7 +1302,7 @@
           "note_by_age": [
             {
               "max_months": 0,
-              "note": "term newborn dose · no preterm data"
+              "note": "preterm ≥32 wk: 7.5 mg/kg"
             },
             {
               "max_years": 999
@@ -1339,7 +1372,7 @@
           "type": "linear_age",
           "brackets": [
             {
-              "max_months": 1,
+              "max_months": 0,
               "low": 0.025,
               "high": 0.05
             },
@@ -1416,7 +1449,7 @@
               "formula_note": "repeat q5 min as needed · by age 0.15 mg"
             },
             {
-              "max_years": 12,
+              "max_years": 11,
               "formula_note": "repeat q5 min as needed · by age 0.3 mg"
             },
             {
@@ -1428,7 +1461,8 @@
           "group": "Anaphylaxis",
           "references": [
             "erc_pls_2025",
-            "rcuk_paeds_algorithms_2026"
+            "rcuk_paeds_algorithms_2026",
+            "bnfc_online"
           ]
         },
         {
@@ -1585,7 +1619,8 @@
           "references": [
             "griffiths_mgso4_2016",
             "bnfc_online",
-            "erc_pls_2025"
+            "erc_pls_2025",
+            "kinderformularium_magnesium"
           ],
           "formula_note": "over 20 min",
           "factor": 40,
@@ -1615,7 +1650,7 @@
           "id": "adrenaline-nebulized",
           "drug": "Adrenaline",
           "type": "linear_max",
-          "factor": 0.5,
+          "factor": 0.4,
           "max": 5,
           "unit": "mg",
           "group": "Respiratory",
@@ -1673,7 +1708,7 @@
           "unit": "mg",
           "group": "Respiratory",
           "route": "IV",
-          "formula_note": "atropine 0.02 mg/kg if bradycardic",
+          "formula_note": "if bradycardic · atropine 0.02 mg/kg (max 0.5 mg)",
           "syringe_class": "neuromuscular_blocker",
           "references": [
             "gavel_laryngospasm_2014",
@@ -1741,7 +1776,6 @@
           "syringe_class": "vasopressor",
           "references": [
             "szostek_ephedrine_2023",
-            "bnfc_online",
             "cote_anesthesia_2019"
           ],
           "group": "Cardiovascular"
@@ -1750,9 +1784,19 @@
           "name": "Phenylephrine",
           "id": "phenylephrine",
           "drug": "Phenylephrine",
-          "type": "linear_range",
-          "low": 1,
-          "high": 20,
+          "type": "linear_age",
+          "brackets": [
+            {
+              "max_months": 0,
+              "low": 1,
+              "high": 2
+            },
+            {
+              "max_years": 999,
+              "low": 5,
+              "high": 20
+            }
+          ],
           "max": 500,
           "max_unit": "µg",
           "unit": "µg",
@@ -2235,11 +2279,9 @@
           "name": "Neostigmine",
           "id": "neostigmine",
           "drug": "Neostigmine",
-          "type": "linear_range",
-          "low": 0.04,
-          "high": 0.07,
-          "max": 5,
-          "max_unit": "mg",
+          "type": "linear_max",
+          "factor": 0.05,
+          "max": 2.5,
           "unit": "mg",
           "route": "IV",
           "syringe_class": "nmb_antagonist",
@@ -2257,7 +2299,7 @@
           "qualifier": "with neostigmine",
           "type": "linear_max",
           "factor": 0.02,
-          "max": 0.5,
+          "max": 1.2,
           "unit": "mg",
           "route": "IV",
           "formula_note": "with or just before neostigmine",

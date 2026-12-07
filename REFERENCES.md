@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organized by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.100** (updated 2026-12-07) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -213,30 +213,30 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 ### Ketamine
 
 - Craven R. Ketamine. Anaesthesia 2007;62(Suppl 1):48–53.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Ketamine (IM, sedation)
 
 - Craven R. Ketamine. Anaesthesia 2007;62(Suppl 1):48–53.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Midazolam
 
 - Midazolam 5 mg/ml solution for injection/infusion · Summary of Product Characteristics (sedation: 6 months–5 years initial 0.05–0.1 mg/kg; 6–12 years 0.025–0.05 mg/kg; <6 months: conscious sedation not recommended). electronic medicines compendium, medicines.org.uk/emc/product/15365 (current edition).
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Midazolam (PO premed)
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Midazolam (buccal premed)
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Midazolam (IN premed)
 
 - Baldwa NM, Padvi AV, Dave NM, Garasia MB. Atomised intranasal midazolam spray as premedication in pediatric patients: comparison between two doses of 0.2 and 0.3 mg/kg. J Anesth 2012;26(3):346–350.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: midazolam (Premedicatie vóór inleiding van anesthesie, nasaal, 1 month–18 years: '0,25 - 0,5 mg/kg/dosis, éénmalig. Max: 10 mg/dosis' — 0.25–0.5 mg/kg once, maximum 10 mg per dose; off-label; nasal premedication advice added 11 January 2016). kinderformularium.nl/geneesmiddel/140/midazolam (accessed 7 December 2026).
 
 ### Dexmedetomidine (IN premed)
 
@@ -246,7 +246,7 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 ### Fentanyl
 
 - Fentanyl 50 micrograms/ml Solution for Injection/Infusion - Summary of Product Characteristics (children 2–11 years: initial 1–3 micrograms/kg). electronic medicines compendium, medicines.org.uk/emc/product/6617 (current edition).
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Cravero JP, Agarwal R, Berde C, et al. The Society for Pediatric Anesthesia recommendations for the use of opioids in children during the perioperative period. Paediatr Anaesth 2019;29(6):547–571.
 
 ### Rocuronium
@@ -273,7 +273,7 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 
 - Gan TJ, Jin Z, Ayad S, et al. Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting: Executive Summary. Anesth Analg 2026;143(3):497–513 (published online 14 Nov 2025).
 - Gan TJ, Belani KG, Bergese S, et al. Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting. Anesth Analg 2020;131(2):411–448.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - hameln pharma ltd. Ondansetron 2 mg/ml solution for injection/infusion - Summary of Product Characteristics (PONV: children 1 month–17 years, 0.1 mg/kg IV, maximum 4 mg). electronic medicines compendium, medicines.org.uk/emc/product/101465 (text revised 23/12/2025).
 
 ### Dexamethasone
@@ -281,7 +281,6 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 - Gan TJ, Jin Z, Ayad S, et al. Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting: Executive Summary. Anesth Analg 2026;143(3):497–513 (published online 14 Nov 2025).
 - Gan TJ, Belani KG, Bergese S, et al. Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting. Anesth Analg 2020;131(2):411–448.
 - Madan R, Bhatia A, Chakithandy S, Subramaniam R, Rammohan G, Deshpande S, Singh M, Kaul HL. Prophylactic dexamethasone for postoperative nausea and vomiting in pediatric strabismus surgery: a dose ranging and safety evaluation study. Anesth Analg 2005;100(6):1622–1626.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 
 ### Droperidol
 
@@ -294,7 +293,7 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 
 ### Paracetamol
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - B. Braun Melsungen AG. Paracetamol 10 mg/ml solution for infusion, Summary of Product Characteristics (PL 03551/0128), section 4.2 dosing table ('≤ 10 kg: 7.5 mg/kg, maximum daily dose 30 mg/kg'; '> 10 kg to ≤ 33 kg: 15 mg/kg, 60 mg/kg not exceeding 2 g'; '> 33 kg to ≤ 50 kg: 15 mg/kg, 60 mg/kg not exceeding 3 g'; '> 50 kg: 1 g, 4 g' (3 g with additional risk factors for hepatotoxicity); 'The minimum interval between each administration must be at least 4 hours'; 'No more than 4 doses to be given in 24 hours'; 'The 10 ml ampoule is restricted to term newborn infants, infants and toddlers weighing up to 10 kg'; 'Preterm newborn infants: No safety and efficacy data are available for premature newborn infants'). electronic Medicines Compendium; text revised 18 April 2025. medicines.org.uk/emc/product/15148/smpc
 
 ### Metamizole
@@ -305,7 +304,7 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 ### Ibuprofen (PO)
 
 - Southey ER, Soares-Weiser K, Kleijnen J. Systematic review and meta-analysis of the clinical safety and tolerability of ibuprofen compared with paracetamol in paediatric pain and fever. Curr Med Res Opin 2009;25(9):2207–2222.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Reckitt Benckiser Healthcare (UK) Ltd. Nurofen for Children Orange (3 months to 12 years) · Summary of Product Characteristics. electronic medicines compendium, medicines.org.uk/emc/product/396 (current edition).
 
 ### Ketorolac
@@ -313,15 +312,15 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 - Trottier ED, Ali S, Doré-Bergeron MJ, Chauvin-Kimoff L; Canadian Paediatric Society, Acute Care Committee, Hospital Paediatrics Section, Paediatric Emergency Medicine Section. Best practices in pain assessment and management for children. Paediatr Child Health. 2022;27(7):429–437. Table 2: ketorolac IV 0.5 mg/kg/dose, maximum 15 mg/dose under 16 years (30 mg/dose from 16 years), every 6–8 h, maximum 4 doses a day for 2 days. doi:10.1093/pch/pxac048. PMID 36524020.
 - Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.
 - McLay JS, Engelhardt T, Mohammed BS, et al. The pharmacokinetics of intravenous ketorolac in children aged 2 months to 16 years: A population analysis. Paediatr Anaesth 2018;28(2):80–86.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Morphine
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Fentanyl
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Association of Paediatric Anaesthetists of Great Britain and Ireland. Good Practice in Postoperative and Procedural Pain Management, 2nd edition. Paediatr Anaesth 2012;22(Suppl 1):1–79.
 - Cravero JP, Agarwal R, Berde C, et al. The Society for Pediatric Anesthesia recommendations for the use of opioids in children during the perioperative period. Paediatr Anaesth 2019;29(6):547–571.
 
@@ -338,6 +337,7 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
 - Resuscitation Council UK. Paediatric emergency algorithms & resources (version 6, February 2026; reflects ERC Guidelines 2025). resus.org.uk.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Adrenaline (IV)
 
@@ -373,7 +373,7 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 
 - British Thoracic Society / Scottish Intercollegiate Guidelines Network. British guideline on the management of asthma (SIGN 158). Edinburgh: BTS/SIGN; 2019, updated 2024.
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Hydrocortisone (asthma)
 
@@ -382,8 +382,9 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 ### Magnesium sulfate (asthma)
 
 - Griffiths B, Kew KM. Intravenous magnesium sulfate for treating children with acute asthma in the emergency department. Cochrane Database Syst Rev 2016;4:CD011050.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Djakow J, Turner NM, Skellett S, Buysse CMP, Cardona F, de Lucas N, del Castillo J, Kiviranta P, Lauridsen KG, Markel F, Martinez-Mejias A, Roggen I, Biarent D. European Resuscitation Council Guidelines 2025: Paediatric Life Support. Resuscitation 2025;215(Suppl 1):110767.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: magnesiumsulfaat (Status astmaticus, intraveneus, 1 month–18 years: '40 mg/kg/dosis in 10-15 min. Maximale dosering per gift: 2 g/dosis' — 40 mg/kg per dose over 10–15 min, maximum 2 g per dose; off-label). kinderformularium.nl/geneesmiddel/402/magnesiumsulfaat (accessed 7 December 2026).
 
 ### Salbutamol (IV)
 
@@ -396,7 +397,7 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 ### Adrenaline (nebulized)
 
 - Bjornson C, Russell K, Vandermeer B, Klassen TP, Johnson DW. Nebulized epinephrine for croup in children. Cochrane Database Syst Rev 2013;(10):CD006619.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Dexamethasone (airway edema)
 
@@ -435,14 +436,13 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 ### Ephedrine
 
 - Szostek AS, Saunier C, Elsensohn MH, Boucher P, Merquiol F, Gerst A, et al. Effective dose of ephedrine for treatment of hypotension after induction of general anaesthesia in neonates and infants less than 6 months of age: a multicentre randomised, controlled, open label, dose escalation trial. Br J Anaesth 2023;130(5):603–610.
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
 - Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
 
 ### Phenylephrine
 
 - Perth Children's Hospital (Child and Adolescent Health Service, Western Australia). Medication Management Manual, Monograph: Phenylephrine (Parenteral), p.2, under 'Hypotension (4 weeks to 18 years)', intravenous injection: '5 – 20 microg/kg/dose every 10 – 15 minutes as needed. Maximum initial dose 500 microg/dose' (Tet spells: 'Dose as for hypotension'; the monograph's own sources are Clinical Pharmacology, AMH, UpToDate/Lexicomp, MIMS, RCH Melbourne and the AIDH). Approved by the PCHN Medication Safety Committee October 2025, endorsed by the CAHS Drug and Therapeutics Committee November 2025, first issued November 2025, next review October 2028. pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Phenyleprine.pdf (accessed 29 November 2026).
-- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis' from 1 month; neonates and infants 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 µg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 29 November 2026).
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — premature and term neonates: '1 - 2 microg./kg/dosis, bolus. Zo nodig na 5-10 minuten herhalen' — 1–2 µg/kg per dose, repeat after 5–10 min if needed; from 1 month every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis'; 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 µg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 7 December 2026).
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
 
 #### Metabolic
@@ -561,12 +561,12 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 
 - hameln pharma ltd. Naloxone 400 micrograms/ml solution for injection/infusion · Summary of Product Characteristics (children: initially 0.01–0.02 mg/kg IV at intervals of 2–3 minutes; suspected acute opioid overdose: usual starting dose 0.01 mg/kg IV, increased in the next injection to 0.1 mg/kg if the clinical response is not satisfactory; IM, initial dose 0.01 mg/kg, only if IV administration is not possible). electronic medicines compendium, medicines.org.uk/emc/product/6344 (revised 13 February 2026).
 - Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: naloxon (opiaat overdosering, vermoed of bekend, zoals bij anesthesie of postoperatieve pijnstilling, IV, 1 month–18 years: '10 microg./kg/dosis, bolus. Max: 400 microg./dosis' — 10 µg/kg per dose, maximum 400 µg; the maximum is the adult dose, added 18 January 2018). kinderformularium.nl/geneesmiddel/389/naloxon (accessed 5 December 2026).
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Flumazenil
 
 - hameln pharma ltd. Flumazenil 100 micrograms/ml solution for injection/infusion · Summary of Product Characteristics (children above 1 year, reversal of conscious sedation: 10 micrograms/kg, up to 200 micrograms, IV over 15 seconds; further 10 micrograms/kg, up to 200 micrograms, repeated at 60-second intervals, a maximum of 4 times; maximum total dose 50 micrograms/kg or 1000 micrograms, whichever is lower). electronic medicines compendium, medicines.org.uk/emc/product/6300 (revised 2 September 2022).
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Sugammadex
 
@@ -580,12 +580,12 @@ Generated from `assets/formulary.json` **v0.0.99** (updated 2026-12-05) by `tool
 
 ### Neostigmine
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
 
 ### Atropine (with neostigmine)
 
-- Paediatric Formulary Committee. BNF for Children (online). London: BMJ Group, Pharmaceutical Press, and RCPCH Publications.
+- Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
 
 ### Neostigmine + glycopyrronium

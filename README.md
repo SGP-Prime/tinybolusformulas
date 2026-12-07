@@ -63,6 +63,6 @@ Valid `computer` identifiers are defined in the app code. Changing them requires
 
 This repository is the live source of truth for a medical reference tool. Treat every edit as you would a chart-wide dose correction.
 
-- Double-check units (`µg` vs `mg`, `mL` vs `mL/h`).
+- Double-check units (`mcg` vs `mg`, `mL` vs `mL/h`). Micrograms are written `mcg`, never with the micro sign.
 - Prefer adding a new row with a clinically-precise name over modifying an existing one in-place when the clinical context changes.
 - Only the repo owner (or collaborators explicitly added on GitHub) can push. All edits are version-controlled.

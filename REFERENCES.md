@@ -2,7 +2,7 @@
 
 Every clinical reference cited by the TinyBolus formulary, organized by section. Each item lists the papers / guidelines / monographs that support its specific dose, range, age bracket, or sizing rule.
 
-Generated from `assets/formulary.json` **v0.0.100** (updated 2026-12-07) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
+Generated from `assets/formulary.json` **v0.0.101** (updated 2026-12-07) by `tool/generate_references_md.dart`. Regenerate after any formulary change.
 
 ---
 
@@ -256,7 +256,7 @@ Generated from `assets/formulary.json` **v0.0.100** (updated 2026-12-07) by `too
 
 ### Succinylcholine
 
-- Meakin G, McKiernan EP, Morris P, Baker RD. Dose-response curves for suxamethonium in neonates, infants and children. Br J Anaesth 1989;62(6):655–658. PMID 2751920 ('we recommend an intubating dose of 3 mg kg-1 for neonates and infants and 2 mg kg-1 for children. These doses are 50-100% greater than those previously recommended for paediatric patients'; ED90 517 and 608 vs 352 µg/kg).
+- Meakin G, McKiernan EP, Morris P, Baker RD. Dose-response curves for suxamethonium in neonates, infants and children. Br J Anaesth 1989;62(6):655–658. PMID 2751920 ('we recommend an intubating dose of 3 mg kg-1 for neonates and infants and 2 mg kg-1 for children. These doses are 50-100% greater than those previously recommended for paediatric patients'; ED90 517 and 608 vs 352 mcg/kg).
 - Meakin G, Walker RW, Dearlove OR. Myotonic and neuromuscular blocking effects of increased doses of suxamethonium in infants and children. Br J Anaesth 1990;65(6):816–818. PMID 2265051 ('Compared with adults given suxamethonium 1 mg kg-1, infants required 3-4 mg kg-1 and children at least 2 mg kg-1 to produce 6-8 min of neuromuscular block').
 - ADVANZ Pharma. Suxamethonium Chloride 50 mg/ml Solution for Injection · Summary of Product Characteristics (intravenous: 'The recommended intravenous dose of Suxamethonium for neonates and infants is 2 mg/kg. A dose of 1 mg/kg in older children is recommended'; intramuscular: infants up to 4–5 mg/kg, older children up to 4 mg/kg; a total dose of 150 mg should not be exceeded). electronic medicines compendium, medicines.org.uk/emc/product/5189 (current edition).
 - Anectine (succinylcholine chloride) injection, prescribing information, section 2.3 (intravenous: '2 mg/kg for infants and other small pediatric patients; for older pediatric patients and adolescents the dose is 1 mg/kg') and section 2.4 (intramuscular: up to 3–4 mg/kg, not more than 150 mg in total). Civica, Inc. (current revision, DailyMed).
@@ -286,8 +286,8 @@ Generated from `assets/formulary.json` **v0.0.100** (updated 2026-12-07) by `too
 
 - Gan TJ, Jin Z, Ayad S, et al. Fifth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting: Executive Summary. Anesth Analg 2026;143(3):497–513 (published online 14 Nov 2025).
 - Gan TJ, Belani KG, Bergese S, et al. Fourth Consensus Guidelines for the Management of Postoperative Nausea and Vomiting. Anesth Analg 2020;131(2):411–448.
-- Panpharma UK Ltd. Droperidol 2.5 mg/mL solution for injection - Summary of Product Characteristics (paediatric PONV, second line, 2–18 y: licensed range 10–50 µg/kg, maximum 1.25 mg; not recommended under 2 y; 30 min before the anticipated end of surgery). electronic medicines compendium, medicines.org.uk/emc/product/7310 (revised 08/10/2024).
-- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: droperidol (PONV, 2–18 y: 10–50 µg/kg/dose, max 1.25 mg/dose). kinderformularium.nl (current edition).
+- Panpharma UK Ltd. Droperidol 2.5 mg/mL solution for injection - Summary of Product Characteristics (paediatric PONV, second line, 2–18 y: licensed range 10–50 mcg/kg, maximum 1.25 mg; not recommended under 2 y; 30 min before the anticipated end of surgery). electronic medicines compendium, medicines.org.uk/emc/product/7310 (revised 08/10/2024).
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: droperidol (PONV, 2–18 y: 10–50 mcg/kg/dose, max 1.25 mg/dose). kinderformularium.nl (current edition).
 
 ## Analgesia
 
@@ -355,7 +355,7 @@ Generated from `assets/formulary.json` **v0.0.100** (updated 2026-12-07) by `too
 - Direção-Geral da Saúde (Portugal). Norma nº 014/2012: Anafilaxia: Abordagem Clínica. 16/12/2012, atualizada a 18/12/2014. normas.dgs.min-saude.pt/2012/12/16/anafilaxia-abordagem-clinica/ (algorithm p.3, 'Intensificar terapêutica' after IM adrenaline: 'Clemastina 0.025mg/Kg/dose I.M. ou E.V. (máximo 2mg)'; IM adrenaline is the first line of treatment) (accessed 1 December 2026).
 - Carneiro-Leão L, Santos N, Gaspar Â; Grupo de Interesse de "Anafilaxia e Doenças Imunoalérgicas Fatais" da SPAIC. Carta ao Editor: Anafilaxia, Diagnóstico e Tratamento. Acta Med Port 2018;31(2):134–135. doi:10.20344/amp.10271. PMID 29596775 (poster, second step: antihistamine 'Preferencialmente oral e não sedativo'; 'Se necessário EV ou IM: CLEMASTINA 0,025mg/kg/dose (máx: 2mg)'; letter text: corticosteroids and antihistamines 'nunca constituem uma alternativa à adrenalina').
 - INFARMED. Tavist 2 mg/2 ml solução injetável (clemastina): Resumo das Características do Medicamento, aprovado 16-09-2015 (holder on Infomed: Stada, Lda.; not marketed in Portugal). extranet.infarmed.pt/INFOMED-fo/detalhes-medicamento.xhtml?med_id=8302 (§4.3: not 'Em crianças com idade inferior a um ano'; §4.2: 'As injeções intravenosas devem ser administradas lentamente (além de 2-3 minutos)'; children 0,025 mg/kg per day IM in 2 doses) (accessed 1 December 2026).
-- Nederlands Kenniscentrum voor Farmacotherapie bij Kinderen (NKFK). Kinderformularium: Clemastine. kinderformularium.nl/geneesmiddel/10/clemastine (IV or IM, 1 month to 18 years: 25–50 µg/kg/dose, at most twice daily, max 2 mg/dose; IV above 1 year on-label up to 25 µg/kg/dose; 'Er zijn geen studies verricht naar gebruik van clemastine IV bij kinderen') (last change-log entry 30 August 2022; accessed 1 December 2026).
+- Nederlands Kenniscentrum voor Farmacotherapie bij Kinderen (NKFK). Kinderformularium: Clemastine. kinderformularium.nl/geneesmiddel/10/clemastine (IV or IM, 1 month to 18 years: 25–50 mcg/kg/dose, at most twice daily, max 2 mg/dose; IV above 1 year on-label up to 25 mcg/kg/dose; 'Er zijn geen studies verricht naar gebruik van clemastine IV bij kinderen') (last change-log entry 30 August 2022; accessed 1 December 2026).
 
 #### Respiratory
 
@@ -441,7 +441,7 @@ Generated from `assets/formulary.json` **v0.0.100** (updated 2026-12-07) by `too
 ### Phenylephrine
 
 - Perth Children's Hospital (Child and Adolescent Health Service, Western Australia). Medication Management Manual, Monograph: Phenylephrine (Parenteral), p.2, under 'Hypotension (4 weeks to 18 years)', intravenous injection: '5 – 20 microg/kg/dose every 10 – 15 minutes as needed. Maximum initial dose 500 microg/dose' (Tet spells: 'Dose as for hypotension'; the monograph's own sources are Clinical Pharmacology, AMH, UpToDate/Lexicomp, MIMS, RCH Melbourne and the AIDH). Approved by the PCHN Medication Safety Committee October 2025, endorsed by the CAHS Drug and Therapeutics Committee November 2025, first issued November 2025, next review October 2028. pch.health.wa.gov.au/~/media/Files/Hospitals/PCH/General-documents/Health-professionals/MedicationMonographs/Phenyleprine.pdf (accessed 29 November 2026).
-- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — premature and term neonates: '1 - 2 microg./kg/dosis, bolus. Zo nodig na 5-10 minuten herhalen' — 1–2 µg/kg per dose, repeat after 5–10 min if needed; from 1 month every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis'; 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 µg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 7 December 2026).
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: fenylefrine (hypotensie tijdens anesthesie; cyanotic spells bij Tetralogy van Fallot, IV — premature and term neonates: '1 - 2 microg./kg/dosis, bolus. Zo nodig na 5-10 minuten herhalen' — 1–2 mcg/kg per dose, repeat after 5–10 min if needed; from 1 month every age band '1 - 2 microg./kg/dosis, bolus', 'Max: 100 microg./dosis'; 'Doseringen tot 10 mcg/kg/dosis kunnen nodig zijn in zuigelingen ivm onrijpe n. sympathicus' — up to 10 mcg/kg/dose may be needed in infants; off-label; neonatal advice added 4 July 2024). kinderformularium.nl/geneesmiddel/442/fenylefrine (accessed 7 December 2026).
 - Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 - Cote CJ, Lerman J, Anderson BJ, eds. A Practice of Anesthesia for Infants and Children, 6th edition. Philadelphia: Elsevier; 2018.
 
@@ -560,7 +560,7 @@ Generated from `assets/formulary.json` **v0.0.100** (updated 2026-12-07) by `too
 ### Naloxone
 
 - hameln pharma ltd. Naloxone 400 micrograms/ml solution for injection/infusion · Summary of Product Characteristics (children: initially 0.01–0.02 mg/kg IV at intervals of 2–3 minutes; suspected acute opioid overdose: usual starting dose 0.01 mg/kg IV, increased in the next injection to 0.1 mg/kg if the clinical response is not satisfactory; IM, initial dose 0.01 mg/kg, only if IV administration is not possible). electronic medicines compendium, medicines.org.uk/emc/product/6344 (revised 13 February 2026).
-- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: naloxon (opiaat overdosering, vermoed of bekend, zoals bij anesthesie of postoperatieve pijnstilling, IV, 1 month–18 years: '10 microg./kg/dosis, bolus. Max: 400 microg./dosis' — 10 µg/kg per dose, maximum 400 µg; the maximum is the adult dose, added 18 January 2018). kinderformularium.nl/geneesmiddel/389/naloxon (accessed 5 December 2026).
+- Nederlands Kenniscentrum Farmacotherapie bij Kinderen. Kinderformularium: naloxon (opiaat overdosering, vermoed of bekend, zoals bij anesthesie of postoperatieve pijnstilling, IV, 1 month–18 years: '10 microg./kg/dosis, bolus. Max: 400 microg./dosis' — 10 mcg/kg per dose, maximum 400 mcg; the maximum is the adult dose, added 18 January 2018). kinderformularium.nl/geneesmiddel/389/naloxon (accessed 5 December 2026).
 - Paediatric Formulary Committee. BNF for Children (online, NICE). London: BMJ Publishing Group, Pharmaceutical Press and RCPCH Publications. bnfc.nice.org.uk (accessed 7 December 2026).
 
 ### Flumazenil
